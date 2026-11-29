@@ -23,9 +23,9 @@ export const FEATURED_PROJECTS = [
     detail: 'Halo lighting outlines the raised lettering above the boutique entrance.',
   },
   {
-    id: 'pure-green',
-    type: 'Channel letters',
-    detail: 'Front-lit lettering and a custom emblem mark the corner storefront.',
+    id: 'moka-co',
+    type: 'Halo-lit channel letters',
+    detail: 'Warm halo lighting frames the coffee shop’s raised lettering and cup emblem.',
   },
 ]
 
