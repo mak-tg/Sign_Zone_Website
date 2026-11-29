@@ -1,58 +1,48 @@
 import Link from 'next/link'
-import { PROJECTS, type ProjectItem } from '@/data/projectsData'
+import { FEATURED_PROJECTS, PROJECTS } from '@/data/projectsData'
 
-const FEATURED_PROJECT_IDS = new Set([
-  'arwa-coffee',
-  'burn-boot-camp',
-  'malani-jewelers',
-])
-
-const SIGN_TYPE_LABELS: Record<ProjectItem['category'], string> = {
-  channel: 'Channel letters',
-  monument: 'Monument sign',
-  pylon: 'Pylon sign',
-  storefront: 'Storefront letters',
-  interior: 'Interior sign',
-  wrap: 'Vehicle wrap',
-}
-
-const CLIENT_LABELS: Record<string, string> = {
-  'malani-jewelers': 'Malani Jewelers',
-}
+const projectArrow = (
+  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M5 12h14m-6-6 6 6-6 6" />
+  </svg>
+)
 
 export default function FeaturedProjectsSection() {
-  const featuredProjects = PROJECTS.filter((project) => FEATURED_PROJECT_IDS.has(project.id))
+  const featuredProjects = FEATURED_PROJECTS.flatMap((feature) => {
+    const project = PROJECTS.find(({ id }) => id === feature.id)
+    return project ? [{ ...feature, project }] : []
+  })
 
   return (
-    <section className="dark sec home-featured-projects" aria-labelledby="featured-projects-heading">
+    <section className="dark sec home-featured-projects" id="featured-projects" aria-labelledby="featured-projects-heading">
       <div className="wrap">
         <div className="featured-projects-heading">
-          <div>
-            <div className="eyebrow">Featured projects</div>
-            <h2 className="disp sec-h" id="featured-projects-heading">
-              Signs we built for local brands.
-            </h2>
-          </div>
-          <p>See three different kinds of signs we built for North Texas businesses.</p>
+          <h2 className="disp sec-h" id="featured-projects-heading">Featured projects</h2>
+          <Link href="/projects" className="featured-projects-all">View full portfolio</Link>
         </div>
 
         <div className="featured-projects-grid">
-          {featuredProjects.map((project) => (
-            <Link className="featured-project" href={`/projects#${project.id}`} key={project.id}>
-              <img src={project.image} alt={`${CLIENT_LABELS[project.id] ?? project.name} sign installed in ${project.city}`} loading="lazy" width={600} height={450} />
+          {featuredProjects.map(({ id, type, detail, project }, index) => (
+            <Link className={index === 0 ? 'featured-project featured-project-lead' : 'featured-project'} href={`/projects#${id}`} key={id}>
+              <div className="featured-project-photo">
+                <img src={project.image} alt="" loading="lazy" width={600} height={450} />
+              </div>
               <div className="featured-project-copy">
-                <span className="featured-project-location">{SIGN_TYPE_LABELS[project.category]}</span>
-                <h3>{CLIENT_LABELS[project.id] ?? project.name}</h3>
-                <p className="featured-project-detail">{project.signType} · {project.city}</p>
-                <span className="featured-project-link">View project <span aria-hidden="true">→</span></span>
+                <span className="featured-project-location">{type} · {project.city}</span>
+                <h3>
+                  <span>{project.name}</span>
+                  {index !== 0 && projectArrow}
+                </h3>
+                <p className="featured-project-detail">{detail}</p>
+                {index === 0 && (
+                  <span className="featured-project-action">
+                    View case study {projectArrow}
+                  </span>
+                )}
               </div>
             </Link>
           ))}
         </div>
-
-        <Link href="/projects" className="btn btn-blue featured-projects-all">
-          See all projects <span aria-hidden="true">→</span>
-        </Link>
       </div>
     </section>
   )

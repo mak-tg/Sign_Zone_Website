@@ -13,11 +13,11 @@ export default function JsonLd() {
     foundingDate: '2011',
     description:
       'Licensed commercial electrical sign contractor and manufacturer serving Dallas–Fort Worth. In-house fabrication, municipal permitting, and installation for LED channel letters, monument signs, pylon signs, storefront cabinets, lobby logos, and vehicle wraps.',
-    telephone: '+1-214-714-4623',
-    email: 'Alex@signzoneusa.com',
+    telephone: '+1-469-360-7429',
+    email: 'shay@signzoneusa.com',
     priceRange: '$$$',
     currenciesAccepted: 'USD',
-    paymentAccepted: 'Cash, Credit Card, Check, ACH, Commercial Financing',
+    paymentAccepted: 'Cash, Credit Card, Check, ACH',
     address: {
       '@type': 'PostalAddress',
       addressRegion: 'TX',

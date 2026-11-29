@@ -104,7 +104,7 @@ export default function PageMotion() {
     const attachReveals = () => {
       if (main.querySelector('.home-motion')) return
       document.querySelectorAll<HTMLElement>(selector).forEach((item) => {
-        if (observed.has(item) || item.closest('header, .hero')) return
+        if (observed.has(item) || item.closest('header, .hero, #signGrid')) return
         if (item.matches('#v-privacy .privacy-policy-content')) return
         if (item.matches('#v-terms .terms-content')) return
         if (item.matches('#v-accessibility .accessibility-content')) return

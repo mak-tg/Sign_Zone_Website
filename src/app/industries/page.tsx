@@ -235,8 +235,8 @@ export default function IndustriesPage() {
             <Link href="/quote" className="btn btn-blue">
               Start Free Quote →
             </Link>
-            <a href="tel:2147144623" className="btn btn-ghost">
-              Call 214-714-4623
+            <a href="tel:4693607429" className="btn btn-ghost">
+              Call 469-360-7429
             </a>
           </div>
         </div>

@@ -11,6 +11,24 @@ export interface ProjectItem {
   category: 'channel' | 'monument' | 'pylon' | 'storefront' | 'interior' | 'wrap'
 }
 
+export const FEATURED_PROJECTS = [
+  {
+    id: 'the-den',
+    type: 'Dimensional storefront sign',
+    detail: 'A bronze bear emblem and raised lettering stand out against the rough-cut limestone entrance.',
+  },
+  {
+    id: 'moda-studio',
+    type: 'Halo-lit storefront sign',
+    detail: 'Halo lighting outlines the raised lettering above the boutique entrance.',
+  },
+  {
+    id: 'pure-green',
+    type: 'Channel letters',
+    detail: 'Front-lit lettering and a custom emblem mark the corner storefront.',
+  },
+]
+
 export const PROJECTS: ProjectItem[] = [
   {
     id: 'arwa-coffee',

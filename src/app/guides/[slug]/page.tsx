@@ -348,7 +348,7 @@ export default async function GuideDetailPage({ params }: { params: Promise<Para
                     marginBottom: 8,
                   }}
                 >
-                  Ready to Calculate Your Sign?
+                  Planning a sign project?
                 </span>
                 <h2 className="disp" style={{ margin: '0 0 10px', fontSize: 26, lineHeight: 1.15 }}>
                   Get a clear quote for your sign.
@@ -358,8 +358,8 @@ export default async function GuideDetailPage({ params }: { params: Promise<Para
                 </p>
               </div>
               <div className="guide-cta-actions" style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                <Link href="/toolkit" className="btn btn-ghost">
-                  Use Cost Calculator →
+                <Link href="/process" className="btn btn-ghost">
+                  See how it works →
                 </Link>
                 <Link href="/quote" className="btn btn-blue">
                   Get Free Quote →

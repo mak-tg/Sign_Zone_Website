@@ -44,7 +44,7 @@ export const BANNER_STYLES: BannerStyle[] = [
     label: 'Post & Panel',
     badge: '4x4 Timber · Dibond Face',
     title: 'LEASING NOW',
-    sub: '1,200 – 4,500 SQ FT · 214-714-4623',
+    sub: '1,200 – 4,500 SQ FT · 469-360-7429',
     desc: 'Rigid aluminum composite (Dibond) mounted between 4x4 treated timber or aluminum posts for 1–3 year site visibility.',
     best: 'Commercial real estate, new developments',
     cost: '$450 – $1,800',

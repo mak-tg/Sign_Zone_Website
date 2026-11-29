@@ -1,5 +1,5 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { SIGN_TYPES } from '@/data/siteData'
 
@@ -38,6 +38,42 @@ const SIGN_HREFS: Record<string, string> = {
 
 export default function SignTypesGrid({ asH1 = false }: { asH1?: boolean }) {
   const [activeCat, setActiveCat] = useState('all')
+  const gridRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const grid = gridRef.current
+    if (!grid || !('IntersectionObserver' in window)) return
+
+    const mobile = window.matchMedia('(max-width: 760px)')
+    const cards = Array.from(grid.querySelectorAll<HTMLElement>(':scope > .card:not(.sign-card-visible)'))
+    const observer = new IntersectionObserver((entries) => {
+      const desktopRows = new Set<number>()
+      entries.forEach(({ isIntersecting, target }) => {
+        if (!isIntersecting) return
+        if (mobile.matches) {
+          target.classList.add('sign-card-visible')
+          observer.unobserve(target)
+        } else if (target instanceof HTMLElement) {
+          desktopRows.add(target.offsetTop)
+        }
+      })
+
+      if (desktopRows.size > 0) {
+        cards.forEach((card) => {
+          if (!desktopRows.has(card.offsetTop)) return
+          card.classList.add('sign-card-visible')
+          observer.unobserve(card)
+        })
+      }
+    }, { rootMargin: '0px 0px -24px 0px' })
+
+    cards.forEach((card) => {
+      card.classList.add('sign-card-reveal')
+      observer.observe(card)
+    })
+
+    return () => observer.disconnect()
+  }, [activeCat])
 
   const filteredSigns = SIGN_TYPES.filter(
     (s) => activeCat === 'all' || s.cat === activeCat
@@ -77,7 +113,7 @@ export default function SignTypesGrid({ asH1 = false }: { asH1?: boolean }) {
           ))}
         </div>
 
-        <div className="grid-auto" id="signGrid" style={{ marginTop: 28 }}>
+        <div className="grid-auto" id="signGrid" ref={gridRef} style={{ marginTop: 28 }}>
           {filteredSigns.map((s) => {
             const href = SIGN_HREFS[s.name] ?? `/quote?type=${s.quoteType}`
 

@@ -87,9 +87,9 @@ export default function ContactForm() {
           Thank you, <strong>{formData.name || 'there'}</strong>. Your project details have been sent to our estimating team. An estimator will review your inquiry and follow up within 24 hours.
         </p>
         <div style={{ padding: '16px 20px', background: 'var(--paper)', borderRadius: 10, border: '1px solid var(--soft)', display: 'inline-block', fontSize: 14.5 }}>
-          Need urgent assistance? Call Alex directly at{' '}
-          <a href="tel:2147144623" style={{ color: 'var(--blue)', fontWeight: 700, textDecoration: 'none' }}>
-            214-714-4623
+          Need urgent assistance? Call us at{' '}
+          <a href="tel:4693607429" style={{ color: 'var(--blue)', fontWeight: 700, textDecoration: 'none' }}>
+            469-360-7429
           </a>
         </div>
         <div style={{ marginTop: 24 }}>
@@ -346,7 +346,7 @@ export default function ContactForm() {
       </button>
 
       <p style={{ margin: '14px 0 0', textAlign: 'center', fontSize: 12.5, color: 'var(--muted)' }}>
-        Prefer to text photos? Send storefront pictures directly to <strong>214-714-4623</strong>.
+        Prefer to text photos? Send storefront pictures directly to <strong>469-360-7429</strong>.
       </p>
     </form>
   )

@@ -6,7 +6,7 @@ import { useState, useRef, useEffect } from 'react'
 import { LOCATION_PAGES, INDUSTRIES } from '@/data/siteData'
 
 const RESOURCE_LINKS = [
-  { href: '/toolkit', label: 'Sign Toolkit', desc: 'Calculators, permit checklist and planner' },
+  { href: '/guides/dfw-sign-permits-explained', label: 'DFW sign permits', desc: 'City approvals and what to prepare' },
   { href: '/process', label: 'How it works', desc: 'Our six steps, from idea to lights on' },
   { href: '/guides', label: 'Guides', desc: "Sign buyer's guides and straight answers" },
 ]
@@ -75,7 +75,7 @@ export default function Header() {
         <div className="wrap">
           <span className="hide-sm">Serving the Dallas–Fort Worth Metroplex · Design · Permits · Fabrication · Installation</span>
           <span style={{ display: 'flex', gap: 20, alignItems: 'center' }}>
-            <a href="tel:2147144623">Call or text 214-714-4623</a>
+            <a href="tel:4693607429">Call or text 469-360-7429</a>
             <span className="hide-sm">Mon–Fri · 8:00 AM – 6:00 PM</span>
           </span>
         </div>
@@ -227,12 +227,12 @@ export default function Header() {
               )}
             </div>
 
-            <Link href="/financing" className="navlink">Financing</Link>
+            <Link href="/contact" className="navlink">Contact</Link>
           </nav>
 
           <div className="hdr-cta">
             <ThemeToggle />
-            <a href="tel:2147144623" className="btn btn-dark btn-sm hide-md">214-714-4623</a>
+            <a href="tel:4693607429" className="btn btn-dark btn-sm hide-md">469-360-7429</a>
             <Link href="/quote" className="btn btn-blue btn-sm">Get a Free Quote</Link>
             <button
               className="burger"
@@ -307,7 +307,7 @@ export default function Header() {
             {r.label}
           </Link>
         ))}
-        <Link href="/financing" onClick={() => setMobileOpen(false)}>Financing</Link>
+        <Link href="/contact" onClick={() => setMobileOpen(false)}>Contact</Link>
         <Link href="/quote" onClick={() => setMobileOpen(false)}>Get a Free Quote</Link>
       </nav>
     </>

@@ -31,14 +31,13 @@ type QuoteState = {
   biz: string
   phone: string
   email: string
-  finance: boolean
 }
 
 const INIT: QuoteState = {
   types: [], stage: 'new', loc: 'strip', crit: 'unsure', logo: 'have', lit: 'yes',
   time: '1-2m', budget: '', contact: 'text',
   addr: '', open: '', width: '', text: '', notes: '',
-  name: '', biz: '', phone: '', email: '', finance: false,
+  name: '', biz: '', phone: '', email: '',
 }
 
 function money(n: number) { return '$' + Math.round(n).toLocaleString('en-US') }
@@ -110,7 +109,7 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
         <p style={{ fontSize: 17, color: 'var(--muted)', maxWidth: 480, margin: '0 auto 32px' }}>
           We&apos;ll have a written quote with pricing to {q.email || q.phone} within 24 hours.
         </p>
-        <a href="tel:2147144623" className="btn btn-blue">Call us: 214-714-4623</a>
+        <a href="tel:4693607429" className="btn btn-blue">Call us: 469-360-7429</a>
       </div>
     )
   }
@@ -320,14 +319,6 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
                   onChange={v => set('budget', v)}
                 />
               </div>
-              <div>
-                <span className="lbl">Interested in financing?</span>
-                <label style={{ display: 'flex', gap: 12, alignItems: 'center', cursor: 'pointer', fontWeight: 600 }}>
-                  <input type="checkbox" checked={q.finance} onChange={e => set('finance', e.target.checked)}
-                    style={{ width: 22, height: 22, accentColor: 'var(--blue)' }} />
-                  Yes, I&apos;d like to know about 12–60 month terms
-                </label>
-              </div>
             </div>
           )}
 
@@ -413,8 +404,8 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
           </div>
           <div style={{ background: 'var(--paper)', border: '1px solid var(--soft)', borderRadius: 16, padding: 20 }}>
             <strong style={{ color: 'var(--navy)', display: 'block', marginBottom: 8 }}>Prefer to call?</strong>
-            <a href="tel:2147144623" className="btn btn-blue btn-sm" style={{ width: '100%' }}>214-714-4623</a>
-            <a href="sms:2147144623" className="btn btn-dark btn-sm" style={{ width: '100%', marginTop: 8 }}>Text a photo</a>
+            <a href="tel:4693607429" className="btn btn-blue btn-sm" style={{ width: '100%' }}>469-360-7429</a>
+            <a href="sms:4693607429" className="btn btn-dark btn-sm" style={{ width: '100%', marginTop: 8 }}>Text a photo</a>
           </div>
         </aside>
       </div>

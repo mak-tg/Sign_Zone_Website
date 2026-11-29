@@ -56,7 +56,7 @@ export default function AccessibilityPage() {
             <ul style={{ paddingLeft: 24, marginBottom: 20 }}>
               <li><strong>Semantic HTML Structure:</strong> Logical document headings (H1–H4), structured lists, and semantic landmarks (nav, main, section, footer) to assist assistive technology navigation.</li>
               <li><strong>Screen Reader Compatibility:</strong> Form fields paired with explicit label tags, aria-expanded states on accordions, and descriptive alternative text (alt attributes) on project and signage imagery.</li>
-              <li><strong>Keyboard Navigability:</strong> All interactive elements, quote calculators, navigation menus, and call-to-actions are navigable via standard keyboard tab sequences with visible focus indicators.</li>
+              <li><strong>Keyboard Navigability:</strong> All interactive elements, quote forms, navigation menus, and call-to-actions are navigable via standard keyboard tab sequences with visible focus indicators.</li>
               <li><strong>Color Contrast &amp; Legibility:</strong> Strict adherence to WCAG AA color contrast ratios (minimum 4.5:1 for standard body text) and responsive typography scaling across mobile, tablet, and desktop viewports.</li>
             </ul>
 
@@ -83,8 +83,8 @@ export default function AccessibilityPage() {
             </p>
             <div style={{ background: '#f8fafc', padding: '20px 24px', borderRadius: 8, border: '1px solid #e2e8f0', marginTop: 16 }}>
               <p style={{ margin: '0 0 8px' }}><strong>Sign Zone Accessibility Coordinator</strong></p>
-              <p style={{ margin: '0 0 8px' }}>Phone: <a href="tel:2147144623" style={{ color: 'var(--blue)', fontWeight: 600 }}>214-714-4623</a></p>
-              <p style={{ margin: 0 }}>Email: <a href="mailto:Alex@signzoneusa.com" style={{ color: 'var(--blue)', fontWeight: 600 }}>Alex@signzoneusa.com</a></p>
+              <p style={{ margin: '0 0 8px' }}>Phone: <a href="tel:4693607429" style={{ color: 'var(--blue)', fontWeight: 600 }}>469-360-7429</a></p>
+              <p style={{ margin: 0 }}>Email: <a href="mailto:shay@signzoneusa.com" style={{ color: 'var(--blue)', fontWeight: 600 }}>shay@signzoneusa.com</a></p>
               <p style={{ margin: '12px 0 0', fontSize: 14, color: '#64748b' }}>We aim to respond to accessibility inquiries within one business day.</p>
             </div>
           </div>

@@ -4,25 +4,25 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: 'Commercial Sign Planning Resources & Guides | Sign Zone DFW',
   description:
-    'Free tools, cost calculators, permit checklists, and sign buyer guides to help you plan your commercial sign in Dallas–Fort Worth.',
+    'Permit guidance and sign buyer guides to help you plan your commercial sign in Dallas–Fort Worth.',
   alternates: {
     canonical: '/resources',
   },
   openGraph: {
     title: 'Commercial Sign Planning Resources | Sign Zone DFW',
     description:
-      'Tools, guides, and our 6-step turnkey process to help you plan your sign before spending a dollar.',
+      'Guides and our 6-step turnkey process to help you plan your sign before spending a dollar.',
     url: 'https://www.signzoneusa.com/resources',
   },
 }
 
 const ITEMS = [
   {
-    href: '/toolkit',
-    category: 'Interactive Tools',
-    title: 'Sign Toolkit',
-    desc: 'Cost and payback calculators, a permit checklist and an opening-day planner.',
-    action: 'Open Toolkit',
+    href: '/guides/dfw-sign-permits-explained',
+    category: 'Permitting',
+    title: 'DFW Sign Permits',
+    desc: 'Learn what cities require and what to prepare for a commercial sign permit.',
+    action: 'Read Permit Guide',
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--blue, #0050F0)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="4" y="2" width="16" height="20" rx="2" />
@@ -93,7 +93,7 @@ export default function ResourcesPage() {
               maxWidth: 640,
             }}
           >
-            Tools, guides, and our 6-step turnkey process to help you plan your commercial sign before spending a dollar.
+            Guides and our 6-step turnkey process to help you plan your commercial sign before spending a dollar.
           </p>
         </div>
       </section>

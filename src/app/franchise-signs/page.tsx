@@ -54,7 +54,7 @@ export default function FranchiseSignsPage() {
           </dl>
           <div className="btn-row" style={{ marginTop: 32, gap: 14 }}>
             <Link href="/quote" className="btn btn-blue">Request Multi-Location Consultation</Link>
-            <a href="tel:2147144623" className="btn btn-ghost">Call 214-714-4623</a>
+            <a href="tel:4693607429" className="btn btn-ghost">Call 469-360-7429</a>
           </div>
         </div>
       </section>

@@ -81,8 +81,8 @@ export default async function IndustryDetailPage({ params }: { params: Promise<P
             <Link href={`/quote?industry=${ind.slug}`} className="btn btn-blue">
               Quote My {ind.name} Sign
             </Link>
-            <a href="tel:2147144623" className="btn btn-ghost">
-              Call 214-714-4623
+            <a href="tel:4693607429" className="btn btn-ghost">
+              Call 469-360-7429
             </a>
           </div>
         </div>
@@ -271,8 +271,8 @@ export default async function IndustryDetailPage({ params }: { params: Promise<P
             <Link className="btn btn-dark" href={`/quote?industry=${ind.slug}`}>
               Get My Free Proposal
             </Link>
-            <a className="btn btn-ghost" href="tel:2147144623">
-              214-714-4623
+            <a className="btn btn-ghost" href="tel:4693607429">
+              469-360-7429
             </a>
           </div>
         </div>

@@ -60,7 +60,7 @@ export default function PrivacyPage() {
             <ul style={{ paddingLeft: 24, marginBottom: 20 }}>
               <li><strong>Contact Information:</strong> Name, business name, business address, email address, and phone number.</li>
               <li><strong>Project Specifications:</strong> Storefront dimensions, building photos, landlord sign criteria documents, architectural blueprints, and municipal permit documentation.</li>
-              <li><strong>Communications Data:</strong> Records of communications via our website quote forms, telephone inquiries, emails, and SMS text messages sent to <strong>214-714-4623</strong>.</li>
+              <li><strong>Communications Data:</strong> Records of communications via our website quote forms, telephone inquiries, emails, and SMS text messages sent to <strong>469-360-7429</strong>.</li>
               <li><strong>Technical Browsing Data:</strong> Standard server logs, IP addresses, browser types, and anonymized analytics data used strictly to optimize site performance and responsiveness.</li>
             </ul>
 
@@ -70,7 +70,7 @@ export default function PrivacyPage() {
             <div style={{ background: '#f8fafc', borderLeft: '4px solid var(--blue)', padding: '16px 20px', borderRadius: '0 8px 8px 0', marginBottom: 24 }}>
               <p style={{ margin: 0, fontWeight: 500, color: '#1e293b' }}>
                 <strong>Text-a-Photo &amp; Mobile Updates:</strong> When you provide your mobile telephone number through our
-                quote forms, estimate requests, or directly text our shop at <strong>214-714-4623</strong>, you consent to receive
+                quote forms, estimate requests, or directly text our shop at <strong>469-360-7429</strong>, you consent to receive
                 operational text messages (SMS/MMS) from Sign Zone regarding your project inquiries, quote estimates,
                 artwork approvals, permit progress, and installation scheduling.
               </p>
@@ -78,7 +78,7 @@ export default function PrivacyPage() {
             <ul style={{ paddingLeft: 24, marginBottom: 20 }}>
               <li>Message frequency varies according to your project milestones and active inquiries.</li>
               <li>Message and data rates may apply depending on your cellular service provider.</li>
-              <li><strong>Opt-Out:</strong> You may opt out of receiving SMS text messages at any time by replying <strong>STOP</strong> to any message, or by emailing us directly. For assistance, reply <strong>HELP</strong> or call 214-714-4623.</li>
+              <li><strong>Opt-Out:</strong> You may opt out of receiving SMS text messages at any time by replying <strong>STOP</strong> to any message, or by emailing us directly. For assistance, reply <strong>HELP</strong> or call 469-360-7429.</li>
               <li><strong>No Third-Party Sharing:</strong> Mobile phone numbers and SMS consent data are strictly kept confidential. We do not sell, rent, or share your mobile number or messaging consent with third-party marketers or affiliates for promotional purposes.</li>
             </ul>
 
@@ -122,8 +122,8 @@ export default function PrivacyPage() {
             <div style={{ background: '#f1f5f9', padding: '20px 24px', borderRadius: 8, marginTop: 16 }}>
               <p style={{ margin: '0 0 8px' }}><strong>Sign Zone — Commercial Signs</strong></p>
               <p style={{ margin: '0 0 8px' }}>Dallas–Fort Worth Metroplex, Texas</p>
-              <p style={{ margin: '0 0 8px' }}>Phone: <a href="tel:2147144623" style={{ color: 'var(--blue)' }}>214-714-4623</a></p>
-              <p style={{ margin: 0 }}>Email: <a href="mailto:Alex@signzoneusa.com" style={{ color: 'var(--blue)' }}>Alex@signzoneusa.com</a></p>
+              <p style={{ margin: '0 0 8px' }}>Phone: <a href="tel:4693607429" style={{ color: 'var(--blue)' }}>469-360-7429</a></p>
+              <p style={{ margin: 0 }}>Email: <a href="mailto:shay@signzoneusa.com" style={{ color: 'var(--blue)' }}>shay@signzoneusa.com</a></p>
             </div>
           </div>
         </div>

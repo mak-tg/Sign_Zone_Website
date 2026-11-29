@@ -127,7 +127,7 @@ export default function DigitalMenuBoardsPage() {
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=digital">Quote my menu boards</Link>
-                <Link className="btn btn-ghost" href="/toolkit#cost">Estimate project cost</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See menu board packages</Link>
               </div>
             </div>
 
@@ -195,9 +195,9 @@ export default function DigitalMenuBoardsPage() {
           <div className="head-row">
             <div>
               <div className="eyebrow">Size &amp; price guide</div>
-              <h2 className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Turnkey menu board packages and budgets.</h2>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Turnkey menu board packages and budgets.</h2>
             </div>
-            <Link className="btn btn-dark" href="/toolkit#cost">Open the cost calculator</Link>
+            <Link className="btn btn-dark" href="/quote?type=digital">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -258,7 +258,7 @@ export default function DigitalMenuBoardsPage() {
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
             <Link className="btn btn-dark" href="/quote?type=digital">Get my free quote</Link>
-            <a className="btn btn-ghost" href="tel:2147144623">214-714-4623</a>
+            <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>
       </section>

@@ -94,10 +94,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         {/* Mobile sticky CTA bar */}
         <div className="mbar">
-          <a className="btn btn-ghost" href="tel:2147144623">
+          <a className="btn btn-ghost" href="tel:4693607429">
             Call
           </a>
-          <a className="btn btn-ghost" href="sms:2147144623">
+          <a className="btn btn-ghost" href="sms:4693607429">
             Text
           </a>
           <a className="btn btn-blue" href="/quote" style={{ flex: 2 }}>

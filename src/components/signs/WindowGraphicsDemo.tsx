@@ -20,7 +20,7 @@ export const WINDOW_STYLES: WindowStyle[] = [
     label: 'Cut Vinyl & Hours',
     badge: '7-Yr 3M High-Performance',
     title: 'MON–SAT · 9AM–7PM',
-    sub: 'SUITE 104 · 214-714-4623',
+    sub: 'SUITE 104 · 469-360-7429',
     desc: 'Precision-plotted 3M high-performance vinyl lettering for business hours, logos, suite numbers, and phone/website details.',
     best: 'Every storefront entrance door',
     cost: 'Baseline ($200 – $450)',

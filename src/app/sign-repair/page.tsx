@@ -68,7 +68,7 @@ export default function SignRepairPage() {
             <div><dt>Warranty</dt><dd>Parts &amp; Labor Coverage</dd></div>
           </dl>
           <div className="btn-row" style={{ marginTop: 32, gap: 14 }}>
-            <a href="tel:2147144623" className="btn btn-blue">Call for dispatch: 214-714-4623</a>
+            <a href="tel:4693607429" className="btn btn-blue">Call for dispatch: 469-360-7429</a>
             <Link href="/quote?type=repair" className="btn btn-ghost">Request written estimate</Link>
           </div>
         </div>

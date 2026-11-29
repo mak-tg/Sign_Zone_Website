@@ -78,18 +78,14 @@ export const GUIDES_ARTICLES: Record<string, GuideArticle> = {
         heading: 'How to get more value from your sign',
         content: [
           'According to the U.S. Small Business Administration (SBA), an on-premise business sign is your most cost-effective marketing medium, delivering impressions at under $0.20 per thousand views.',
-          'To maximize your return, prioritize letter height: at 45 MPH along suburban corridors like Preston Road or Cooper Street, drivers need at least 18-to-24 inch letters to read your business name safely. Calculate your exact sightline with our [Letter Visibility Calculator](/toolkit#visibility).',
+          'To maximize your return, prioritize letter height: at 45 MPH along suburban corridors like Preston Road or Cooper Street, drivers need at least 18-to-24 inch letters to read your business name safely. Read our [guide to sign visibility](/guides/colors-fonts-lighting-road-visibility) for more on letter sizing.',
         ],
       },
     ],
     faqs: [
       {
-        q: 'Do you offer financing for commercial signs in DFW?',
-        a: 'Yes. Sign Zone partners with commercial equipment lenders to provide [12 to 60-month financing terms](/financing), allowing you to preserve working capital.',
-      },
-      {
         q: 'How long does a commercial sign take from deposit to installation?',
-        a: 'Typically 3 to 6 weeks. The longest step is usually city permit approvals (which take 1 to 3 weeks depending on the municipality). Plan your project using our [Opening-Day Timeline Planner](/toolkit#timeline).',
+        a: 'Typically 3 to 6 weeks. The longest step is usually city permit approvals (which take 1 to 3 weeks depending on the municipality). See our [project process](/process) for the steps and typical timing.',
       },
     ],
   },
@@ -183,7 +179,7 @@ export const GUIDES_ARTICLES: Record<string, GuideArticle> = {
       {
         heading: 'Four steps to get your sign permit',
         content: [
-          'To ensure your commercial sign permit is approved on the first submittal without rejection delays. You can also verify your requirements in our free [Sign Planning Toolkit](/toolkit#permits):',
+          'Review these items before submitting a commercial sign permit application:',
         ],
         list: [
           'Step 1: Obtain Written Landlord Sign-Off (Cities will not accept applications without the property manager’s signed approval).',

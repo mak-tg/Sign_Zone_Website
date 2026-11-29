@@ -17,11 +17,11 @@ export default function BottomCTA() {
             <Link href="/quote" className="btn btn-blue" data-quote="">
               Start my free quote
             </Link>
-            <a href="sms:2147144623" className="btn btn-ghost">
+            <a href="sms:4693607429" className="btn btn-ghost">
               Text us a photo
             </a>
-            <a href="tel:2147144623" className="btn btn-ghost">
-              Call 214-714-4623
+            <a href="tel:4693607429" className="btn btn-ghost">
+              Call 469-360-7429
             </a>
           </div>
           <div className="bottom-cta-proof" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 10, marginTop: 32 }}>

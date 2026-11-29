@@ -12,7 +12,7 @@ export default function HomeFAQ() {
           <h2 className="disp sec-h">Questions people often ask.</h2>
           <p style={{ fontSize: 17, lineHeight: 1.55, color: 'var(--muted)', margin: '20px 0 0' }}>
             Still unsure? Text a photo of your building to{' '}
-            <a href="tel:2147144623" style={{ color: 'var(--blue)', fontWeight: 700 }}>214-714-4623</a>{' '}
+            <a href="tel:4693607429" style={{ color: 'var(--blue)', fontWeight: 700 }}>469-360-7429</a>{' '}
             and we&apos;ll tell you what fits.
           </p>
         </div>

@@ -101,8 +101,8 @@ export default function TermsPage() {
             <div style={{ marginTop: 36, padding: '20px 24px', background: '#f8fafc', borderRadius: 8, border: '1px solid #e2e8f0' }}>
               <p style={{ margin: 0, fontSize: 15, color: '#475569' }}>
                 Questions about our commercial terms? Contact our project management team at{' '}
-                <a href="tel:2147144623" style={{ color: 'var(--blue)', fontWeight: 600 }}>214-714-4623</a> or{' '}
-                <a href="mailto:Alex@signzoneusa.com" style={{ color: 'var(--blue)', fontWeight: 600 }}>Alex@signzoneusa.com</a>.
+                <a href="tel:4693607429" style={{ color: 'var(--blue)', fontWeight: 600 }}>469-360-7429</a> or{' '}
+                <a href="mailto:shay@signzoneusa.com" style={{ color: 'var(--blue)', fontWeight: 600 }}>shay@signzoneusa.com</a>.
               </p>
             </div>
           </div>

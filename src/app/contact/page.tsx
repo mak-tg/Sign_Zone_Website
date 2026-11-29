@@ -43,7 +43,7 @@ function ContactInfoIcon({ type }: { type: 'phone' | 'email' | 'location' }) {
 export const metadata: Metadata = {
   title: 'Contact Sign Zone | Dallas–Fort Worth Commercial Sign Company',
   description:
-    'Contact Sign Zone for commercial sign design, municipal permitting, and installation across North Texas. Call 214-714-4623, email Alex@signzoneusa.com, or request a quote.',
+    'Contact Sign Zone for commercial sign design, municipal permitting, and installation across North Texas. Call 469-360-7429, email shay@signzoneusa.com, or request a quote.',
   alternates: {
     canonical: '/contact',
   },
@@ -65,8 +65,8 @@ export default function ContactPage() {
     mainEntity: {
       '@type': 'LocalBusiness',
       name: 'Sign Zone',
-      telephone: '+1-214-714-4623',
-      email: 'Alex@signzoneusa.com',
+      telephone: '+1-469-360-7429',
+      email: 'shay@signzoneusa.com',
       areaServed: 'Dallas–Fort Worth Metroplex, Texas',
     },
   }
@@ -101,7 +101,7 @@ export default function ContactPage() {
           </p>
 
           <dl className="facts" style={{ marginTop: 36 }}>
-            <div><dt>Direct Phone</dt><dd>214-714-4623</dd></div>
+            <div><dt>Direct Phone</dt><dd>469-360-7429</dd></div>
             <div><dt>Quote Turnaround</dt><dd>Within 24 Hours</dd></div>
             <div><dt>Territory</dt><dd>16+ DFW Municipalities</dd></div>
             <div><dt>Licensing</dt><dd>Licensed TDLR Contractor</dd></div>
@@ -151,13 +151,13 @@ export default function ContactPage() {
                       <div style={{ fontSize: 13, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.05em', color: 'var(--blue)' }}>
                         Phone &amp; Text-a-Photo
                       </div>
-                      <a href="tel:2147144623" style={{ fontSize: 20, fontWeight: 800, color: 'var(--navy)', textDecoration: 'none' }}>
-                        214-714-4623
+                      <a href="tel:4693607429" style={{ fontSize: 20, fontWeight: 800, color: 'var(--navy)', textDecoration: 'none' }}>
+                        469-360-7429
                       </a>
                     </div>
                   </div>
                   <p style={{ fontSize: 14, color: 'var(--muted)', margin: '6px 0 12px', lineHeight: 1.5 }}>
-                    Call our estimators directly or text storefront photos to <strong>214-714-4623</strong> for a quick preliminary review.
+                    Call our estimators directly or text storefront photos to <strong>469-360-7429</strong> for a quick preliminary review.
                   </p>
                   <div style={{ fontSize: 12.5, fontWeight: 600, color: '#64748b' }}>
                     Hours: Monday – Friday · 8:00 AM – 6:00 PM CST
@@ -182,8 +182,8 @@ export default function ContactPage() {
                       <div style={{ fontSize: 13, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.05em', color: 'var(--blue)' }}>
                         Estimating &amp; Plans Email
                       </div>
-                      <a href="mailto:Alex@signzoneusa.com" style={{ fontSize: 18, fontWeight: 800, color: 'var(--navy)', textDecoration: 'none' }}>
-                        Alex@signzoneusa.com
+                      <a href="mailto:shay@signzoneusa.com" style={{ fontSize: 18, fontWeight: 800, color: 'var(--navy)', textDecoration: 'none' }}>
+                        shay@signzoneusa.com
                       </a>
                     </div>
                   </div>
@@ -221,16 +221,16 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Instant estimator callout */}
+              {/* Quote request callout */}
               <div style={{ marginTop: 28, padding: '20px 24px', background: '#eff6ff', borderRadius: 12, border: '1px solid #bfdbfe' }}>
                 <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--navy)', marginBottom: 4 }}>
-                  Looking for instant pricing ballpark?
+                  Need pricing for a sign?
                 </div>
                 <p style={{ fontSize: 13.5, color: '#1e40af', margin: '0 0 12px' }}>
-                  Use our free 60-second sign cost estimator tool to calculate expected ranges by sign type.
+                  Tell us what kind of sign you need and where it will go so we can prepare a quote.
                 </p>
-                <Link href="/toolkit#cost" style={{ fontSize: 13.5, fontWeight: 700, color: 'var(--blue)', textDecoration: 'none' }}>
-                  Open Sign Cost Calculator →
+                <Link href="/quote" style={{ fontSize: 13.5, fontWeight: 700, color: 'var(--blue)', textDecoration: 'none' }}>
+                  Request a free quote →
                 </Link>
               </div>
             </div>

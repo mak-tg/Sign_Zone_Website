@@ -30,7 +30,7 @@ export function trackEvent(action: string, params: Record<string, unknown> = {})
 export function trackCall(location: string = 'global') {
   trackEvent('click_to_call', {
     event_category: 'Lead',
-    event_label: '214-714-4623',
+    event_label: '469-360-7429',
     link_location: location,
     value: 100, // Assigned commercial lead proxy value
   })
@@ -39,7 +39,7 @@ export function trackCall(location: string = 'global') {
 export function trackSms(location: string = 'global') {
   trackEvent('click_to_sms', {
     event_category: 'Lead',
-    event_label: '214-714-4623',
+    event_label: '469-360-7429',
     link_location: location,
   })
 }

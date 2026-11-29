@@ -102,12 +102,12 @@ export const STAGES = [
 
 // ── Process steps ─────────────────────────────────────────────────────────────
 export const PROCESS_STEPS = [
-  { title: 'Free consult & quote', timing: 'Day 1–2',   desc: 'Tell us what you need, or text a photo of your building. You get a written quote with a price range within 24 hours.', you: 'Share your logo, address and opening date.' },
-  { title: 'Site survey',          timing: 'Week 1',    desc: "We measure the wall, photograph the site, check power and read your landlord's sign criteria.",                           you: 'Give us access and your lease sign exhibit.' },
-  { title: 'Design & mockup',      timing: 'Week 1–2',  desc: 'You see your sign on a photo of your actual building, day and night, with sizes and materials called out.',               you: 'Approve the design or ask for changes.' },
-  { title: 'Permits & approvals',  timing: 'Week 2–5',  desc: 'We prepare drawings, get landlord sign-off and file city sign and electrical permits for you.',                           you: 'Sign the landlord approval form.' },
-  { title: 'Fabrication',          timing: 'Week 3–6',  desc: 'Your sign is built, wired with UL-listed LEDs and quality-checked before it leaves the shop.',                           you: 'Nothing. We send progress photos.' },
-  { title: 'Install & aftercare',  timing: '1–2 days',  desc: 'Our licensed crew installs, connects and tests it, then cleans up. Warranty and maintenance plans keep it bright.',       you: 'Flip the switch and open your doors.' },
+  { title: 'Free quote',             timing: 'Day 1–2',  desc: 'Tell us what you need. Get a written quote within 24 hours.' },
+  { title: 'Site survey',            timing: 'Week 1',   desc: 'We measure the site and check power and landlord requirements.' },
+  { title: 'Design & mockup',        timing: 'Week 1–2', desc: 'Review day and night mockups on your building.' },
+  { title: 'Permits & approvals',    timing: 'Week 2–5', desc: 'We coordinate landlord approval and file city permits.' },
+  { title: 'Fabrication',            timing: 'Week 3–6', desc: 'We build and quality-check your sign.' },
+  { title: 'Installation & support', timing: '1–2 days', desc: 'Our licensed crew installs and tests your sign.' },
 ];
 
 // ── Industries ────────────────────────────────────────────────────────────────
@@ -127,7 +127,6 @@ export const COMPARE_ROWS = [
   { feature: 'Permits & landlord approval', us: 'We handle it',         other: 'Varies',                 online: 'You handle it' },
   { feature: 'Licensed electrical install', us: 'Our own crew',         other: 'Often subcontracted',    online: 'You hire someone' },
   { feature: 'Online project tracking', us: 'Live status updates',      other: 'Phone calls',            online: 'Shipping tracking only' },
-  { feature: 'Financing',               us: '12–60 months',             other: 'Rarely',                 online: 'Card only' },
   { feature: 'Warranty & maintenance',  us: 'Multi-year + service plans', other: 'Varies',                 online: 'Product only' },
 ];
 
@@ -135,7 +134,7 @@ export const COMPARE_ROWS = [
 export const HOME_FAQ = [
   {
     q: 'How long does a new sign take?',
-    a: 'Most storefront signs take 4–8 weeks from approval to install. Permits are usually the longest step, so the earlier you start, the better. Banners and window graphics can be ready in days. Use our [Opening-Day Timeline Planner](/toolkit#timeline) to estimate your launch schedule.',
+    a: 'Most storefront signs take 4–8 weeks from approval to install. Permits are usually the longest step, so the earlier you start, the better. Banners and window graphics can be ready in days. See our [sign project process](/process) for the steps from design to installation.',
   },
   {
     q: 'Do you handle permits and landlord approval?',
@@ -152,10 +151,6 @@ export const HOME_FAQ = [
   {
     q: 'Do you repair or relight existing signs?',
     a: 'Yes. LED retrofits, new faces, ballast and power-supply repairs, and scheduled maintenance plans. [Request a repair quote or inspection](/quote?type=repair).',
-  },
-  {
-    q: 'Do you offer financing?',
-    a: 'Yes, 12–60 month terms through our lending partner. Applying does not change your quote. Explore our [commercial sign financing options](/financing).',
   },
 ];
 

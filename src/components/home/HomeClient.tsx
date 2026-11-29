@@ -8,17 +8,19 @@ import StagesSection from '@/components/home/StagesSection'
 import SignTypesGrid from '@/components/home/SignTypesGrid'
 import LocationsSection from '@/components/home/LocationsSection'
 import ProjectsSection from '@/components/home/ProjectsSection'
-import EstimateSection from '@/components/home/EstimateSection'
 import ProcessSteps from '@/components/home/ProcessSteps'
 import FeaturedProjectsSection from '@/components/home/FeaturedProjectsSection'
 import IndustriesSection from '@/components/home/IndustriesSection'
 import ComparisonTable from '@/components/home/ComparisonTable'
 import ReviewCarousel from '@/components/home/ReviewCarousel'
-import FinancingSection from '@/components/home/FinancingSection'
 import GuidesSection from '@/components/home/GuidesSection'
 import HomeFAQ from '@/components/home/HomeFAQ'
 import BottomCTA from '@/components/home/BottomCTA'
 import FontSwitcher, { FontChoice } from '@/components/common/FontSwitcher'
+import { FEATURED_PROJECTS, PROJECTS } from '@/data/projectsData'
+
+const featuredProjectIds = new Set(FEATURED_PROJECTS.map(({ id }) => id))
+const galleryProjects = PROJECTS.filter(({ id }) => !featuredProjectIds.has(id))
 
 export default function HomeClient() {
   const [font, setFont] = useState<FontChoice>('jakarta')
@@ -30,7 +32,7 @@ export default function HomeClient() {
     const targets = root.querySelectorAll<HTMLElement>(
       `${mobile
         ? '.home-motion > section:not(.hero):not(.client-strip) .wrap > *:not(.case-grid), .case-grid > .case-card'
-        : '.home-motion > section:not(.hero):not(.client-strip) .wrap > *'}, .home-motion > section:not(.hero):not(.client-strip) .head-row > *, #signGrid > .card, #indGrid > .card, .featured-project, .loc-box, .process-step, .guide-card`
+        : '.home-motion > section:not(.hero):not(.client-strip) .wrap > *'}, .home-motion > section:not(.hero):not(.client-strip) .head-row > *, #indGrid > .card, .loc-box, .process-step, .guide-card`
     )
     if (!('IntersectionObserver' in window)) return
 
@@ -44,6 +46,7 @@ export default function HomeClient() {
     }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' })
 
     targets.forEach((target) => {
+      if (target.id === 'signGrid') return
       const siblings = target.parentElement?.children
       const order = siblings ? Array.prototype.indexOf.call(siblings, target) % 4 : 0
       target.style.setProperty('--motion-order', String(order))
@@ -84,14 +87,12 @@ export default function HomeClient() {
       <SignTypesGrid />
       <StagesSection />
       <LocationsSection />
-      <ProjectsSection />
-      <EstimateSection />
+      <ProjectsSection projects={galleryProjects} />
       <ProcessSteps />
       <FeaturedProjectsSection />
       <IndustriesSection />
       <ComparisonTable />
       <ReviewCarousel />
-      <FinancingSection />
       <GuidesSection />
       <HomeFAQ />
       <BottomCTA />

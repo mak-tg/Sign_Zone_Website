@@ -4,11 +4,11 @@ import Link from 'next/link'
 import { PROJECTS, type ProjectItem } from '@/data/projectsData'
 
 const HERO_PROJECT_IDS = [
-  'burn-boot-camp',
-  'malani-jewelers',
+  'hand-and-stone',
+  'wings-over-usa',
   'inso-kitchen',
   'fix-dental',
-  'arwa-coffee',
+  'gracie-barra',
   'blimpie-coldstone',
 ]
 
@@ -19,10 +19,6 @@ const CATEGORY_LABELS: Record<ProjectItem['category'], string> = {
   storefront: 'Storefront Signs',
   interior: 'Interior Signs',
   wrap: 'Vehicle Wraps',
-}
-
-const DISPLAY_NAMES: Record<string, string> = {
-  'malani-jewelers': 'Malani Jewelers',
 }
 
 export default function HeroProjectSlideshow() {
@@ -91,7 +87,6 @@ export default function HeroProjectSlideshow() {
                 width: '100%',
                 height: '100%',
                 objectFit: 'cover',
-                objectPosition: slide.id === 'malani-jewelers' ? 'center 30%' : 'center center',
                 opacity: idx === active ? 1 : 0,
                 transform: idx === active ? 'scale(1)' : 'scale(1.035)',
                 transition: 'opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1)',
@@ -200,7 +195,7 @@ export default function HeroProjectSlideshow() {
                 textShadow: '0 2px 12px rgba(0, 0, 0, 0.75)',
               }}
             >
-              {DISPLAY_NAMES[current.id] ?? current.name}
+              {current.name}
             </div>
             <p
               style={{

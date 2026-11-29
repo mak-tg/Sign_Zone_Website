@@ -81,9 +81,9 @@ export default function Footer() {
 
         <nav aria-label="Plan">
           <strong>Plan</strong>
-          <Link href="/toolkit">Sign Toolkit</Link>
+          <Link href="/guides/dfw-sign-permits-explained">DFW sign permits</Link>
           <Link href="/process">How it works</Link>
-          <Link href="/financing">Financing</Link>
+          <Link href="/quote">Get a free quote</Link>
           <Link href="/guides">Guides</Link>
           <Link href="/sign-repair">Repair &amp; maintenance</Link>
           <Link href="/franchise-signs">Multi-location programs</Link>
@@ -93,10 +93,10 @@ export default function Footer() {
 
         <div className="col">
           <strong>Talk to us</strong>
-          <a href="tel:2147144623" style={{ color: 'var(--hl)', fontWeight: 700, fontSize: 18 }}>
-            214-714-4623
+          <a href="tel:4693607429" style={{ color: 'var(--hl)', fontWeight: 700, fontSize: 18 }}>
+            469-360-7429
           </a>
-          <a href="mailto:Alex@signzoneusa.com">Alex@signzoneusa.com</a>
+          <a href="mailto:shay@signzoneusa.com">shay@signzoneusa.com</a>
           <span>Mon–Fri · 8:00 AM – 6:00 PM</span>
           <Link
             href="/contact"

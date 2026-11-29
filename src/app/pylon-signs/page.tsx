@@ -128,7 +128,7 @@ export default function PylonSignsPage() {
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=pylon">Quote my pylon sign</Link>
-                <Link className="btn btn-ghost" href="/toolkit#distance">Check viewing distance</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See heights and viewing distances</Link>
               </div>
             </div>
 
@@ -208,9 +208,9 @@ export default function PylonSignsPage() {
           <div className="head-row">
             <div>
               <div className="eyebrow">Height &amp; visibility guide</div>
-              <h2 className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign height affects reading distance and price.</h2>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign height affects reading distance and price.</h2>
             </div>
-            <Link className="btn btn-dark" href="/toolkit#distance">Open visibility calculator</Link>
+            <Link className="btn btn-dark" href="/quote?type=pylon">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -274,7 +274,7 @@ export default function PylonSignsPage() {
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
             <Link className="btn btn-dark" href="/quote?type=pylon">Get my free mockup</Link>
-            <a className="btn btn-ghost" href="tel:2147144623">214-714-4623</a>
+            <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>
       </section>

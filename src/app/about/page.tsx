@@ -126,7 +126,7 @@ export default function AboutPage() {
             Need a sign for your business?
           </h2>
           <p style={{ fontSize: 17, color: 'var(--dsub)', margin: '16px 0 32px' }}>
-            Call Alex directly at 214-714-4623 or submit your project details for a written proposal within 24 hours.
+            Call us at 469-360-7429 or submit your project details for a written proposal within 24 hours.
           </p>
           <div className="btn-row" style={{ justifyContent: 'center', gap: 14 }}>
             <Link href="/quote" className="btn btn-blue">Get my free quote</Link>

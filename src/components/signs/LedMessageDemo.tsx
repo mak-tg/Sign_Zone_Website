@@ -20,7 +20,7 @@ export const LED_STYLES: LedStyle[] = [
     label: '10mm Full-Color',
     badge: '10mm Pitch · Auto-Dimming',
     title: 'OPEN ENROLLMENT',
-    subtitle: 'TOURS DAILY · 214-714-4623',
+    subtitle: 'TOURS DAILY · 469-360-7429',
     desc: 'High-density 10mm pixel pitch delivering crisp photography, smooth video, and sharp small text for mid-speed arterial roads.',
     best: 'Schools, churches, retail plazas',
     cost: 'Baseline ($9.5k – $24k)',

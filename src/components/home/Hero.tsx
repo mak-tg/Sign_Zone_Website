@@ -13,7 +13,7 @@ export default function Hero() {
         <div className="hero-copy" style={{ flex: '1 1 480px', minWidth: 0 }}>
           <span className="pill">
             <span className="dot" />
-            Custom Sign Company in Dallas–Fort Worth, TX · Since 2011
+            <span>Custom Sign Company in Dallas–Fort Worth, TX · Since&nbsp;2011</span>
           </span>
           <h1 className="disp">
             Custom signs that help your business{' '}
@@ -53,8 +53,8 @@ export default function Hero() {
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </Link>
-            <Link href="/#estimate" className="btn btn-ghost">
-              Estimate my sign in 60 seconds
+            <Link href="/signs" className="btn btn-ghost">
+              Explore sign types
             </Link>
           </div>
           <ul className="ticks">

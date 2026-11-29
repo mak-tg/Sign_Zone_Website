@@ -69,7 +69,13 @@ export function ProjectCard({ project }: { project: ProjectItem }) {
   )
 }
 
-export default function ProjectsSection({ asH1 = false }: { asH1?: boolean }) {
+export default function ProjectsSection({
+  asH1 = false,
+  projects = PROJECTS,
+}: {
+  asH1?: boolean
+  projects?: readonly ProjectItem[]
+}) {
   return (
     <section className="light sec" id="projects">
       <div className="wrap">
@@ -84,7 +90,7 @@ export default function ProjectsSection({ asH1 = false }: { asH1?: boolean }) {
         </p>
 
         <div className="case-grid">
-          {PROJECTS.map((project) => (
+          {projects.map((project) => (
             <ProjectCard project={project} key={project.id} />
           ))}
         </div>
