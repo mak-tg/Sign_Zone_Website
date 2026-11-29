@@ -1002,7 +1002,12 @@ html[data-theme="light"] .hero-wave-traces {
   .featured-project-copy { text-align: center; }
   .featured-project-lead .featured-project-copy { align-items: center; padding: 24px; }
   .featured-project h3 { justify-content: center; }
-  .featured-project-action { align-self: stretch; justify-content: center; margin-top: 19px; }
+  .featured-project-lead .featured-project-action {
+    width: 100%;
+    align-self: center;
+    justify-content: center;
+    margin-top: 19px;
+  }
 }
 .case-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 38px; align-items: start; }
 .case-card {
