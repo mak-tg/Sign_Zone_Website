@@ -1,14 +1,11 @@
 import Link from 'next/link'
+import HeroBackgroundVideo from './HeroBackgroundVideo'
 import HeroProjectSlideshow from './HeroProjectSlideshow'
-import HeroMotionBackdrop from './HeroMotionBackdrop'
 
 export default function Hero() {
   return (
-    <section className="hero dark">
-      <HeroMotionBackdrop />
-      <div className="hero-overlay" aria-hidden="true" />
-      <div className="stripes" style={{ top: -80, right: -120 }} />
-
+    <section className="hero light">
+      <HeroBackgroundVideo />
       <div className="wrap">
         <div className="hero-copy" style={{ flex: '1 1 480px', minWidth: 0 }}>
           <span className="pill">
@@ -17,7 +14,7 @@ export default function Hero() {
           </span>
           <h1 className="disp">
             Custom signs that help your business{' '}
-            <span style={{ color: 'var(--elec)' }}>stand out.</span>
+            <span>stand out.</span>
           </h1>
           <p className="sub">
             Sign Zone is a premier commercial sign company in{' '}

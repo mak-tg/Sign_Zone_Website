@@ -18,6 +18,7 @@ import HomeFAQ from '@/components/home/HomeFAQ'
 import BottomCTA from '@/components/home/BottomCTA'
 import FontSwitcher, { FontChoice } from '@/components/common/FontSwitcher'
 import { FEATURED_PROJECTS, PROJECTS } from '@/data/projectsData'
+import { observeGridReveals } from '@/lib/observeGridReveals'
 
 const featuredProjectIds = new Set(FEATURED_PROJECTS.map(({ id }) => id))
 const galleryProjects = PROJECTS.filter(({ id }) => !featuredProjectIds.has(id))
@@ -28,11 +29,8 @@ export default function HomeClient() {
   useEffect(() => {
     const root = document.querySelector('.home-motion')
     if (!root) return
-    const mobile = window.matchMedia('(max-width: 760px)').matches
     const targets = root.querySelectorAll<HTMLElement>(
-      `${mobile
-        ? '.home-motion > section:not(.hero):not(.client-strip) .wrap > *:not(.case-grid), .case-grid > .case-card'
-        : '.home-motion > section:not(.hero):not(.client-strip) .wrap > *'}, .home-motion > section:not(.hero):not(.client-strip) .head-row > *, #indGrid > .card, .loc-box, .process-step, .guide-card`
+      '.home-motion > section:not(.hero):not(.client-strip) .wrap > *:not(#signGrid, .case-grid, .featured-projects-grid), .home-motion > section:not(.hero):not(.client-strip) .head-row > *, #indGrid > .card, .loc-box, .process-step, .guide-card'
     )
     if (!('IntersectionObserver' in window)) return
 
@@ -46,36 +44,20 @@ export default function HomeClient() {
     }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' })
 
     targets.forEach((target) => {
-      if (target.id === 'signGrid') return
       const siblings = target.parentElement?.children
       const order = siblings ? Array.prototype.indexOf.call(siblings, target) % 4 : 0
       target.style.setProperty('--motion-order', String(order))
       target.classList.add('motion-reveal')
       observer.observe(target)
     })
-    return () => observer.disconnect()
-  }, [])
-
-  useEffect(() => {
-    const hero = document.querySelector<HTMLElement>('.home-motion .hero')
-    if (!hero) return
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
-    let frame = 0
-    const update = () => {
-      frame = 0
-      const offset = reducedMotion.matches ? 0 : Math.min(window.scrollY * 0.16, 64)
-      hero.style.setProperty('--hero-parallax', `${offset}px`)
-    }
-    const onScroll = () => {
-      if (!frame && window.scrollY < hero.offsetHeight + 100) frame = requestAnimationFrame(update)
-    }
-    update()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    reducedMotion.addEventListener('change', update)
+    const projectGrid = root.querySelector<HTMLElement>('#projects .case-grid')
+    const disconnectProjects = projectGrid && observeGridReveals(projectGrid, '.case-card')
+    const featuredGrid = root.querySelector<HTMLElement>('#featured-projects .featured-projects-grid')
+    const disconnectFeatured = featuredGrid && observeGridReveals(featuredGrid, '.featured-project')
     return () => {
-      window.removeEventListener('scroll', onScroll)
-      reducedMotion.removeEventListener('change', update)
-      if (frame) cancelAnimationFrame(frame)
+      observer.disconnect()
+      disconnectProjects?.()
+      disconnectFeatured?.()
     }
   }, [])
 
