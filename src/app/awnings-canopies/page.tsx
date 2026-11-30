@@ -66,17 +66,17 @@ const AWNING_MOUNTS = [
 ]
 
 const AWNING_SIZES = [
-  { h: '6 ft – 8 ft Single Door', readable: '120 ft', stands: '45 ft', range: '$1,800 – $3,400', use: 'Single retail entries, suite doors, small cafes' },
-  { h: '10 ft – 16 ft Storefront', readable: '200 ft', stands: '75 ft', range: '$3,200 – $6,500', use: 'Standard strip center bays, restaurants, salons' },
-  { h: '20 ft – 30 ft Wide Span', readable: '300 ft', stands: '110 ft', range: '$5,800 – $12,000+', use: 'Corner storefronts, patios, multi-bay retail' },
-  { h: 'Backlit Vinyl Upgrade', readable: '320 ft', stands: '130 ft', range: '+30% – 40%', use: 'Evening visibility, theaters, 24-hour businesses' },
-  { h: 'Metal Tie-Rod Canopy', readable: '240 ft', stands: '90 ft', range: '$4,800 – $14,000+', use: 'Modern medical offices and corporate lobbies' },
+  { h: '6 ft – 8 ft Single Door', readable: '120 ft', stands: '45 ft', use: 'Single retail entries, suite doors, small cafes' },
+  { h: '10 ft – 16 ft Storefront', readable: '200 ft', stands: '75 ft', use: 'Standard strip center bays, restaurants, salons' },
+  { h: '20 ft – 30 ft Wide Span', readable: '300 ft', stands: '110 ft', use: 'Corner storefronts, patios, multi-bay retail' },
+  { h: 'Backlit Vinyl Upgrade', readable: '320 ft', stands: '130 ft', use: 'Evening visibility, theaters, 24-hour businesses' },
+  { h: 'Metal Tie-Rod Canopy', readable: '240 ft', stands: '90 ft', use: 'Modern medical offices and corporate lobbies' },
 ]
 
 const AWNING_FAQ = [
   {
     q: 'How long do commercial Sunbrella and vinyl awnings last in Texas?',
-    a: 'Woven Sunbrella acrylic fabric typically lasts 8 to 12+ years against intense Texas UV exposure, while the underlying welded aluminum frame lasts decades. Recovering an existing frame is fast and economical.',
+    a: 'Woven Sunbrella acrylic fabric typically lasts 8 to 12+ years against intense Texas UV exposure, while the underlying welded aluminum frame lasts decades. If the frame is in good condition, we can replace the fabric and keep the existing structure.',
   },
   {
     q: 'Do commercial awnings count toward my city sign square-footage allowance?',
@@ -120,14 +120,13 @@ export default function AwningsCanopiesPage() {
                 Custom-welded architectural shade with crisp printed or illuminated lettering. Keep guests cool, lower storefront AC glare, and add unmistakable curb presence.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$2.2k – $12k+</dd></div>
                 <div><dt>Timeline</dt><dd>3 – 6 weeks</dd></div>
                 <div><dt>Fabric life</dt><dd>8 – 12+ yrs UV</dd></div>
                 <div><dt>Frame</dt><dd>Welded 6061 Alu</dd></div>
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=help">Quote my awning</Link>
-                <Link className="btn btn-ghost" href="#size-guide">See awning sizes and budgets</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See awning sizes</Link>
               </div>
             </div>
 
@@ -195,10 +194,10 @@ export default function AwningsCanopiesPage() {
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Typical awning spans and budgets.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Awning spans and typical applications.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=help">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=help">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -207,7 +206,6 @@ export default function AwningsCanopiesPage() {
                   <th scope="col">Awning span</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Stands out up to</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -217,14 +215,12 @@ export default function AwningsCanopiesPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Pricing includes welded aluminum framing, Sunbrella or backlit vinyl covering, custom graphics, and standard installation.</p>
         </div>
       </section>
 
@@ -251,14 +247,14 @@ export default function AwningsCanopiesPage() {
         </div>
       </section>
 
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>Give your storefront shade and presence.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Free on-site measurement, fabric swatch review, and quote within 24 hours.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=help">Get my free mockup</Link>
+            <Link className="btn btn-blue" href="/quote?type=help">Get my free mockup</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

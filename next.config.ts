@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: '/guides/commercial-sign-cost-dfw',
+        destination: '/quote',
+        permanent: true,
+      },
+      {
         source: '/financing',
         destination: '/contact',
         permanent: true,

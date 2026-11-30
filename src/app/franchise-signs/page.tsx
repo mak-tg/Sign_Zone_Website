@@ -85,7 +85,7 @@ export default function FranchiseSignsPage() {
             <div style={{ borderLeft: '3px solid var(--blue)', paddingLeft: 20 }}>
               <h3 style={{ fontSize: 20, fontWeight: 700, color: '#0f172a', margin: '0 0 10px' }}>Build signs in batches</h3>
               <p style={{ fontSize: 15, lineHeight: 1.6, color: '#64748b', margin: 0 }}>
-                Fabricate sign components in volume to achieve cost efficiencies, then stage them in our facility for coordinated delivery precisely when each location&apos;s general contractor completes exterior facade framing.
+                Fabricate sign components in coordinated batches, then stage them in our facility for coordinated delivery precisely when each location&apos;s general contractor completes exterior facade framing.
               </p>
             </div>
 
@@ -144,7 +144,7 @@ export default function FranchiseSignsPage() {
           </div>
 
           <div style={{ marginTop: 40, textAlign: 'center' }}>
-            <Link href="/projects" className="btn btn-ghost">
+            <Link href="/projects" className="btn btn-blue">
               Browse All 30 Local Sign Case Studies →
             </Link>
           </div>

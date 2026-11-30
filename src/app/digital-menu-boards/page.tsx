@@ -66,11 +66,11 @@ const MENU_MOUNTS = [
 ]
 
 const MENU_SIZES = [
-  { h: 'Single 50" Portrait Promo', readable: '25 ft', stands: 'Counter', range: '$1,400 – $2,400', use: 'Specials boards, loyalty promos, pickup queues' },
-  { h: '3-Screen 50" Indoor Array', readable: '40 ft', stands: 'Dining room', range: '$3,800 – $6,500', use: 'Standard QSR, coffee shops, fast-casual dining' },
-  { h: '4–5 Screen Wide Counter', readable: '50 ft', stands: 'Full store', range: '$5,500 – $9,500', use: 'Full-menu restaurants, food halls, cafeterias' },
-  { h: 'Dual Outdoor Drive-Thru', readable: '60 ft', stands: 'Drive lane', range: '$8,500 – $16,000+', use: 'High-bright sunlight-readable drive-thru pedestals' },
-  { h: 'Multi-Store Cloud Rollout', readable: 'Fleet-wide', stands: 'Cloud sync', range: 'Custom package', use: 'Franchise chains syncing pricing across DFW' },
+  { h: 'Single 50" Portrait Promo', readable: '25 ft', stands: 'Counter', use: 'Specials boards, loyalty promos, pickup queues' },
+  { h: '3-Screen 50" Indoor Array', readable: '40 ft', stands: 'Dining room', use: 'Standard QSR, coffee shops, fast-casual dining' },
+  { h: '4–5 Screen Wide Counter', readable: '50 ft', stands: 'Full store', use: 'Full-menu restaurants, food halls, cafeterias' },
+  { h: 'Dual Outdoor Drive-Thru', readable: '60 ft', stands: 'Drive lane', use: 'High-bright sunlight-readable drive-thru pedestals' },
+  { h: 'Multi-Store Cloud Rollout', readable: 'Fleet-wide', stands: 'Cloud sync', use: 'Franchise chains syncing pricing across DFW' },
 ]
 
 const MENU_FAQ = [
@@ -120,7 +120,6 @@ export default function DigitalMenuBoardsPage() {
                 Commercial 24/7 indoor arrays and sunlight-readable drive-thru displays. Update prices, daypart menus, and specials across one or fifty stores from your phone.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$1.4k – $16k+</dd></div>
                 <div><dt>Turnaround</dt><dd>1 – 3 weeks</dd></div>
                 <div><dt>Displays</dt><dd>24/7 Commercial</dd></div>
                 <div><dt>Updates</dt><dd>Mobile Cloud CMS</dd></div>
@@ -194,10 +193,10 @@ export default function DigitalMenuBoardsPage() {
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Turnkey menu board packages and budgets.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Digital menu board configurations.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=digital">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=digital">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -206,7 +205,6 @@ export default function DigitalMenuBoardsPage() {
                   <th scope="col">System configuration</th>
                   <th scope="col">Viewing distance</th>
                   <th scope="col">Placement</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -216,14 +214,12 @@ export default function DigitalMenuBoardsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Pricing includes commercial-grade displays, zero-gap mounting hardware, media players, and professional DFW installation.</p>
         </div>
       </section>
 
@@ -250,14 +246,14 @@ export default function DigitalMenuBoardsPage() {
         </div>
       </section>
 
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>Upgrade to effortless menu updates.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Free counter layout review, menu screen demo, and written quote in 24 hours.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=digital">Get my free quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=digital">Get my free quote</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

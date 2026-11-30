@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Get a Free Commercial Sign Quote | Sign Zone DFW',
     description:
-      'Request your free written estimate with local permitting and installation included.',
+      'Request your free written quote with local permitting and installation included.',
     url: 'https://www.signzoneusa.com/quote',
   },
 }

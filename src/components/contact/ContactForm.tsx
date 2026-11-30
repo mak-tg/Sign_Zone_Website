@@ -84,7 +84,7 @@ export default function ContactForm() {
           Message Received
         </h3>
         <p style={{ fontSize: 16, lineHeight: 1.6, color: 'var(--muted)', margin: '0 0 24px', maxWidth: 440, marginLeft: 'auto', marginRight: 'auto' }}>
-          Thank you, <strong>{formData.name || 'there'}</strong>. Your project details have been sent to our estimating team. An estimator will review your inquiry and follow up within 24 hours.
+          Thank you, <strong>{formData.name || 'there'}</strong>. Your project details have been sent to our project team. A sign specialist will review your inquiry and follow up within 24 hours.
         </p>
         <div style={{ padding: '16px 20px', background: 'var(--paper)', borderRadius: 10, border: '1px solid var(--soft)', display: 'inline-block', fontSize: 14.5 }}>
           Need urgent assistance? Call us at{' '}
@@ -109,7 +109,7 @@ export default function ContactForm() {
               setAttachments([])
               setStatus('idle')
             }}
-            className="btn btn-line"
+            className="btn btn-ghost"
             style={{ fontSize: 14 }}
           >
             Send Another Message
@@ -135,7 +135,7 @@ export default function ContactForm() {
           Send Us a Message
         </h3>
         <p style={{ fontSize: 14.5, color: 'var(--muted)', margin: 0 }}>
-          Fill out the details below and an estimator will reach out within 24 business hours.
+          Fill out the details below and a sign specialist will reach out within 24 business hours.
         </p>
       </div>
 
@@ -319,7 +319,7 @@ export default function ContactForm() {
             style={{ marginTop: 2, width: 16, height: 16, accentColor: 'var(--blue)' }}
           />
           <span>
-            I agree to receive communications regarding my sign estimate from Sign Zone. We respect your privacy and never share information with third parties.
+            I agree to receive communications regarding my sign inquiry from Sign Zone. We respect your privacy and never share information with third parties.
           </span>
         </label>
       </div>

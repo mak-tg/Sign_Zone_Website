@@ -66,11 +66,11 @@ const WINDOW_MOUNTS = [
 ]
 
 const WINDOW_SIZES = [
-  { h: 'Entry Door Logo & Hours', readable: '30 ft', stands: '15 ft', range: '$180 – $380', use: 'Storefront entry doors, suite numbers, hours' },
-  { h: '2–3 Storefront Panes', readable: '80 ft', stands: '40 ft', range: '$450 – $1,100', use: 'Service lists, promotional callouts, frosted bands' },
-  { h: 'Full Perforated Storefront', readable: '160 ft', stands: '80 ft', range: '$1,100 – $2,800', use: 'Fitness studios, salons, quick-service dining' },
-  { h: 'Seasonal Promo Vinyl', readable: '100 ft', stands: '50 ft', range: '$300 – $900', use: 'Short-term campaigns, grand openings, leasing' },
-  { h: 'Interior Glass Suite', readable: '40 ft', stands: '20 ft', range: '$650 – $2,200', use: 'Conference room frosted privacy & brand strips' },
+  { h: 'Entry Door Logo & Hours', readable: '30 ft', stands: '15 ft', use: 'Storefront entry doors, suite numbers, hours' },
+  { h: '2–3 Storefront Panes', readable: '80 ft', stands: '40 ft', use: 'Service lists, promotional callouts, frosted bands' },
+  { h: 'Full Perforated Storefront', readable: '160 ft', stands: '80 ft', use: 'Fitness studios, salons, quick-service dining' },
+  { h: 'Seasonal Promo Vinyl', readable: '100 ft', stands: '50 ft', use: 'Short-term campaigns, grand openings, leasing' },
+  { h: 'Interior Glass Suite', readable: '40 ft', stands: '20 ft', use: 'Conference room frosted privacy & brand strips' },
 ]
 
 const WINDOW_FAQ = [
@@ -120,7 +120,6 @@ export default function WindowGraphicsPage() {
                 Entry door hours, full-color perforated window film, and frosted privacy glass. Fast turnaround that turns empty storefront glass into 24/7 street-level marketing.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$200 – $3k+</dd></div>
                 <div><dt>Turnaround</dt><dd>3 – 5 days</dd></div>
                 <div><dt>Material</dt><dd>3M UV Vinyl</dd></div>
                 <div><dt>Options</dt><dd>Perf / Frosted</dd></div>
@@ -194,10 +193,10 @@ export default function WindowGraphicsPage() {
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Storefront glass packages and budgets.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Window graphic options for storefront glass.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=window">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=window">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -206,7 +205,6 @@ export default function WindowGraphicsPage() {
                   <th scope="col">Package scope</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Stands out up to</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -216,14 +214,12 @@ export default function WindowGraphicsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Pricing includes glass prep, custom vinyl printing/cutting, UV lamination on printed graphics, and DFW installation.</p>
         </div>
       </section>
 
@@ -250,14 +246,14 @@ export default function WindowGraphicsPage() {
         </div>
       </section>
 
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>Make your storefront glass work for you.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Free on-site glass measurement, layout proof, and 24-hour quote.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=window">Get my free mockup</Link>
+            <Link className="btn btn-blue" href="/quote?type=window">Get my free mockup</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

@@ -8,7 +8,6 @@ export interface StorefrontStyle {
   subtext: string
   desc: string
   best: string
-  cost: string
   bg: string
   type: 'lightbox' | 'blade' | 'contour' | 'awning'
 }
@@ -21,7 +20,6 @@ export const STOREFRONT_STYLES: StorefrontStyle[] = [
     subtext: 'ORGANIC GROCERY & DELI',
     desc: 'Heavy-gauge aluminum frame with an unbreakable polycarbonate face. Internal 12V LEDs brightly illuminate your entire logo in vivid color.',
     best: 'Strip centers, grocery, service businesses',
-    cost: 'Most Economical',
     bg: '#0A0F1D',
     type: 'lightbox',
   },
@@ -32,7 +30,6 @@ export const STOREFRONT_STYLES: StorefrontStyle[] = [
     subtext: 'FRESH BREAD & COFFEE',
     desc: 'Double-sided sign mounted perpendicular to your storefront facade. Catches pedestrians walking along the sidewalk before they pass your door.',
     best: 'Downtown districts, pedestrian strips',
-    cost: 'Moderate',
     bg: '#080C16',
     type: 'blade',
   },
@@ -43,7 +40,6 @@ export const STOREFRONT_STYLES: StorefrontStyle[] = [
     subtext: 'HAIR · NAILS · ESTHETICS',
     desc: 'Custom CNC-routed cabinet welded exactly to the outline of your logo typography and emblem for a premium architectural silhouette.',
     best: 'Boutiques, salons, specialty dining',
-    cost: '+25% vs. rectangle',
     bg: '#060A14',
     type: 'contour',
   },
@@ -54,7 +50,6 @@ export const STOREFRONT_STYLES: StorefrontStyle[] = [
     subtext: 'SPECIALTY COFFEE ROASTERS',
     desc: 'Commercial-grade canvas or rigid metal awning providing pedestrian shade while displaying crisp storefront branding across the valance.',
     best: 'Cafes, bistros, boutique retail',
-    cost: 'Varies by width',
     bg: '#0B101E',
     type: 'awning',
   },
@@ -256,8 +251,6 @@ export default function StorefrontDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

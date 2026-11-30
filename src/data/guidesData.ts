@@ -24,91 +24,26 @@ export interface GuideArticle {
 }
 
 export const GUIDES_ARTICLES: Record<string, GuideArticle> = {
-  'commercial-sign-cost-dfw': {
-    slug: 'commercial-sign-cost-dfw',
-    title: 'How much does a business sign cost in Dallas–Fort Worth? (2026 guide)',
-    metaTitle: 'Commercial Business Sign Cost in DFW (2026 Pricing Guide) | Sign Zone',
-    metaDesc:
-      'Realistic 2026 pricing for commercial signs in Dallas–Fort Worth: front-lit & halo-lit channel letters, monument signs, storefront cabinets, permits, and crane installation.',
-    tag: 'Cost Guide',
-    readTime: '8 min read',
-    updatedText: 'Updated for 2026',
-    publishedDate: 'January 2026',
-    summary:
-      'A complete, transparent cost breakdown for commercial business signage in the Dallas–Fort Worth Metroplex. Learn what [channel letters](/channel-letters), [monument signs](/monument-signs), and [storefront cabinets](/storefront-signs) actually cost including engineering, [municipal permits](/guides/dfw-sign-permits-explained), and electrical installation.',
-    keyTakeaways: [
-      'Standard LED channel letters for a typical DFW retail storefront range from $3,500 to $8,500 installed.',
-      'Freestanding monument signs start around $6,500 for single-tenant masonry bases and reach $25,000+ for illuminated multi-tenant pylons.',
-      'Municipal sign permits in North Texas cities add $400 to $1,800 depending on engineering wind-load requirements.',
-      'Energy-efficient commercial LEDs cost under $15 per month to illuminate 12 hours every night.',
-    ],
-    sections: [
-      {
-        heading: 'How much business signs cost in North Texas',
-        content: [
-          'When budgeting for commercial exterior signage in Dallas–Fort Worth, prices are determined by five primary variables: physical dimensions, letter construction type, LED illumination style, mounting substrate (direct mount vs raceway), and municipal permit engineering fees.',
-          'Below is a realistic pricing baseline based on hundreds of completed commercial installations across Dallas, Collin, Tarrant, and Denton counties:',
-        ],
-        table: {
-          headers: ['Sign Type', 'Typical Size', 'Installed Price Range', 'Best Suited For'],
-          rows: [
-            ['[Front-Lit LED Channel Letters](/channel-letters)', '12–18 ft width, 18–24" letters', '$3,500 – $7,200', 'Retail centers, strip malls, restaurants'],
-            ['[Halo-Lit (Reverse) Channel Letters](/channel-letters)', '10–16 ft width, architectural', '$4,500 – $9,500', 'Boutiques, dental clinics, luxury corporate'],
-            ['[Combination Front/Back Lit](/channel-letters)', 'Multi-layer 3D illuminated', '$6,000 – $12,500', 'Flagship dining, entertainment venues'],
-            ['[Storefront Lightbox Cabinet](/storefront-signs)', '3 ft x 10 ft extruded aluminum', '$2,800 – $5,500', 'Industrial parks, gas stations, strip centers'],
-            ['[Masonry Monument Sign](/monument-signs)', '6 ft height x 8 ft width', '$7,500 – $18,000', 'Office parks, medical plazas, shopping hubs'],
-            ['[Multi-Tenant Pylon Sign](/pylon-signs)', '20–35 ft highway freestanding', '$18,000 – $65,000+', 'Highways (US-75, I-35, I-30, SH-114)'],
-          ],
-        },
-      },
-      {
-        heading: 'Other costs: permits, plans, and electrical work',
-        content: [
-          'Many out-of-state sign brokers quote letter fabrication alone, leaving business owners surprised by installation and permit fees later.',
-          'In Texas, electrical sign work requires a licensed TDLR electrical sign contractor. Turnkey commercial signage budgets should always account for:',
-        ],
-        list: [
-          'City Permit Fees ($150 – $650 paid directly to the municipality).',
-          'Wind-Load Engineering Stamps ($350 – $750 for hurricane-grade 115 MPH structural calculations required in cities like Frisco and Plano).',
-          'Primary Electrical Hookup ($250 – $800 to bring dedicated 120V/20A power to the sign disconnect switch).',
-          'Boom Truck & Crane Rigging ($600 – $1,800 for multi-story facade installations).',
-        ],
-      },
-      {
-        heading: 'How to get more value from your sign',
-        content: [
-          'According to the U.S. Small Business Administration (SBA), an on-premise business sign is your most cost-effective marketing medium, delivering impressions at under $0.20 per thousand views.',
-          'To maximize your return, prioritize letter height: at 45 MPH along suburban corridors like Preston Road or Cooper Street, drivers need at least 18-to-24 inch letters to read your business name safely. Read our [guide to sign visibility](/guides/colors-fonts-lighting-road-visibility) for more on letter sizing.',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        q: 'How long does a commercial sign take from deposit to installation?',
-        a: 'Typically 3 to 6 weeks. The longest step is usually city permit approvals (which take 1 to 3 weeks depending on the municipality). See our [project process](/process) for the steps and typical timing.',
-      },
-    ],
-  },
   'channel-letters-vs-cabinet-signs': {
     slug: 'channel-letters-vs-cabinet-signs',
     title: 'Channel letters or cabinet signs: which is right for your storefront?',
-    metaTitle: 'Channel Letters vs Cabinet Signs: Pros, Cons & Cost | Sign Zone DFW',
+    metaTitle: 'Channel Letters vs Cabinet Signs: Lighting, Design & Installation | Sign Zone DFW',
     metaDesc:
-      'Comparing LED channel letters and storefront cabinet signs for North Texas commercial properties: cost, aesthetics, landlord criteria, and municipal code compliance.',
+      'Comparing LED channel letters and storefront cabinet signs for North Texas commercial properties: lighting, aesthetics, landlord criteria, and municipal code compliance.',
     tag: 'Comparison',
     readTime: '6 min read',
     publishedDate: 'February 2026',
     summary:
-      'Deciding between 3D LED channel letters and extruded aluminum cabinet lightboxes? Here is an objective comparison of construction, cost, nighttime visibility, and landlord criteria across Dallas–Fort Worth.',
+      'Deciding between 3D LED channel letters and extruded aluminum cabinet lightboxes? Here is an objective comparison of construction, nighttime visibility, and landlord criteria across Dallas–Fort Worth.',
     keyTakeaways: [
       'Over 85% of modern DFW shopping centers and Class-A retail developments require individual channel letters.',
-      'Cabinet signs offer a lower upfront price point ($2,800–$5,500) and allow full-color logos on a single face.',
+      'Cabinet signs allow full-color logos and detailed artwork on a single face.',
       'Channel letters provide premium architectural depth and superior nighttime contrast from passing traffic.',
       'Channel letters can be mounted on a raceway to minimize wall penetrations on leased commercial facades.',
     ],
     sections: [
       {
-        heading: 'Compare features, costs, and landlord rules',
+        heading: 'Compare sign features and landlord rules',
         content: [
           'Choosing the right storefront signage is both an aesthetic decision and a lease compliance requirement.',
           'Here is how the two primary commercial exterior sign types compare:',
@@ -116,12 +51,11 @@ export const GUIDES_ARTICLES: Record<string, GuideArticle> = {
         table: {
           headers: ['Feature', 'LED Channel Letters', 'Extruded Cabinet Signs'],
           rows: [
-            ['Average Installed Cost', '[3D Channel Letters](/channel-letters): $3,500 – $8,500', '[Storefront Cabinet Signs](/storefront-signs): $2,800 – $5,500'],
             ['Aesthetic Appearance', 'Individual 3D letters (architectural depth)', 'Single rectangular box with printed face'],
             ['Night Visibility', 'Ultra-high contrast, crisp illumination', 'Even face glow, lower edge contrast'],
             ['Landlord Acceptance', 'Accepted in 95%+ of DFW retail leases', 'Often restricted to secondary/industrial centers'],
             ['Wall Penetrations', 'Few (with raceway) or many (flush mount)', 'Minimal (4 to 6 structural bracket anchors)'],
-            ['Maintenance & Rebranding', 'Individual module replacement', 'Inexpensive acrylic face swap ($800–$1,500)'],
+            ['Maintenance & Rebranding', 'Individual module replacement', 'Replaceable acrylic face'],
           ],
         },
       },
@@ -133,10 +67,10 @@ export const GUIDES_ARTICLES: Record<string, GuideArticle> = {
         ],
       },
       {
-        heading: 'When a cabinet sign may cost less',
+        heading: 'When a cabinet sign is a good choice',
         content: [
           'Cabinet signs (also known as lightbox signs or box signs) remain an excellent choice for convenience stores, industrial flex spaces, auto repair centers, and legacy strip centers where the landlord permits them.',
-          'If your logo features complex photographic gradients, intricate mascot illustrations, or tiny script taglines that cannot physically be bent into 3D metal returns, a digitally printed polycarbonate cabinet face is often the most economical solution. Learn more about our [Storefront Sign Solutions](/storefront-signs).',
+          'If your logo features complex photographic gradients, intricate mascot illustrations, or tiny script taglines that cannot physically be bent into 3D metal returns, a digitally printed polycarbonate cabinet face is often a good way to reproduce the artwork. Learn more about our [Storefront Sign Solutions](/storefront-signs).',
         ],
       },
     ],
@@ -238,13 +172,13 @@ export const GUIDES_ARTICLES: Record<string, GuideArticle> = {
       'A straight-on photo of the storefront facade taken from across the parking lot allows us to scale your sign accurately.',
       'Vector logo files (.AI, .EPS, or .PDF) prevent logo redraw delays and ensure color accuracy.',
       'Your lease sign criteria document ensures we quote an approved sign type from day one.',
-      'Sign Zone can provide ballpark pricing in 2 hours and firm engineered quotes within 24 hours.',
+      'Send complete project details so Sign Zone can prepare a written quote.',
     ],
     sections: [
       {
         heading: 'Five things to send for a quick quote',
         content: [
-          'To generate an exact written estimate with permitting and crane installation included, provide:',
+          'To request a written quote covering your project, provide:',
         ],
         list: [
           '1. Straight-on facade photo (taken in daylight from across the parking lot).',

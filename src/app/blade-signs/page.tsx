@@ -66,11 +66,11 @@ const BLADE_MOUNTS = [
 ]
 
 const BLADE_SIZES = [
-  { h: '18" x 24" Under-Canopy', readable: '80 ft', stands: '35 ft', range: '$950 – $1,800', use: 'Covered walkways, suites, boutique entrances' },
-  { h: '24" x 36" Standard Blade', readable: '140 ft', stands: '60 ft', range: '$1,600 – $3,200', use: 'Cafes, salons, urban retail storefronts' },
-  { h: '30" x 48" Routed Cabinet', readable: '200 ft', stands: '85 ft', range: '$2,600 – $4,800', use: 'Restaurants, bars, corner retail spaces' },
-  { h: '36" x 60" Vertical Marquee', readable: '280 ft', stands: '120 ft', range: '$4,200 – $7,500+', use: 'Theaters, hotels, multi-story downtown facades' },
-  { h: 'Non-Lit Architectural', readable: '100 ft', stands: '45 ft', range: '$850 – $2,100', use: 'Historic districts with non-lit sign ordinances' },
+  { h: '18" x 24" Under-Canopy', readable: '80 ft', stands: '35 ft', use: 'Covered walkways, suites, boutique entrances' },
+  { h: '24" x 36" Standard Blade', readable: '140 ft', stands: '60 ft', use: 'Cafes, salons, urban retail storefronts' },
+  { h: '30" x 48" Routed Cabinet', readable: '200 ft', stands: '85 ft', use: 'Restaurants, bars, corner retail spaces' },
+  { h: '36" x 60" Vertical Marquee', readable: '280 ft', stands: '120 ft', use: 'Theaters, hotels, multi-story downtown facades' },
+  { h: 'Non-Lit Architectural', readable: '100 ft', stands: '45 ft', use: 'Historic districts with non-lit sign ordinances' },
 ]
 
 const BLADE_FAQ = [
@@ -120,14 +120,13 @@ export default function BladeSignsPage() {
                 Perpendicular double-sided signs that reach sidewalk pedestrians before they reach your door. Custom-engineered brackets, illuminated cabinets, and historic-district designs.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$1.4k – $4.8k</dd></div>
                 <div><dt>Timeline</dt><dd>3 – 5 weeks</dd></div>
                 <div><dt>Clearance</dt><dd>8 ft+ code spec</dd></div>
                 <div><dt>Visibility</dt><dd>Double-Sided</dd></div>
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=cabinet">Quote my blade sign</Link>
-                <Link className="btn btn-ghost" href="#size-guide">See blade sign sizes and pricing</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See blade sign sizes</Link>
               </div>
             </div>
 
@@ -194,10 +193,10 @@ export default function BladeSignsPage() {
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Blade sign dimensions, reach, and budgets.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Blade sign dimensions and viewing distances.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=cabinet">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=cabinet">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -206,7 +205,6 @@ export default function BladeSignsPage() {
                   <th scope="col">Blade size</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Stands out up to</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -216,7 +214,6 @@ export default function BladeSignsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
@@ -250,14 +247,14 @@ export default function BladeSignsPage() {
         </div>
       </section>
 
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>Catch every pedestrian walking by.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Free storefront mockup, landlord criteria review, and written quote in 24 hours.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=cabinet">Get my free mockup</Link>
+            <Link className="btn btn-blue" href="/quote?type=cabinet">Get my free mockup</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

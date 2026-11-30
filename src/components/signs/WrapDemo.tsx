@@ -10,7 +10,6 @@ export interface WrapStyle {
   coverageTag: string
   desc: string
   best: string
-  cost: string
   vanBaseColor: string
   isPerforated: boolean
   isCutVinylOnly: boolean
@@ -26,7 +25,6 @@ export const WRAP_STYLES: WrapStyle[] = [
     coverageTag: '100% Full Body Coverage',
     desc: '3M Cast vinyl completely encasing painted panels with micro-perforated rear windows for maximum mobile billboard impressions.',
     best: 'HVAC, plumbers, electricians, delivery fleets',
-    cost: '$2,800 – $4,500 per van',
     vanBaseColor: '#0050F0',
     isPerforated: true,
     isCutVinylOnly: false,
@@ -39,8 +37,7 @@ export const WRAP_STYLES: WrapStyle[] = [
     phone: '469-555-0144',
     coverageTag: '50% Rear & Side Body Wrap',
     desc: 'High-impact graphics across the sides and back doors blended cleanly into your vehicle’s factory base paint color.',
-    best: 'Budget-conscious contractors, box trucks',
-    cost: '$1,400 – $2,400',
+    best: 'Contractors and box truck fleets',
     vanBaseColor: '#171E2E',
     isPerforated: true,
     isCutVinylOnly: false,
@@ -54,7 +51,6 @@ export const WRAP_STYLES: WrapStyle[] = [
     coverageTag: 'Computer-Cut Door Decals',
     desc: 'Crisp computer-cut vinyl decals displaying company logo, phone number, website, and mandatory state/federal compliance numbers.',
     best: 'Fleet trucks, cargo vans, trailers',
-    cost: '$300 – $750',
     vanBaseColor: '#141A29',
     isPerforated: false,
     isCutVinylOnly: true,
@@ -68,7 +64,6 @@ export const WRAP_STYLES: WrapStyle[] = [
     coverageTag: '50/50 Perforated View',
     desc: 'Full-color printed graphics visible from the outside while allowing the driver clear 100% visibility looking outward.',
     best: 'SUVs, rear van windows, pickups',
-    cost: '$250 – $550 per glass',
     vanBaseColor: '#101726',
     isPerforated: true,
     isCutVinylOnly: false,
@@ -317,8 +312,6 @@ export default function WrapDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Typical cost</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

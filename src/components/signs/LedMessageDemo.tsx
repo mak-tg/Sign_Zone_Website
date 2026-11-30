@@ -9,7 +9,6 @@ export interface LedStyle {
   subtitle: string
   desc: string
   best: string
-  cost: string
   bg: string
   kind: '10mm' | '6mm' | '16mm' | 'combo'
 }
@@ -23,7 +22,6 @@ export const LED_STYLES: LedStyle[] = [
     subtitle: 'TOURS DAILY · 469-360-7429',
     desc: 'High-density 10mm pixel pitch delivering crisp photography, smooth video, and sharp small text for mid-speed arterial roads.',
     best: 'Schools, churches, retail plazas',
-    cost: 'Baseline ($9.5k – $24k)',
     bg: '#050812',
     kind: '10mm',
   },
@@ -35,7 +33,6 @@ export const LED_STYLES: LedStyle[] = [
     subtitle: 'CLOUD SCHEDULED · 4G LTE',
     desc: 'Tight 6mm pixel spacing engineered for close-range city streets and pedestrian centers where crisp graphics matter most.',
     best: 'City streets, medical centers, banks',
-    cost: '+35% vs. 10mm',
     bg: '#060A16',
     kind: '6mm',
   },
@@ -47,7 +44,6 @@ export const LED_STYLES: LedStyle[] = [
     subtitle: 'OPEN 24 HOURS · FRESH FOOD',
     desc: 'Ultra-bright 8,500+ nit cabinets designed to cut through direct Texas afternoon sun and reach 65+ MPH highway traffic.',
     best: 'Highway pylons, auto dealers',
-    cost: '-15% per sq ft',
     bg: '#040710',
     kind: '16mm',
   },
@@ -59,7 +55,6 @@ export const LED_STYLES: LedStyle[] = [
     subtitle: 'SUNDAY 9:30 & 11:00 AM',
     desc: 'Pairs a permanent illuminated architectural header with a lower programmable LED message center inside a masonry monument.',
     best: 'Churches, municipal & civic campuses',
-    cost: '$25k – $65k+ turnkey',
     bg: '#070C18',
     kind: 'combo',
   },
@@ -218,8 +213,6 @@ export default function LedMessageDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

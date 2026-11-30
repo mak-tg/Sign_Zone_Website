@@ -228,7 +228,7 @@ export default function IndustriesPage() {
             </h2>
             <p style={{ color: 'var(--dsub)', margin: 0, maxWidth: 540, fontSize: 16.5, lineHeight: 1.55 }}>
               Send a photo of your building facade or lease sign criteria. We will provide a
-              written estimate with local permits included.
+              written quote with local permits included.
             </p>
           </div>
           <div className="btn-row">

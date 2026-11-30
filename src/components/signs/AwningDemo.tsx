@@ -9,7 +9,6 @@ export interface AwningStyle {
   subtitle: string
   desc: string
   best: string
-  cost: string
   bg: string
   kind: 'fabric' | 'backlit' | 'metal' | 'dome'
 }
@@ -23,7 +22,6 @@ export const AWNING_STYLES: AwningStyle[] = [
     subtitle: 'ESPRESSO · PASTRY',
     desc: 'Welded aluminum frame wrapped in UV-resistant Sunbrella acrylic fabric with crisp heat-transferred valance graphics.',
     best: 'Restaurants, bakeries, boutiques',
-    cost: 'Baseline ($2.2k – $6.5k)',
     bg: '#080D1A',
     kind: 'fabric',
   },
@@ -35,7 +33,6 @@ export const AWNING_STYLES: AwningStyle[] = [
     subtitle: 'LATE NIGHT KITCHEN',
     desc: 'Translucent coated vinyl stretched taut over an internal LED-lit aluminum frame so the entire awning glows evenly after sunset.',
     best: '24-hour dining, theaters, corner retail',
-    cost: '+35% vs. baseline',
     bg: '#040710',
     kind: 'backlit',
   },
@@ -47,7 +44,6 @@ export const AWNING_STYLES: AwningStyle[] = [
     subtitle: 'SUITE 110 · ENTRANCE',
     desc: 'Flat cantilevered extruded aluminum canopy with stainless tie-rods and dimensional fascia letters mounted along the front beam.',
     best: 'Modern offices, medical plazas',
-    cost: '+50% vs. baseline',
     bg: '#0A101E',
     kind: 'metal',
   },
@@ -59,7 +55,6 @@ export const AWNING_STYLES: AwningStyle[] = [
     subtitle: 'BOUTIQUE HOTEL',
     desc: 'Curved architectural entrance awning framing double glass doors while shielding guests from sun and Texas rain.',
     best: 'Hotels, lounges, upscale dining',
-    cost: '+25% vs. baseline',
     bg: '#060B16',
     kind: 'dome',
   },
@@ -257,8 +252,6 @@ export default function AwningDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

@@ -16,7 +16,7 @@ export default function StagesSection() {
             <h2 className="disp sec-h">Signs for every stage of your business.</h2>
           </div>
           <p className="lead">
-            Pick the one that sounds like you. We&apos;ll show you what most businesses at your stage install, what it costs and how long it takes.
+            Pick the one that sounds like you. We&apos;ll show you which signs businesses at your stage typically install and how long projects take.
           </p>
         </div>
 
@@ -45,10 +45,6 @@ export default function StagesSection() {
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 32, marginTop: 28 }}>
               <div>
-                <div className="kv">Typical budget</div>
-                <div className="big">{s.budget}</div>
-              </div>
-              <div>
                 <div className="kv">Typical timeline</div>
                 <div className="big">{s.time}</div>
               </div>
@@ -56,13 +52,13 @@ export default function StagesSection() {
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 32 }}>
               <Link
                 href={s.link || '/quote'}
-                className="btn btn-blue"
+                className="btn btn-ghost"
               >
                 Learn more about this sign system →
               </Link>
               <Link
-                href="/quote"
-                className="btn btn-line"
+                href={`/quote?type=${s.type}`}
+                className="btn btn-blue"
                 data-quote={s.type}
               >
                 {s.cta}

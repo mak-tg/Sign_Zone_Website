@@ -66,11 +66,11 @@ const ADA_MOUNTS = [
 ]
 
 const ADA_SIZES = [
-  { h: '6" x 8" Room ID', readable: '15 ft', stands: '5 ft', range: '$45 – $85', use: 'Offices, conference rooms, utility closets, exam rooms' },
-  { h: '8" x 8" Restroom', readable: '25 ft', stands: '10 ft', range: '$65 – $120', use: 'All-gender, men, women, and accessible family restrooms' },
-  { h: '8" x 10" Exit / Stair', readable: '35 ft', stands: '15 ft', range: '$75 – $145', use: 'Emergency stairwells, roof access, floor level indicators' },
-  { h: '12" x 18" Directional', readable: '60 ft', stands: '25 ft', range: '$140 – $280', use: 'Hallway intersections, elevators, department directories' },
-  { h: 'Building Directory', readable: '80+ ft', stands: '40+ ft', range: '$650 – $2,400+', use: 'Multi-tenant office lobbies and commercial entrances' },
+  { h: '6" x 8" Room ID', readable: '15 ft', stands: '5 ft', use: 'Offices, conference rooms, utility closets, exam rooms' },
+  { h: '8" x 8" Restroom', readable: '25 ft', stands: '10 ft', use: 'All-gender, men, women, and accessible family restrooms' },
+  { h: '8" x 10" Exit / Stair', readable: '35 ft', stands: '15 ft', use: 'Emergency stairwells, roof access, floor level indicators' },
+  { h: '12" x 18" Directional', readable: '60 ft', stands: '25 ft', use: 'Hallway intersections, elevators, department directories' },
+  { h: 'Building Directory', readable: '80+ ft', stands: '40+ ft', use: 'Multi-tenant office lobbies and commercial entrances' },
 ]
 
 const ADA_FAQ = [
@@ -121,14 +121,13 @@ export default function InteriorAdaSignsPage() {
                 Code-compliant room, restroom, and directional signs with Grade 2 Braille and tactile lettering. Engineered strictly to Texas Accessibility Standards (TAS) and ADA specifications.
               </p>
               <dl className="facts">
-                <div><dt>Typical price</dt><dd>$45 – $250/sign</dd></div>
                 <div><dt>Timeline</dt><dd>5 – 8 days</dd></div>
                 <div><dt>Compliance</dt><dd>TAS &amp; ADA Compliant</dd></div>
                 <div><dt>Installation</dt><dd>48&quot;–60&quot; Spec</dd></div>
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=ada">Quote my ADA sign package</Link>
-                <Link className="btn btn-ghost" href="#size-guide">See ADA sign sizes and pricing</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See ADA sign sizes</Link>
               </div>
             </div>
 
@@ -202,15 +201,15 @@ export default function InteriorAdaSignsPage() {
         </div>
       </section>
 
-      {/* Size & price guide */}
+      {/* Size guide */}
       <section className="light sec">
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Sign sizes, reading distance, and cost.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>ADA sign sizes and reading distances.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=ada">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=ada">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -219,7 +218,6 @@ export default function InteriorAdaSignsPage() {
                   <th scope="col">Sign type &amp; size</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Tactile range</th>
-                  <th scope="col">Price per sign</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -229,14 +227,13 @@ export default function InteriorAdaSignsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">All signs comply with Americans with Disabilities Act (ADA) and Texas Accessibility Standards (TAS). Volume discounts available for full-building packages.</p>
+          <p className="note">All signs comply with Americans with Disabilities Act (ADA) and Texas Accessibility Standards (TAS).</p>
         </div>
       </section>
 
@@ -266,14 +263,14 @@ export default function InteriorAdaSignsPage() {
       </section>
 
       {/* Blue CTA Bar */}
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>Need ADA signs for building sign-off?</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Upload your architectural floor plan for a complete turnkey take-off quote.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=ada">Get my free package quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=ada">Get my free package quote</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

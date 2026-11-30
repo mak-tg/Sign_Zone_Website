@@ -66,17 +66,17 @@ const MONUMENT_MOUNTS = [
 ]
 
 const MONUMENT_SIZES = [
-  { h: '4 ft x 8 ft', readable: '120 ft', stands: '40 ft', range: '$5,500 – $11,000', use: 'Small business parks, single-story professional offices' },
-  { h: '6 ft x 10 ft', readable: '240 ft', stands: '80 ft', range: '$8,500 – $18,000', use: 'Strip centers, medical clinics, corporate entrances' },
-  { h: '8 ft x 12 ft', readable: '360 ft', stands: '120 ft', range: '$14,000 – $28,000', use: 'Multi-tenant retail centers, regional shopping plazas' },
-  { h: '10 ft x 14 ft', readable: '480 ft', stands: '160 ft', range: '$22,000 – $45,000+', use: 'Highway access frontage, large commercial developments' },
-  { h: 'Digital EMC Combo', readable: '600+ ft', stands: '200+ ft', range: '$25,000 – $65,000+', use: 'Churches, high schools, event venues, municipal centers' },
+  { h: '4 ft x 8 ft', readable: '120 ft', stands: '40 ft', use: 'Small business parks, single-story professional offices' },
+  { h: '6 ft x 10 ft', readable: '240 ft', stands: '80 ft', use: 'Strip centers, medical clinics, corporate entrances' },
+  { h: '8 ft x 12 ft', readable: '360 ft', stands: '120 ft', use: 'Multi-tenant retail centers, regional shopping plazas' },
+  { h: '10 ft x 14 ft', readable: '480 ft', stands: '160 ft', use: 'Highway access frontage, large commercial developments' },
+  { h: 'Digital EMC Combo', readable: '600+ ft', stands: '200+ ft', use: 'Churches, high schools, event venues, municipal centers' },
 ]
 
 const MONUMENT_FAQ = [
   {
-    q: 'How much do commercial monument signs cost in Dallas–Fort Worth?',
-    a: 'Most DFW commercial monument sign projects land between $6,000 and $35,000+ including concrete footing, steel armature, city permits, and LED illumination. Sign dimensions, masonry finish, and whether digital message boards are added are the primary price drivers.',
+    q: 'How do I get a written quote for a monument sign?',
+    a: 'Include your site address, photos of the proposed location, and any tenant panel or lighting requirements when you [request a written quote](/quote?type=monument).',
   },
   {
     q: 'Will my city require engineering drawings for a monument sign?',
@@ -121,14 +121,13 @@ export default function MonumentSignsPage() {
                 Ground signs with stone, brick, or aluminum bases for centers and offices. Built to municipal setback codes and engineered to withstand 115+ MPH Texas winds.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$6k – $45k+</dd></div>
                 <div><dt>Timeline</dt><dd>5 – 8 weeks</dd></div>
                 <div><dt>Engineering</dt><dd>Sealed TX PE</dd></div>
                 <div><dt>Permits</dt><dd>Turnkey DFW</dd></div>
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=monument">Quote my monument sign</Link>
-                <Link className="btn btn-ghost" href="#size-guide">See monument sizes and pricing</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See monument sizes</Link>
               </div>
             </div>
 
@@ -207,15 +206,15 @@ export default function MonumentSignsPage() {
         </div>
       </section>
 
-      {/* Size & price guide */}
+      {/* Size guide */}
       <section className="light sec">
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign size affects reading distance and price.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign size affects reading distance.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=monument">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=monument">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -224,7 +223,6 @@ export default function MonumentSignsPage() {
                   <th scope="col">Monument dimensions</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Stands out up to</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -234,14 +232,13 @@ export default function MonumentSignsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Readable distance is based on road setback and roadway speed (U.S. Sign Council). Prices include structural steel and aluminum fabrication; concrete footing and municipal permits quoted per site conditions.</p>
+          <p className="note">Readable distance is based on road setback and roadway speed (U.S. Sign Council).</p>
         </div>
       </section>
 
@@ -271,14 +268,14 @@ export default function MonumentSignsPage() {
       </section>
 
       {/* Blue CTA Bar */}
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>See your monument sign on your property.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Free 3D site mockup, setback audit, and quote within 24 hours.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=monument">Get my free mockup</Link>
+            <Link className="btn btn-blue" href="/quote?type=monument">Get my free mockup</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

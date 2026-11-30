@@ -55,8 +55,8 @@ const WRAP_MOUNTS = [
   },
   {
     name: 'Partial Wrap (1/2 to 3/4)',
-    desc: 'Covers rear doors and side cargo panels while blending into the vehicle factory paint color for great cost-per-impression efficiency.',
-    when: 'Budget-conscious contractors, pickup truck beds, and multi-truck fleet expansions.',
+    desc: 'Covers rear doors and side cargo panels while blending into the vehicle factory paint color for a coordinated fleet look.',
+    when: 'Contractors with existing vehicle branding, pickup truck beds, and multi-truck fleet expansions.',
   },
   {
     name: 'Cut Vinyl Logos & DOT Letters',
@@ -66,11 +66,11 @@ const WRAP_MOUNTS = [
 ]
 
 const WRAP_SIZES = [
-  { h: 'Cargo Van (Transit / ProMaster)', readable: '120 ft', stands: '50 ft', range: '$2,800 – $4,400', use: 'Service contractors, plumbers, electricians, mobile mechanics' },
-  { h: 'Box Truck (14ft – 24ft)', readable: '250 ft', stands: '100 ft', range: '$3,400 – $5,800', use: 'Moving companies, regional logistics, wholesale distributors' },
-  { h: 'Pickup Truck (Full Wrap)', readable: '100 ft', stands: '40 ft', range: '$2,400 – $3,600', use: 'General contractors, roofers, landscapers, supervisors' },
-  { h: 'Enclosed Cargo Trailer (16ft)', readable: '200 ft', stands: '80 ft', range: '$2,600 – $4,500', use: 'Mobile job-site billboard, equipment haulers' },
-  { h: 'Door Logos & DOT Kit', readable: '50 ft', stands: '20 ft', range: '$350 – $750', use: 'State compliance, discreet corporate identification' },
+  { h: 'Cargo Van (Transit / ProMaster)', readable: '120 ft', stands: '50 ft', use: 'Service contractors, plumbers, electricians, mobile mechanics' },
+  { h: 'Box Truck (14ft – 24ft)', readable: '250 ft', stands: '100 ft', use: 'Moving companies, regional logistics, wholesale distributors' },
+  { h: 'Pickup Truck (Full Wrap)', readable: '100 ft', stands: '40 ft', use: 'General contractors, roofers, landscapers, supervisors' },
+  { h: 'Enclosed Cargo Trailer (16ft)', readable: '200 ft', stands: '80 ft', use: 'Mobile job-site billboard, equipment haulers' },
+  { h: 'Door Logos & DOT Kit', readable: '50 ft', stands: '20 ft', use: 'State compliance, discreet corporate identification' },
 ]
 
 const WRAP_FAQ = [
@@ -121,14 +121,13 @@ export default function VehicleWrapsPage() {
                 Full and partial vehicle wraps, fleet graphics, and DOT lettering printed on 3M Cast vinyl. Turn every mile driven in North Texas into customer impressions.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$1.4k – $4.5k</dd></div>
                 <div><dt>Timeline</dt><dd>3 – 5 days</dd></div>
                 <div><dt>Durability</dt><dd>5 – 7 Years</dd></div>
                 <div><dt>Media</dt><dd>3M Cast Vinyl</dd></div>
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=wrap">Quote my vehicle wrap</Link>
-                <Link className="btn btn-ghost" href="#size-guide">See wrap coverage and pricing</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See wrap coverage</Link>
               </div>
             </div>
 
@@ -203,15 +202,15 @@ export default function VehicleWrapsPage() {
         </div>
       </section>
 
-      {/* Size & price guide */}
+      {/* Size guide */}
       <section className="light sec">
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Vehicle &amp; pricing guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how many people may notice your vehicle and what it may cost.</h2>
+              <div className="eyebrow">Vehicle coverage guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Wrap options for different vehicles.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=wrap">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=wrap">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -220,7 +219,6 @@ export default function VehicleWrapsPage() {
                   <th scope="col">Vehicle category</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Stands out up to</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -230,14 +228,12 @@ export default function VehicleWrapsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Prices include 3M Cast vinyl printing, UV laminate protection, and professional Dallas–Fort Worth shop installation. Fleet discounts available for 3+ vehicles.</p>
         </div>
       </section>
 
@@ -267,14 +263,14 @@ export default function VehicleWrapsPage() {
       </section>
 
       {/* Blue CTA Bar */}
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>See your brand on your work vehicles.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Send your vehicle year, make, and model for a free digital blueprint mockup.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=wrap">Get my free vehicle proof</Link>
+            <Link className="btn btn-blue" href="/quote?type=wrap">Get my free vehicle proof</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

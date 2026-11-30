@@ -9,7 +9,6 @@ export interface AdaStyle {
   brailleDots: string
   desc: string
   best: string
-  cost: string
   wallBg: string
   plaqueBg: string
 }
@@ -23,7 +22,6 @@ export const ADA_STYLES: AdaStyle[] = [
     brailleDots: '⠗⠑⠎⠞⠗⠕⠕⠍',
     desc: 'Tactile lettering with Grade 2 Braille and raised universal accessibility pictograms at compliant 48"–60" mounting height.',
     best: 'Medical facilities, restaurants, corporate offices',
-    cost: 'Standard ADA Unit',
     wallBg: '#090E1A',
     plaqueBg: '#062666',
   },
@@ -35,7 +33,6 @@ export const ADA_STYLES: AdaStyle[] = [
     brailleDots: '⠎⠥⠊⠞⠑⠀⠙⠚⠚',
     desc: 'Dual-layer acrylic with raised 1/32" tactile numbers, dome Braille, and a laser-machined interchangeable tenant name slider.',
     best: 'Executive suites, clinics, legal offices',
-    cost: '+15% for slider slot',
     wallBg: '#0C1220',
     plaqueBg: '#121A2E',
   },
@@ -47,7 +44,6 @@ export const ADA_STYLES: AdaStyle[] = [
     brailleDots: '⠎⠞⠁⠊⠗⠎',
     desc: 'High-contrast hallway directional sign pointing visitors to stairwells, emergency exits, and department wings.',
     best: 'Hospitals, universities, multi-story buildings',
-    cost: 'Multi-directional',
     wallBg: '#080E1C',
     plaqueBg: '#0050F0',
   },
@@ -59,7 +55,6 @@ export const ADA_STYLES: AdaStyle[] = [
     brailleDots: '⠑⠭⠊⠞',
     desc: 'Non-glare acrylic emergency egress map displaying mandatory floor routes, fire pull stations, and storm shelter zones.',
     best: 'Mandatory for commercial occupancy',
-    cost: 'Per floor plan',
     wallBg: '#0D111A',
     plaqueBg: '#1C2436',
   },
@@ -254,8 +249,6 @@ export default function AdaDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost tier</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

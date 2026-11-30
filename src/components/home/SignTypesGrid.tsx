@@ -37,7 +37,13 @@ const SIGN_HREFS: Record<string, string> = {
   'Sign repair & relighting': '/sign-repair',
 }
 
-export default function SignTypesGrid({ asH1 = false }: { asH1?: boolean }) {
+export default function SignTypesGrid({
+  asH1 = false,
+  showQuoteLink = false,
+}: {
+  asH1?: boolean
+  showQuoteLink?: boolean
+}) {
   const [activeCat, setActiveCat] = useState('all')
   const gridRef = useRef<HTMLDivElement>(null)
 
@@ -128,16 +134,12 @@ export default function SignTypesGrid({ asH1 = false }: { asH1?: boolean }) {
                 <span
                   style={{
                     display: 'flex',
-                    justifyContent: 'space-between',
                     alignItems: 'center',
                     marginTop: 18,
                     paddingTop: 14,
                     borderTop: '1px solid #EDF1F7',
                   }}
                 >
-                  <span style={{ fontSize: 14, fontWeight: 700, color: 'var(--text)' }}>
-                    {s.price}
-                  </span>
                   <span style={{ fontSize: 14, fontWeight: 700, color: 'var(--blue)' }}>
                     Explore →
                   </span>
@@ -147,9 +149,11 @@ export default function SignTypesGrid({ asH1 = false }: { asH1?: boolean }) {
           })}
         </div>
 
-        <p className="note">
-          Ranges are typical U.S. project budgets including design, fabrication and install, for planning only. Your written quote is based on your site.
-        </p>
+        {showQuoteLink && (
+          <div className="btn-row" style={{ marginTop: 28 }}>
+            <Link href="/quote" className="btn btn-blue">Get a free quote</Link>
+          </div>
+        )}
       </div>
     </section>
   )

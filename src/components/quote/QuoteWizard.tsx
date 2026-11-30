@@ -1,14 +1,14 @@
 'use client'
 import { useState, useRef } from 'react'
-import { QUOTE_TYPES, TYPE_RANGE } from '@/data/siteData'
+import { QUOTE_TYPES } from '@/data/siteData'
 import ChipGroup from '@/components/ui/ChipGroup'
-import { trackQuoteSubmission } from '@/lib/analytics'
+import { trackEvent } from '@/lib/analytics'
 
 const STEPS = [
   'What kind of sign do you need?',
   'Tell us about your location',
-  'Logo, photos & details',
-  'Timing & budget',
+  'Logo & sign details',
+  'Project timing',
   'Where should we send your quote?',
 ]
 
@@ -20,7 +20,6 @@ type QuoteState = {
   logo: string
   lit: string
   time: string
-  budget: string
   contact: string
   addr: string
   open: string
@@ -35,18 +34,9 @@ type QuoteState = {
 
 const INIT: QuoteState = {
   types: [], stage: 'new', loc: 'strip', crit: 'unsure', logo: 'have', lit: 'yes',
-  time: '1-2m', budget: '', contact: 'text',
+  time: '1-2m', contact: 'text',
   addr: '', open: '', width: '', text: '', notes: '',
   name: '', biz: '', phone: '', email: '',
-}
-
-function money(n: number) { return '$' + Math.round(n).toLocaleString('en-US') }
-
-function budgetRange(types: string[]) {
-  if (!types.length) return null
-  const lo = Math.min(...types.map(t => (TYPE_RANGE[t] || [0, 0])[0]))
-  const hi = Math.max(...types.map(t => (TYPE_RANGE[t] || [0, 0])[1]))
-  return lo && hi ? `${money(lo)} – ${money(hi)}` : null
 }
 
 export default function QuoteWizard({ preselect }: { preselect?: string }) {
@@ -55,7 +45,7 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
     ...INIT,
     types: preselect ? [preselect] : [],
   })
-  const [done, setDone] = useState(false)
+  const [draft, setDraft] = useState<string | null>(null)
   const [errors, setErrors] = useState<Record<string, string>>({})
   const topRef = useRef<HTMLDivElement>(null)
 
@@ -86,30 +76,61 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
 
   function next() {
     if (!validate()) return
-    if (step < 5) { setStep(s => s + 1); topRef.current?.scrollIntoView({ behavior: 'smooth' }) }
-    else submit()
-  }
-
-  function submit() {
-    if (!validate()) return
-    trackQuoteSubmission(q.types, q.biz)
-    setDone(true)
+    if (step < 5) {
+      setStep(s => s + 1)
+    } else {
+      const signTypes = QUOTE_TYPES.filter(type => q.types.includes(type.id)).map(type => type.label)
+      const fields = [
+        ['Name', q.name],
+        ['Business', q.biz],
+        ['Phone', q.phone],
+        ['Email', q.email],
+        ['Preferred contact', q.contact],
+        ['Sign types', signTypes.join(', ')],
+        ['Property address', q.addr],
+        ['Project situation', { new: 'New location', rebrand: 'Rebrand or upgrade', repair: 'Repair or relight', multi: 'Multiple locations' }[q.stage]],
+        ['Property type', { strip: 'Strip center / retail', pad: 'Standalone site', office: 'Office building', industrial: 'Industrial / warehouse', own: 'Owner-occupied' }[q.loc]],
+        ['Landlord criteria', { have: 'Available', getting: 'Pending', unsure: 'Unsure or owner-occupied' }[q.crit]],
+        ['Logo status', { have: 'Available', old: 'Older or low-resolution file', none: 'No logo yet' }[q.logo]],
+        ['Illumination', { yes: 'Lit at night', no: 'Non-lit', unsure: 'Undecided' }[q.lit]],
+        ['Sign text', q.text],
+        ['Approximate wall width', q.width ? `${q.width} ft` : ''],
+        ['Timing', { asap: 'ASAP / rush', '1-2m': '1–2 months', '3m': '3+ months', planning: 'Planning ahead' }[q.time]],
+        ['Target date', q.open],
+        ['Notes', q.notes],
+      ]
+      setDraft(fields.filter(([, value]) => value?.trim()).map(([label, value]) => `${label}: ${value}`).join('\r\n'))
+    }
     topRef.current?.scrollIntoView({ behavior: 'smooth' })
   }
 
-  const range = budgetRange(q.types)
+  if (draft !== null) {
+    const email = 'shay@signzoneusa.com'
+    const emailLink = `mailto:${email}?subject=Sign%20Zone%20quote%20request&body=${encodeURIComponent(draft)}`
 
-  if (done) {
     return (
-      <div style={{ textAlign: 'center', padding: '64px 24px' }}>
-        <div style={{ fontSize: 48, marginBottom: 16 }}>✓</div>
-        <h2 className="disp" style={{ fontSize: 36, color: 'var(--navy)', margin: '0 0 16px' }}>
-          Quote request received!
-        </h2>
-        <p style={{ fontSize: 17, color: 'var(--muted)', maxWidth: 480, margin: '0 auto 32px' }}>
-          We&apos;ll have a written quote with pricing to {q.email || q.phone} within 24 hours.
+      <div ref={topRef} style={{ textAlign: 'center', padding: '64px 24px' }}>
+        <h1 className="disp" style={{ fontSize: 36, color: 'var(--navy)', margin: '0 0 16px' }}>
+          Send your quote request
+        </h1>
+        <p style={{ fontSize: 17, color: 'var(--muted)', maxWidth: 480, margin: '0 auto 24px' }}>
+          Open your email app, attach any site photos or logo files, and send your request to Sign Zone for a written quote.
         </p>
-        <a href="tel:4693607429" className="btn btn-blue">Call us: 469-360-7429</a>
+        <div className="btn-row" style={{ justifyContent: 'center' }}>
+          <a
+            href={emailLink}
+            className="btn btn-blue"
+            onClick={() => trackEvent('quote_email_click', { sign_types: q.types })}
+          >
+            Open email draft
+          </a>
+          <button type="button" className="btn btn-ghost" onClick={() => setDraft(null)}>Edit my details</button>
+        </div>
+        <details style={{ maxWidth: 480, margin: '24px auto 0', textAlign: 'left' }}>
+          <summary>Copy your request to send manually</summary>
+          <p>Send your request to <strong>{email}</strong>.</p>
+          <textarea className="inp" aria-label="Quote request details" value={draft} readOnly rows={7} />
+        </details>
       </div>
     )
   }
@@ -284,7 +305,7 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
             </div>
           )}
 
-          {/* Step 4 — Timing & budget */}
+          {/* Step 4 — Project timing */}
           {step === 4 && (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
               <div>
@@ -304,20 +325,6 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
                 <label className="lbl" htmlFor="open">Target open / install date (optional)</label>
                 <input id="open" className="inp" type="date"
                   value={q.open} onChange={e => set('open', e.target.value)} />
-              </div>
-              <div>
-                <span className="lbl">Budget range (optional)</span>
-                <ChipGroup
-                  options={[
-                    { value: 'under5', label: 'Under $5k' },
-                    { value: '5-15k', label: '$5k – $15k' },
-                    { value: '15-50k', label: '$15k – $50k' },
-                    { value: '50k', label: '$50k+' },
-                    { value: 'unsure', label: "Let Sign Zone advise" },
-                  ]}
-                  value={q.budget}
-                  onChange={v => set('budget', v)}
-                />
               </div>
             </div>
           )}
@@ -366,24 +373,18 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
           {/* Nav buttons */}
           <div style={{ display: 'flex', gap: 12, marginTop: 32, flexWrap: 'wrap' }}>
             {step > 1 && (
-              <button type="button" className="btn btn-line" onClick={() => setStep(s => s - 1)}>
+              <button type="button" className="btn btn-ghost" onClick={() => setStep(s => s - 1)}>
                 ← Back
               </button>
             )}
             <button type="submit" className="btn btn-blue" style={{ flex: 1 }}>
-              {step < 5 ? 'Continue →' : 'Send my free quote request →'}
+              {step < 5 ? 'Continue →' : 'Prepare my quote request →'}
             </button>
           </div>
         </form>
 
         {/* Sidebar */}
         <aside style={{ flex: '1 1 280px', minWidth: 0, display: 'flex', flexDirection: 'column', gap: 12 }}>
-          {range && (
-            <div className="out b">
-              <div className="outl">Typical price range</div>
-              <div className="outv s">{range}</div>
-            </div>
-          )}
           <div className="out">
             <div className="outl">Response time</div>
             <div className="outv s">Within 24 hrs</div>
@@ -391,9 +392,9 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
           <div style={{ background: 'var(--paper)', border: '1px solid var(--soft)', borderRadius: 16, padding: 20 }}>
             <strong style={{ color: 'var(--navy)', display: 'block', marginBottom: 8 }}>What you get</strong>
             {[
-              'Written price range',
+              'Written quote for your project',
               'Mockup on your building',
-              'Permit & timeline estimate',
+              'Permitting and installation details',
               'No obligation',
             ].map(item => (
               <div key={item} style={{ display: 'flex', gap: 10, alignItems: 'center', marginBottom: 8, fontSize: 14, color: 'var(--muted)' }}>
@@ -405,7 +406,7 @@ export default function QuoteWizard({ preselect }: { preselect?: string }) {
           <div style={{ background: 'var(--paper)', border: '1px solid var(--soft)', borderRadius: 16, padding: 20 }}>
             <strong style={{ color: 'var(--navy)', display: 'block', marginBottom: 8 }}>Prefer to call?</strong>
             <a href="tel:4693607429" className="btn btn-blue btn-sm" style={{ width: '100%' }}>469-360-7429</a>
-            <a href="sms:4693607429" className="btn btn-dark btn-sm" style={{ width: '100%', marginTop: 8 }}>Text a photo</a>
+            <a href="sms:4693607429" className="btn btn-ghost btn-sm" style={{ width: '100%', marginTop: 8 }}>Text a photo</a>
           </div>
         </aside>
       </div>

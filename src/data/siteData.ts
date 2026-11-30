@@ -1,20 +1,20 @@
 // ── Sign types ────────────────────────────────────────────────────────────────
 export const SIGN_TYPES = [
-  { cat: 'ext', name: 'Channel letters',        desc: 'Individual 3D letters, front-lit, halo-lit or both. The storefront standard.',  price: '$3k – $20k+',  quoteType: 'channel',  featured: true, image: '/images/signs/demo-channel.webp' },
-  { cat: 'ext', name: 'Monument signs',          desc: 'Ground signs with stone, brick or aluminum bases for centers and offices.',       price: '$5k – $65k+',  quoteType: 'monument', image: '/images/signs/demo-monument.webp' },
-  { cat: 'ext', name: 'Pylon & pole signs',       desc: 'Tall roadside signs that reach highway traffic, single or multi-tenant.',         price: '$8k – $200k+', quoteType: 'pylon',    image: '/images/signs/demo-pylon.webp' },
-  { cat: 'ext', name: 'Cabinet & lightbox signs', desc: 'Lit boxes with printed faces. Great value, easy to update.',                      price: '$2k – $12k+',  quoteType: 'cabinet',  image: '/images/signs/demo-cabinet.webp' },
-  { cat: 'ext', name: 'Blade & projecting signs', desc: 'Perpendicular signs that catch foot traffic along the sidewalk.',                 price: 'Quote in 24 hrs', quoteType: 'cabinet',  image: '/images/signs/demo-blade.webp' },
-  { cat: 'ext', name: 'Awnings & canopies',       desc: 'Branded shade with lit or printed lettering.',                                   price: 'Quote in 24 hrs', quoteType: 'help',     image: '/images/signs/demo-awning.webp' },
-  { cat: 'int', name: 'Lobby & logo walls',       desc: 'Dimensional logos in acrylic, metal or wood behind reception.',                  price: 'Quote in 24 hrs', quoteType: 'interior', image: '/images/signs/demo-lobby.webp' },
-  { cat: 'int', name: 'ADA & wayfinding',          desc: 'Code-compliant room, restroom and directional signs with braille.',               price: '$45 – $250 per sign', quoteType: 'ada', image: '/images/signs/demo-ada.webp' },
-  { cat: 'int', name: 'Wall murals & graphics',   desc: 'Large-format walls, frosted glass and office branding.',                          price: 'Quote in 24 hrs', quoteType: 'interior', image: '/images/signs/demo-mural.webp' },
-  { cat: 'veh', name: 'Vehicle wraps',             desc: 'Full and partial wraps, fleet graphics and DOT lettering.',                      price: '$300 – $8k+',  quoteType: 'wrap',     image: '/images/signs/demo-wrap.webp' },
-  { cat: 'veh', name: 'Window graphics',           desc: 'Storefront vinyl, hours, perforated window film and promos.',                    price: '$200 – $3k+',  quoteType: 'window',   image: '/images/signs/demo-window.webp' },
-  { cat: 'veh', name: 'Banners & temporary',       desc: 'Grand openings, "coming soon" and event signs, fast.',                          price: 'Quote in 24 hrs', quoteType: 'window',   image: '/images/signs/demo-banner.webp' },
-  { cat: 'dig', name: 'LED message centers',       desc: 'Programmable full-color displays for pylons and monuments.',                     price: '$5k – $100k+', quoteType: 'digital',  image: '/images/signs/demo-digital.webp' },
-  { cat: 'dig', name: 'Digital menu boards',       desc: 'Indoor and drive-thru screens you update from your phone.',                     price: 'Quote in 24 hrs', quoteType: 'digital',  image: '/images/signs/demo-menu.webp' },
-  { cat: 'ext', name: 'Sign repair & relighting', desc: 'Restore faded faces, replace failed lighting, and get existing signs working again.', price: 'Quote in 24 hrs', quoteType: 'repair', image: '/images/signs/demo-repair.png' },
+  { cat: 'ext', name: 'Channel letters',        desc: 'Individual 3D letters, front-lit, halo-lit or both. The storefront standard.',  quoteType: 'channel',  featured: true, image: '/images/signs/demo-channel.webp' },
+  { cat: 'ext', name: 'Monument signs',          desc: 'Ground signs with stone, brick or aluminum bases for centers and offices.',  quoteType: 'monument', image: '/images/signs/demo-monument.webp' },
+  { cat: 'ext', name: 'Pylon & pole signs',       desc: 'Tall roadside signs that reach highway traffic, single or multi-tenant.', quoteType: 'pylon',    image: '/images/signs/demo-pylon.webp' },
+  { cat: 'ext', name: 'Cabinet & lightbox signs', desc: 'Lit boxes with printed faces. Easy to update with a new face.',  quoteType: 'cabinet',  image: '/images/signs/demo-cabinet.webp' },
+  { cat: 'ext', name: 'Blade & projecting signs', desc: 'Perpendicular signs that catch foot traffic along the sidewalk.', quoteType: 'cabinet',  image: '/images/signs/demo-blade.webp' },
+  { cat: 'ext', name: 'Awnings & canopies',       desc: 'Branded shade with lit or printed lettering.', quoteType: 'help',     image: '/images/signs/demo-awning.webp' },
+  { cat: 'int', name: 'Lobby & logo walls',       desc: 'Dimensional logos in acrylic, metal or wood behind reception.', quoteType: 'interior', image: '/images/signs/demo-lobby.webp' },
+  { cat: 'int', name: 'ADA & wayfinding',          desc: 'Code-compliant room, restroom and directional signs with braille.', quoteType: 'ada', image: '/images/signs/demo-ada.webp' },
+  { cat: 'int', name: 'Wall murals & graphics',   desc: 'Large-format walls, frosted glass and office branding.', quoteType: 'interior', image: '/images/signs/demo-mural.webp' },
+  { cat: 'veh', name: 'Vehicle wraps',             desc: 'Full and partial wraps, fleet graphics and DOT lettering.',  quoteType: 'wrap',     image: '/images/signs/demo-wrap.webp' },
+  { cat: 'veh', name: 'Window graphics',           desc: 'Storefront vinyl, hours, perforated window film and promos.',  quoteType: 'window',   image: '/images/signs/demo-window.webp' },
+  { cat: 'veh', name: 'Banners & temporary',       desc: 'Grand openings, "coming soon" and event signs, fast.', quoteType: 'window',   image: '/images/signs/demo-banner.webp' },
+  { cat: 'dig', name: 'LED message centers',       desc: 'Programmable full-color displays for pylons and monuments.', quoteType: 'digital',  image: '/images/signs/demo-digital.webp' },
+  { cat: 'dig', name: 'Digital menu boards',       desc: 'Indoor and drive-thru screens you update from your phone.', quoteType: 'digital',  image: '/images/signs/demo-menu.webp' },
+  { cat: 'ext', name: 'Sign repair & relighting', desc: 'Restore faded faces, replace failed lighting, and get existing signs working again.', quoteType: 'repair', image: '/images/signs/demo-repair.png' },
 ];
 
 // ── Quote types ───────────────────────────────────────────────────────────────
@@ -31,12 +31,6 @@ export const QUOTE_TYPES = [
   { id: 'repair',   label: 'Repair / relight',     desc: 'Fix or upgrade an existing sign', image: '/images/hero-1.jpg' },
 ];
 
-export const TYPE_RANGE: Record<string, [number, number]> = {
-  channel: [3000, 20000], cabinet: [2000, 12000], monument: [5000, 65000],
-  pylon: [8000, 200000],  window: [200, 3000],     interior: [800, 8000],
-  ada: [300, 3000],        wrap: [300, 8000],       digital: [5000, 100000],
-};
-
 // ── Trust bar ─────────────────────────────────────────────────────────────────
 export const TRUST_STATS = [
   { value: '15+ Yrs',   label: 'Serving Dallas–Fort Worth' },
@@ -52,7 +46,6 @@ export const STAGES = [
     label: 'Opening a new location',
     title: 'Opening Soon? Get Your Sign Up Before Your Doors Open.',
     body: 'Most leases require an approved exterior sign, and permits take weeks. Start your sign the week you sign the lease and you open with your name lit up, not a banner.',
-    budget: '$4k – $15k',
     time: '4 – 8 weeks',
     cta: 'Plan my grand-opening signs',
     type: 'channel',
@@ -69,13 +62,12 @@ export const STAGES = [
     label: 'Growing or rebranding',
     title: 'Outgrowing your old sign? Make the upgrade count.',
     body: "A faded or dark sign quietly tells drivers you are closed. We swap faces, retrofit LEDs or replace the whole sign, often reusing the permit and structure you already have.",
-    budget: '$2k – $25k',
     time: '3 – 6 weeks',
     cta: 'Get a rebrand quote',
     type: 'repair',
     link: '/storefront-signs',
     stack: [
-      ['LED retrofit or new sign faces', 'Brightest, cheapest fix for an existing sign.'],
+      ['LED retrofit or new sign faces', 'Restore visibility without replacing the entire sign.'],
       ['Upgrade to halo-lit or dimensional letters', 'A more premium look on the same wall.'],
       ['Vehicle wraps for your fleet', 'Your brand on every job site.'],
       ['Lobby sign & wayfinding', 'Match the inside to the new brand.'],
@@ -86,7 +78,6 @@ export const STAGES = [
     label: 'Multi-location, franchise or property',
     title: 'One partner for every location, every tenant, every code.',
     body: 'Brand standards, landlord criteria and a different sign code in every city. We survey, permit and install across sites on one schedule, with one report you can share with your team.',
-    budget: '$25k – $250k+',
     time: '6 – 16 weeks',
     cta: 'Talk to our programs team',
     type: 'pylon',
@@ -123,7 +114,7 @@ export const INDUSTRIES = [
 // ── Comparison table ──────────────────────────────────────────────────────────
 export const COMPARE_ROWS = [
   { feature: 'Written quote',           us: 'Within 24 hours',          other: '1–2 weeks',              online: 'Instant (standard sizes only)' },
-  { feature: 'Mockup on your building', us: 'Free, day and night',      other: 'Sometimes, extra cost',  online: 'No' },
+  { feature: 'Mockup on your building', us: 'Free, day and night',      other: 'Varies by provider',  online: 'No' },
   { feature: 'Permits & landlord approval', us: 'We handle it',         other: 'Varies',                 online: 'You handle it' },
   { feature: 'Licensed electrical install', us: 'Our own crew',         other: 'Often subcontracted',    online: 'You hire someone' },
   { feature: 'Online project tracking', us: 'Live status updates',      other: 'Phone calls',            online: 'Shipping tracking only' },
@@ -155,15 +146,6 @@ export const HOME_FAQ = [
 ];
 
 // ── Guides ────────────────────────────────────────────────────────────────────
-export const GUIDES = [
-  { tag: 'Cost guide',  title: 'How much does a business sign cost in DFW?',                           meta: '8 min read' },
-  { tag: 'Compare',     title: 'Channel letters vs. cabinet signs: which one fits your storefront?',   meta: '6 min read' },
-  { tag: 'Permits',     title: 'Sign permits in Dallas, Fort Worth, Plano & Frisco, explained',        meta: '10 min read' },
-  { tag: 'Checklist',   title: 'What to send us for a fast, accurate quote',                           meta: 'Printable checklist' },
-  { tag: 'Leasing',     title: "Your landlord's sign criteria: what it means and what to ask",         meta: '5 min read' },
-  { tag: 'Design',      title: 'Colors, fonts and lighting that read from the road',                   meta: '7 min read' },
-];
-
 // ── Cities ────────────────────────────────────────────────────────────────────
 export const CITIES_ALL = ['Dallas','Fort Worth','Arlington','Plano','Frisco','Irving','Garland','McKinney','Carrollton','Richardson','Allen','Denton','Grand Prairie','Lewisville','Mesquite','Southlake'];
 
@@ -188,11 +170,11 @@ export const LOCATION_PAGES = [
 
 // ── Channel letters data ───────────────────────────────────────────────────────
 export const CL_STYLES = [
-  { id: 'front', label: 'Front-lit',    desc: 'LEDs inside light up a colored acrylic face. The brightest, most readable option and the most common storefront sign.', best: 'Retail, restaurants, strip centers', cost: 'Baseline',    bg: '#14171F', color: '#FFFFFF', shadow: '0 0 6px #fff, 0 0 22px #4D8DFF, 0 0 48px #0050F0' },
-  { id: 'halo',  label: 'Halo / back-lit', desc: 'Solid metal faces with light shining onto the wall behind, for a soft halo. Premium, upscale look.',                desc2: '', best: 'Medical, salons, offices, boutiques', cost: 'About +20%', bg: '#2A2F3B', color: '#1B1F29', shadow: '0 0 2px #fff, 0 0 18px #9DBBFF, 0 0 40px #4D8DFF' },
-  { id: 'combo', label: 'Front + halo', desc: 'A lit face plus a halo behind. Maximum presence day and night.',                                                       best: 'Flagship stores, busy corridors',     cost: 'About +35%', bg: '#14171F', color: '#E6EEFF', shadow: '0 0 4px #fff, 0 0 14px #fff, 0 0 30px #4D8DFF, 0 0 70px #0050F0' },
-  { id: 'open',  label: 'Open-face',    desc: 'Exposed LEDs or neon-look tubing inside the letter, no face. Retro, high-energy look.',                              best: 'Bars, entertainment, retro brands',    cost: 'Quote',      bg: '#14171F', color: 'transparent', shadow: '0 0 10px #4D8DFF, 0 0 30px #0050F0' },
-  { id: 'none',  label: 'Non-lit',      desc: 'Dimensional letters in painted aluminum, acrylic or brushed metal. Clean and low-cost for daytime businesses.',      best: 'Offices, warehouses, interiors',      cost: 'About −30%', bg: '#D8D1C3', color: '#062666', shadow: '4px 4px 0 #9AA3B2' },
+  { id: 'front', label: 'Front-lit',    desc: 'LEDs inside light up a colored acrylic face. The brightest, most readable option and the most common storefront sign.', best: 'Retail, restaurants, strip centers',    bg: '#14171F', color: '#FFFFFF', shadow: '0 0 6px #fff, 0 0 22px #4D8DFF, 0 0 48px #0050F0' },
+  { id: 'halo',  label: 'Halo / back-lit', desc: 'Solid metal faces with light shining onto the wall behind, for a soft halo. Premium, upscale look.',                desc2: '', best: 'Medical, salons, offices, boutiques', bg: '#2A2F3B', color: '#1B1F29', shadow: '0 0 2px #fff, 0 0 18px #9DBBFF, 0 0 40px #4D8DFF' },
+  { id: 'combo', label: 'Front + halo', desc: 'A lit face plus a halo behind. Maximum presence day and night.',                                                       best: 'Flagship stores, busy corridors', bg: '#14171F', color: '#E6EEFF', shadow: '0 0 4px #fff, 0 0 14px #fff, 0 0 30px #4D8DFF, 0 0 70px #0050F0' },
+  { id: 'open',  label: 'Open-face',    desc: 'Exposed LEDs or neon-look tubing inside the letter, no face. Retro, high-energy look.',                              best: 'Bars, entertainment, retro brands',      bg: '#14171F', color: 'transparent', shadow: '0 0 10px #4D8DFF, 0 0 30px #0050F0' },
+  { id: 'none',  label: 'Non-lit',      desc: 'Dimensional letters in painted aluminum, acrylic or brushed metal. A clean look for daytime businesses.',      best: 'Offices, warehouses, interiors', bg: '#D8D1C3', color: '#062666', shadow: '4px 4px 0 #9AA3B2' },
 ];
 
 export const CL_PARTS = [
@@ -211,15 +193,15 @@ export const CL_MOUNTS = [
 ];
 
 export const CL_SIZES = [
-  { h: 12, range: '$200 – $400',    use: 'Small storefronts, suites' },
-  { h: 18, range: '$300 – $550',    use: 'Strip-center tenants' },
-  { h: 24, range: '$400 – $750',    use: 'Anchor tenants, pad sites' },
-  { h: 36, range: '$700 – $1,200',  use: 'Big-box, set-back buildings' },
-  { h: 48, range: '$1,000 – $2,000',use: 'Building tops, highway frontage' },
+  { h: 12,    use: 'Small storefronts, suites' },
+  { h: 18,    use: 'Strip-center tenants' },
+  { h: 24,    use: 'Anchor tenants, pad sites' },
+  { h: 36,  use: 'Big-box, set-back buildings' },
+  { h: 48,use: 'Building tops, highway frontage' },
 ];
 
 export const CL_FAQ = [
-  { q: 'How much do channel letters cost?',          a: 'Most DFW storefront channel letter projects land between $3,000 and $20,000 including install. Letter height, number of letters, lighting style and install height are the big drivers.' },
+  { q: 'How do I get a quote for channel letters?', a: 'Send your storefront address, logo, and preferred lighting style. [Get a written quote for your channel letters](/quote?type=channel).' },
   { q: 'Will my landlord approve them?',             a: "Most shopping centers have sign criteria that specify letter height, color, lighting and mounting. Send us your lease exhibit and we design within it, then submit for approval." },
   { q: 'How long do LED channel letters last?',      a: 'Quality LED modules are rated for many years of nightly use. Our warranty covers parts and labor, and ongoing maintenance plans are available.' },
   { q: 'Can you reuse my existing raceway or permit?', a: 'Often, yes, especially for a face change or rebrand on the same wall. We check this during the site survey.' },

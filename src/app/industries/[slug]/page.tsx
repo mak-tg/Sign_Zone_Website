@@ -181,7 +181,11 @@ export default async function IndustryDetailPage({ params }: { params: Promise<P
                   Every sign below was designed, permitted, fabricated, and installed for local North Texas businesses by Sign Zone.
                 </p>
               </div>
-              <Link href="/projects" className="btn btn-line" style={{ alignSelf: 'flex-start' }}>
+              <Link
+                href="/projects"
+                className="btn btn-blue"
+                style={{ alignSelf: 'flex-start' }}
+              >
                 View all 30 DFW projects →
               </Link>
             </div>
@@ -228,7 +232,7 @@ export default async function IndustryDetailPage({ params }: { params: Promise<P
                     </span>
                     <Link
                       href={`/quote?type=${p.category === 'storefront' ? 'cabinet' : p.category}`}
-                      className="quote-sign-btn"
+                      className="btn btn-blue btn-sm quote-sign-btn"
                     >
                       <span>Quote this sign</span>
                       <span className="quote-sign-arrow" aria-hidden="true">→</span>
@@ -257,7 +261,7 @@ export default async function IndustryDetailPage({ params }: { params: Promise<P
       )}
 
       {/* CTA Footer Section */}
-      <section style={{ background: 'var(--blue)', color: '#fff', padding: '64px 0' }}>
+      <section className="quote-banner" style={{ padding: '64px 0' }}>
         <div className="wrap industry-cta-wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between' }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(28px, 4vw, 38px)', lineHeight: 1.05 }}>
@@ -268,7 +272,7 @@ export default async function IndustryDetailPage({ params }: { params: Promise<P
             </div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href={`/quote?industry=${ind.slug}`}>
+            <Link className="btn btn-blue" href={`/quote?industry=${ind.slug}`}>
               Get My Free Proposal
             </Link>
             <a className="btn btn-ghost" href="tel:4693607429">

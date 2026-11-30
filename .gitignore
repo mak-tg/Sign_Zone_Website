@@ -24,6 +24,7 @@
 .DS_Store
 *.pem
 *.pdf
+!/docs/SEO_GEO_Audit_Report_Sign_Zone.pdf
 
 # debug
 npm-debug.log*

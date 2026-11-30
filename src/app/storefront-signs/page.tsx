@@ -66,17 +66,17 @@ const STOREFRONT_MOUNTS = [
 ]
 
 const STOREFRONT_SIZES = [
-  { h: '3 ft x 8 ft', readable: '240 ft', stands: '80 ft', range: '$1,800 – $3,400', use: 'Small retail suites, boutique storefronts, nail salons' },
-  { h: '4 ft x 10 ft', readable: '320 ft', stands: '110 ft', range: '$2,400 – $4,600', use: 'Standard shopping strip units, local restaurants, medical clinics' },
-  { h: '5 ft x 14 ft', readable: '420 ft', stands: '140 ft', range: '$3,800 – $6,800', use: 'Anchor stores, auto service centers, neighborhood grocers' },
-  { h: '6 ft x 20 ft', readable: '540 ft', stands: '180 ft', range: '$5,500 – $11,000+', use: 'Supermarkets, big-box retailers, furniture showrooms' },
-  { h: 'Projecting Blade', readable: '120 ft', stands: '60 ft', range: '$1,400 – $3,800', use: 'Sidewalk pedestrian visibility in urban centers' },
+  { h: '3 ft x 8 ft', readable: '240 ft', stands: '80 ft', use: 'Small retail suites, boutique storefronts, nail salons' },
+  { h: '4 ft x 10 ft', readable: '320 ft', stands: '110 ft', use: 'Standard shopping strip units, local restaurants, medical clinics' },
+  { h: '5 ft x 14 ft', readable: '420 ft', stands: '140 ft', use: 'Anchor stores, auto service centers, neighborhood grocers' },
+  { h: '6 ft x 20 ft', readable: '540 ft', stands: '180 ft', use: 'Supermarkets, big-box retailers, furniture showrooms' },
+  { h: 'Projecting Blade', readable: '120 ft', stands: '60 ft', use: 'Sidewalk pedestrian visibility in urban centers' },
 ]
 
 const STOREFRONT_FAQ = [
   {
-    q: 'How much do storefront cabinet and lightbox signs cost in DFW?',
-    a: 'Most commercial storefront lightbox cabinets land between $2,000 and $7,500 including custom graphics, internal UL-listed LEDs, city permits, and installation. Cabinet dimensions, single vs. double face, and facade access are the primary price drivers.',
+    q: 'How do I get a written quote for a storefront sign?',
+    a: 'Include your storefront address, a photo of the facade, and your logo or proposed sign artwork when you [request a written quote](/quote?type=cabinet).',
   },
   {
     q: 'Will my landlord approve a cabinet sign?',
@@ -84,7 +84,7 @@ const STOREFRONT_FAQ = [
   },
   {
     q: 'Can I replace just the face if I already have a working box?',
-    a: 'Yes! Face replacements are fast and economical. If your aluminum cabinet and wiring are in good shape, we can measure your box and slide in a brand-new polycarbonate face in 5 to 7 business days for a fraction of full replacement cost.',
+    a: 'Yes! We can replace the face on a reusable cabinet. If your aluminum cabinet and wiring are in good shape, we can measure your box and slide in a brand-new polycarbonate face in 5 to 7 business days.',
   },
   {
     q: 'How long do LED storefront lightboxes last?',
@@ -121,14 +121,13 @@ export default function StorefrontSignsPage() {
                 Illuminated lightbox cabinets, blade signs, and architectural storefront lettering. Great value, easy to update, and built strictly to landlord lease criteria.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$2k – $12k+</dd></div>
                 <div><dt>Timeline</dt><dd>2 – 4 weeks</dd></div>
                 <div><dt>Efficiency</dt><dd>80% Less Power</dd></div>
                 <div><dt>Components</dt><dd>UL 48 Listed</dd></div>
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=cabinet">Quote my storefront sign</Link>
-                <Link className="btn btn-ghost" href="#size-guide">See storefront sign sizes and pricing</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See storefront sign sizes</Link>
               </div>
             </div>
 
@@ -206,15 +205,15 @@ export default function StorefrontSignsPage() {
         </div>
       </section>
 
-      {/* Size & price guide */}
+      {/* Size guide */}
       <section className="light sec">
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign size affects reading distance and price.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign size affects reading distance.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=cabinet">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=cabinet">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -223,7 +222,6 @@ export default function StorefrontSignsPage() {
                   <th scope="col">Cabinet dimensions</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Stands out up to</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -233,14 +231,13 @@ export default function StorefrontSignsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Readable distance is based on road setback and roadway speed (U.S. Sign Council). Prices are complete turnkey estimates including UL electrical certification and local Texas installation.</p>
+          <p className="note">Readable distance is based on road setback and roadway speed (U.S. Sign Council).</p>
         </div>
       </section>
 
@@ -270,14 +267,14 @@ export default function StorefrontSignsPage() {
       </section>
 
       {/* Blue CTA Bar */}
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>See your sign on your storefront.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Free photorealistic mockup, day and night, with your written quote.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=cabinet">Get my free mockup</Link>
+            <Link className="btn btn-blue" href="/quote?type=cabinet">Get my free mockup</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

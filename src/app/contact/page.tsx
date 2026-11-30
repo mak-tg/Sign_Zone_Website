@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Contact Sign Zone | Dallas–Fort Worth Sign Contractor',
     description:
-      'Connect with our commercial sign estimators and permitting team. Rapid response within 24 hours across Dallas, Fort Worth, Plano, Frisco, and Arlington.',
+      'Connect with our commercial sign specialists and permitting team. Rapid response within 24 hours across Dallas, Fort Worth, Plano, Frisco, and Arlington.',
     url: 'https://www.signzoneusa.com/contact',
   },
 }
@@ -96,7 +96,7 @@ export default function ContactPage() {
             Let&apos;s talk about your business sign.
           </h1>
           <p style={{ fontSize: 19, lineHeight: 1.6, color: 'var(--dsub)', margin: '22px 0 0', maxWidth: 720 }}>
-            Have questions about municipal sign codes, pricing, or custom fabrication? Call us directly, send your
+            Have questions about municipal sign codes or custom fabrication? Call us directly, send your
             storefront photos, or submit a message below. We respond within 24 business hours.
           </p>
 
@@ -110,7 +110,7 @@ export default function ContactPage() {
       </section>
 
       {/* Main Contact Section */}
-      <section className="paper sec" style={{ padding: '72px 0', minHeight: '600px' }}>
+      <section className="paper sec" style={{ padding: '72px 0', minHeight: '600px', borderTop: '1px solid var(--soft)' }}>
         <div className="wrap">
           <div
             className="contact-main-grid"
@@ -128,7 +128,7 @@ export default function ContactPage() {
                 Contact our team.
               </h2>
               <p style={{ fontSize: 16, lineHeight: 1.65, color: 'var(--muted)', marginBottom: 32 }}>
-                Whether you need preliminary budget numbers for a lease negotiation or full turnkey fabrication and permitting,
+                Whether you are reviewing a new lease or need design, fabrication, and permitting,
                 we are ready to help.
               </p>
 
@@ -157,7 +157,7 @@ export default function ContactPage() {
                     </div>
                   </div>
                   <p style={{ fontSize: 14, color: 'var(--muted)', margin: '6px 0 12px', lineHeight: 1.5 }}>
-                    Call our estimators directly or text storefront photos to <strong>469-360-7429</strong> for a quick preliminary review.
+                    Call our team directly or text storefront photos to <strong>469-360-7429</strong> for a quick preliminary review.
                   </p>
                   <div style={{ fontSize: 12.5, fontWeight: 600, color: '#64748b' }}>
                     Hours: Monday – Friday · 8:00 AM – 6:00 PM CST
@@ -180,7 +180,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <div style={{ fontSize: 13, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.05em', color: 'var(--blue)' }}>
-                        Estimating &amp; Plans Email
+                        Project Plans Email
                       </div>
                       <a href="mailto:shay@signzoneusa.com" style={{ fontSize: 18, fontWeight: 800, color: 'var(--navy)', textDecoration: 'none' }}>
                         shay@signzoneusa.com
@@ -188,7 +188,7 @@ export default function ContactPage() {
                     </div>
                   </div>
                   <p style={{ fontSize: 14, color: 'var(--muted)', margin: '6px 0 0', lineHeight: 1.5 }}>
-                    Send architectural PDF elevations, landlord criteria documents, and vector logo files. Written estimates delivered in 24 hours.
+                    Send architectural PDF elevations, landlord criteria documents, and vector logo files.
                   </p>
                 </div>
 
@@ -224,7 +224,7 @@ export default function ContactPage() {
               {/* Quote request callout */}
               <div style={{ marginTop: 28, padding: '20px 24px', background: '#eff6ff', borderRadius: 12, border: '1px solid #bfdbfe' }}>
                 <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--navy)', marginBottom: 4 }}>
-                  Need pricing for a sign?
+                  Need a written quote for a sign?
                 </div>
                 <p style={{ fontSize: 13.5, color: '#1e40af', margin: '0 0 12px' }}>
                   Tell us what kind of sign you need and where it will go so we can prepare a quote.
@@ -254,7 +254,7 @@ export default function ContactPage() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
             <div style={{ background: '#fff', border: '1px solid var(--soft)', borderRadius: 12, padding: '20px 24px' }}>
               <strong style={{ fontSize: 16, color: 'var(--navy)', display: 'block', marginBottom: 6 }}>
-                How quickly will I receive my sign estimate?
+                How quickly will I receive my sign quote?
               </strong>
               <p style={{ fontSize: 14.5, color: 'var(--muted)', margin: 0, lineHeight: 1.6 }}>
                 We provide written proposals within 24 hours for standard channel letters, monument signs, and storefront lightboxes. For complex multi-tenant pylons or custom architectural projects, quotes are completed within 48 hours.

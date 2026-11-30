@@ -9,7 +9,6 @@ export interface MuralStyle {
   sub: string
   desc: string
   best: string
-  cost: string
   bg: string
   kind: 'panorama' | 'brick' | 'frost' | 'diecut'
 }
@@ -23,7 +22,6 @@ export const MURAL_STYLES: MuralStyle[] = [
     sub: 'DALLAS · FORT WORTH · SINCE 2011',
     desc: 'Seamless floor-to-ceiling 3M cast wall wrap printed at 1200 DPI with matte UV overlaminate to eliminate office glare.',
     best: 'Conference rooms, fitness studios, corridors',
-    cost: 'Baseline ($10 – $16 / sq ft)',
     bg: '#070C18',
     kind: 'panorama',
   },
@@ -35,7 +33,6 @@ export const MURAL_STYLES: MuralStyle[] = [
     sub: 'SMALL BATCH · DEEP ELLUM',
     desc: 'High-conformability cast vinyl heat-rolled directly into exposed brick, cinderblock, or concrete texture for a painted-on look.',
     best: 'Loft offices, breweries, retail feature walls',
-    cost: '+30% vs. drywall',
     bg: '#0A0E18',
     kind: 'brick',
   },
@@ -47,7 +44,6 @@ export const MURAL_STYLES: MuralStyle[] = [
     sub: 'EXECUTIVE BOARDROOM',
     desc: 'Etched-look 3M dusted crystal film custom-plotted with company patterns and privacy bands for glass conference rooms.',
     best: 'Medical suites, law firms, corporate offices',
-    cost: '$12 – $22 / sq ft',
     bg: '#08101E',
     kind: 'frost',
   },
@@ -59,7 +55,6 @@ export const MURAL_STYLES: MuralStyle[] = [
     sub: 'CRAFT · SPEED · ACCOUNTABILITY',
     desc: 'Contour-cut vinyl typography, core values, and brand timelines paired with 3D acrylic accents for high-impact culture walls.',
     best: 'HQs, schools, clinics, hallways',
-    cost: '-20% vs. full wrap',
     bg: '#0B1120',
     kind: 'diecut',
   },
@@ -235,8 +230,6 @@ export default function WallMuralDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

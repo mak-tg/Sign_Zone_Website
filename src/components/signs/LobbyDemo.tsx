@@ -8,7 +8,6 @@ export interface LobbyStyle {
   sub: string
   desc: string
   best: string
-  cost: string
   bg: string
   type: 'brushed' | 'halo' | 'acrylic' | 'matte'
 }
@@ -21,7 +20,6 @@ export const LOBBY_STYLES: LobbyStyle[] = [
     sub: 'CAPITAL MANAGEMENT · SUITE 800',
     desc: 'Solid waterjet-cut aluminum plate with a horizontal brushed satin finish pin-mounted with 1/2" architectural wall standoffs.',
     best: 'Law firms, financial, executive offices',
-    cost: 'Popular Standard',
     bg: '#0B101E',
     type: 'brushed',
   },
@@ -32,7 +30,6 @@ export const LOBBY_STYLES: LobbyStyle[] = [
     sub: 'MEDICAL SPA & WELLNESS CLINIC',
     desc: 'Dimensional metal letters with warm 3000K or crisp 6000K LED backlighting creating a sophisticated halo aura against dark accent walls.',
     best: 'Med spas, luxury clinics, creative agencies',
-    cost: '+40% vs. brushed',
     bg: '#05070D',
     type: 'halo',
   },
@@ -43,7 +40,6 @@ export const LOBBY_STYLES: LobbyStyle[] = [
     sub: 'FAMILY & COSMETIC DENTISTRY',
     desc: 'Flame-polished clear cast acrylic panel with frosted or second-surface vinyl logo mounted via stainless steel barrel standoffs.',
     best: 'Dental suites, multi-tenant offices',
-    cost: 'Budget Friendly',
     bg: '#080E1C',
     type: 'acrylic',
   },
@@ -54,7 +50,6 @@ export const LOBBY_STYLES: LobbyStyle[] = [
     sub: 'DESIGN + BUILD STUDIO',
     desc: 'Laser-cut cast acrylic finished in ultra-matte jet black or brand PMS colors mounted flush to wood slat or white marble reception walls.',
     best: 'Design studios, modern tech lobbies',
-    cost: 'Moderate',
     bg: '#121622',
     type: 'matte',
   },
@@ -279,8 +274,6 @@ export default function LobbyDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

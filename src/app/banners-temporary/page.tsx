@@ -66,11 +66,11 @@ const BANNER_MOUNTS = [
 ]
 
 const BANNER_SIZES = [
-  { h: '3 ft x 8 ft Grand Opening', readable: '120 ft', stands: '50 ft', range: '$120 – $220', use: 'Storefront promos, weekend events, seasonal sales' },
-  { h: '4 ft x 12 ft Facade Banner', readable: '220 ft', stands: '90 ft', range: '$240 – $420', use: 'Temporary primary ID while permits clear' },
-  { h: '4 ft x 8 ft Post & Panel', readable: '200 ft', stands: '80 ft', range: '$550 – $1,400', use: 'Coming soon sites, commercial leasing, builders' },
-  { h: '6 ft x 50 ft Fence Mesh', readable: '300 ft', stands: '120 ft', range: '$950 – $2,200+', use: 'Construction perimeters, outdoor events' },
-  { h: 'Feather Flags & A-Frames', readable: '80 ft', stands: '40 ft', range: '$150 – $380', use: 'Sidewalk promos, open houses, grand openings' },
+  { h: '3 ft x 8 ft Grand Opening', readable: '120 ft', stands: '50 ft', use: 'Storefront promos, weekend events, seasonal sales' },
+  { h: '4 ft x 12 ft Facade Banner', readable: '220 ft', stands: '90 ft', use: 'Temporary primary ID while permits clear' },
+  { h: '4 ft x 8 ft Post & Panel', readable: '200 ft', stands: '80 ft', use: 'Coming soon sites, commercial leasing, builders' },
+  { h: '6 ft x 50 ft Fence Mesh', readable: '300 ft', stands: '120 ft', use: 'Construction perimeters, outdoor events' },
+  { h: 'Feather Flags & A-Frames', readable: '80 ft', stands: '40 ft', use: 'Sidewalk promos, open houses, grand openings' },
 ]
 
 const BANNER_FAQ = [
@@ -120,14 +120,13 @@ export default function BannersTemporaryPage() {
                 Grand openings, &ldquo;Coming Soon&rdquo; announcements, construction fence mesh, and post &amp; panel leasing signs. Built tough for Texas wind and ready in days.
               </p>
               <dl className="facts">
-                <div><dt>Typical price</dt><dd>$120 – $1.4k</dd></div>
                 <div><dt>Turnaround</dt><dd>2 – 4 days</dd></div>
                 <div><dt>Material</dt><dd>18oz / Wind Mesh</dd></div>
                 <div><dt>Finishing</dt><dd>Welded + Grommet</dd></div>
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=window">Order my banner</Link>
-                <Link className="btn btn-ghost" href="#size-guide">See banner sizes and turnaround</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See banner sizes</Link>
               </div>
             </div>
 
@@ -194,10 +193,10 @@ export default function BannersTemporaryPage() {
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Standard banner sizes and turnaround budgets.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Banner sizes for storefronts, events, and jobsites.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=window">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=window">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -206,7 +205,6 @@ export default function BannersTemporaryPage() {
                   <th scope="col">Banner / sign size</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Stands out up to</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -216,14 +214,13 @@ export default function BannersTemporaryPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Pricing includes full-color UV print, welded hems, and brass grommets. Bucket-truck installation available across DFW.</p>
+          <p className="note">Bucket-truck installation is available across DFW.</p>
         </div>
       </section>
 
@@ -250,14 +247,14 @@ export default function BannersTemporaryPage() {
         </div>
       </section>
 
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>Need a sign up this week?</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Send your logo and dimensions for a same-day proof and 2–4 day turnaround.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=window">Get my fast quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=window">Get my fast quote</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

@@ -17,5 +17,5 @@ export const metadata: Metadata = {
 }
 
 export default function Page() {
-  return <SignTypesGrid asH1={true} />
+  return <SignTypesGrid asH1 showQuoteLink />
 }

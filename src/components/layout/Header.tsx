@@ -232,7 +232,7 @@ export default function Header() {
 
           <div className="hdr-cta">
             <ThemeToggle />
-            <a href="tel:4693607429" className="btn btn-dark btn-sm hide-md">469-360-7429</a>
+            <a href="tel:4693607429" className="btn btn-ghost btn-sm hide-md">469-360-7429</a>
             <Link href="/quote" className="btn btn-blue btn-sm">Get a Free Quote</Link>
             <button
               className="burger"

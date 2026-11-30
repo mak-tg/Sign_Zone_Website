@@ -8,7 +8,6 @@ export interface MenuStyle {
   title: string
   desc: string
   best: string
-  cost: string
   bg: string
   kind: 'trio' | 'drivethru' | 'portrait' | 'cloud'
 }
@@ -21,7 +20,6 @@ export const MENU_STYLES: MenuStyle[] = [
     title: 'ORDER HERE · PICKUP LEFT',
     desc: 'Commercial 500-nit 4K displays rated for 24/7 operation, zero-gap wall mounts, and cloud scheduling for breakfast/lunch dayparting.',
     best: 'QSR, coffee shops, fast-casual',
-    cost: 'Baseline ($3.8k – $6.5k)',
     bg: '#070C18',
     kind: 'trio',
   },
@@ -32,7 +30,6 @@ export const MENU_STYLES: MenuStyle[] = [
     title: 'DRIVE-THRU LANE 1',
     desc: 'Weatherproof IP65 enclosures with 2,500+ nit high-bright anti-glare screens readable in direct Texas sunlight with speaker posts.',
     best: 'Drive-thru restaurants & coffee lanes',
-    cost: '$8.5k – $16k+ / lane',
     bg: '#050812',
     kind: 'drivethru',
   },
@@ -43,7 +40,6 @@ export const MENU_STYLES: MenuStyle[] = [
     title: 'SEASONAL SPECIALS',
     desc: 'Vertical commercial monitors highlighting high-margin specials, seasonal drinks, and loyalty QR codes at the register.',
     best: 'Lobbies, bakeries, juice bars',
-    cost: '$1.4k – $2.4k / screen',
     bg: '#0A101E',
     kind: 'portrait',
   },
@@ -54,7 +50,6 @@ export const MENU_STYLES: MenuStyle[] = [
     title: 'SYNCED ACROSS 12 DFW STORES',
     desc: 'Centralized cloud CMS lets owners push price changes, sold-out tags, and seasonal promos across 1 or 50 stores from a phone.',
     best: 'Multi-unit franchises & chains',
-    cost: 'SaaS + turnkey install',
     bg: '#080E1C',
     kind: 'cloud',
   },
@@ -152,13 +147,10 @@ export default function DigitalMenuDemo() {
                     <circle cx={col.x + 22} cy="72" r="6" fill="#FBBF24" opacity="0.9" />
                     <rect x={col.x + 34} y="68" width="56" height="4" rx="1.5" fill="#E2E8F0" />
                     <rect x={col.x + 34} y="75" width="38" height="3" rx="1.5" fill="#93C5FD" />
-                    {/* Menu Item Rows + Prices */}
+                    {/* Menu Item Rows */}
                     {col.items.map((item, rIdx) => (
                       <g key={item} transform={`translate(0, ${rIdx * 13})`}>
                         <text x={col.x + 8} y="96" fill="#E2E8F0" fontSize="7" fontWeight="700">{item}</text>
-                        <text x={col.x + 100} y="96" fill="#60A5FA" fontSize="7" fontWeight="800" textAnchor="end">
-                          ${8 + idx + rIdx}.95
-                        </text>
                       </g>
                     ))}
                   </g>
@@ -234,7 +226,7 @@ export default function DigitalMenuDemo() {
                 </text>
                 <rect x="140" y="68" width="120" height="58" rx="4" fill="#1E3A8A" />
                 <circle cx="200" cy="96" r="18" fill="#FBBF24" opacity="0.9" />
-                <text x="200" y="100" fill="#0A1E46" fontSize="10" fontWeight="900" textAnchor="middle">$7.99</text>
+                <text x="200" y="100" fill="#0A1E46" fontSize="10" fontWeight="900" textAnchor="middle">NEW</text>
                 {/* Loyalty QR Block */}
                 <rect x="144" y="134" width="30" height="30" rx="2" fill="#FFFFFF" />
                 <rect x="149" y="139" width="20" height="20" fill="#0F172A" />
@@ -268,8 +260,6 @@ export default function DigitalMenuDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

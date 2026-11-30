@@ -9,7 +9,6 @@ export interface BladeStyle {
   subtitle: string
   desc: string
   best: string
-  cost: string
   bg: string
   kind: 'lightbox' | 'routed' | 'halo' | 'wrought'
 }
@@ -23,7 +22,6 @@ export const BLADE_STYLES: BladeStyle[] = [
     subtitle: 'COFFEE · BAKERY',
     desc: 'Extruded aluminum projecting cabinet with illuminated polycarbonate faces on both sides for day and night sidewalk visibility.',
     best: 'Cafes, boutiques, urban retail',
-    cost: 'Baseline ($1.6k – $3.2k)',
     bg: '#070C18',
     kind: 'lightbox',
   },
@@ -35,7 +33,6 @@ export const BLADE_STYLES: BladeStyle[] = [
     subtitle: 'SALON STUDIO',
     desc: 'CNC-routed black aluminum face with 1/2" push-through acrylic letters that glow crisply against a dark architectural body.',
     best: 'Salons, galleries, upscale dining',
-    cost: '+25% vs. baseline',
     bg: '#060A14',
     kind: 'routed',
   },
@@ -47,7 +44,6 @@ export const BLADE_STYLES: BladeStyle[] = [
     subtitle: 'LAW GROUP',
     desc: 'Solid brushed aluminum blade sign with dimensional standoff letters and warm LED halo illumination along the bracket.',
     best: 'Historic districts, law & CPA offices',
-    cost: '+35% vs. baseline',
     bg: '#05070D',
     kind: 'halo',
   },
@@ -59,7 +55,6 @@ export const BLADE_STYLES: BladeStyle[] = [
     subtitle: 'BOOKS & VINYL',
     desc: 'Heavy-gauge CNC-cut aluminum panel suspended from a powder-coated steel scroll bracket with raised dimensional lettering.',
     best: 'Daytime foot traffic, HOA districts',
-    cost: '-25% vs. baseline',
     bg: '#0A101E',
     kind: 'wrought',
   },
@@ -277,8 +272,6 @@ export default function BladeDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

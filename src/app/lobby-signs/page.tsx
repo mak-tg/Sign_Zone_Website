@@ -66,21 +66,21 @@ const LOBBY_MOUNTS = [
 ]
 
 const LOBBY_SIZES = [
-  { h: '24" wide', readable: '40 ft', stands: '15 ft', range: '$700 – $1,400', use: 'Executive suite doors, small conference rooms, reception desks' },
-  { h: '36" wide', readable: '75 ft', stands: '30 ft', range: '$1,100 – $2,200', use: 'Standard office reception walls, waiting areas, clinic entries' },
-  { h: '48" wide', readable: '120 ft', stands: '50 ft', range: '$1,600 – $3,500', use: 'Corporate boardrooms, spacious main lobby walls' },
-  { h: '60"+ wide', readable: '180+ ft', stands: '75+ ft', range: '$2,500 – $6,500+', use: 'Multi-story corporate atriums, flagship headquarters' },
-  { h: 'Halo-Lit LED Logo', readable: '150+ ft', stands: '60+ ft', range: '$2,800 – $8,500+', use: 'Medical spas, luxury aesthetic clinics, tech innovation centers' },
+  { h: '24" wide', readable: '40 ft', stands: '15 ft', use: 'Executive suite doors, small conference rooms, reception desks' },
+  { h: '36" wide', readable: '75 ft', stands: '30 ft', use: 'Standard office reception walls, waiting areas, clinic entries' },
+  { h: '48" wide', readable: '120 ft', stands: '50 ft', use: 'Corporate boardrooms, spacious main lobby walls' },
+  { h: '60"+ wide', readable: '180+ ft', stands: '75+ ft', use: 'Multi-story corporate atriums, flagship headquarters' },
+  { h: 'Halo-Lit LED Logo', readable: '150+ ft', stands: '60+ ft', use: 'Medical spas, luxury aesthetic clinics, tech innovation centers' },
 ]
 
 const LOBBY_FAQ = [
   {
-    q: 'How much do custom lobby signs cost in Dallas–Fort Worth?',
-    a: 'Turnkey interior reception signs typically range from $800 to $3,200 for non-illuminated dimensional metal or acrylic letters, and $2,800 to $7,500+ for illuminated halo-lit LED logo walls. Letter count, material thickness (1/4" vs 1/2"), and finish dictate final cost.',
+    q: 'How do I get a written quote for a lobby sign?',
+    a: 'Include your logo, wall dimensions, and any preferred materials or lighting when you [request a written quote](/quote?type=interior).',
   },
   {
     q: 'Do indoor lobby signs require city permits in Texas?',
-    a: 'No. Interior office lobby signs and reception logos do not require municipal sign permits in DFW cities, saving both permit fees and multi-week city review delays.',
+    a: 'No. Interior office lobby signs and reception logos do not require municipal sign permits in DFW cities.',
   },
   {
     q: 'How fast can a reception sign be fabricated and installed?',
@@ -121,14 +121,13 @@ export default function LobbySignsPage() {
                 Dimensional logos in brushed metal, acrylic, or halo-lit LEDs behind reception. Precision laser-cut to your vector logo and installed with zero visible hardware.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$800 – $6k+</dd></div>
                 <div><dt>Timeline</dt><dd>10 – 15 days</dd></div>
                 <div><dt>Permit delay</dt><dd>0 days (None)</dd></div>
                 <div><dt>Mounting</dt><dd>Standoff / Flush</dd></div>
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=interior">Quote my lobby sign</Link>
-                <Link className="btn btn-ghost" href="#size-guide">See lobby sign sizes and pricing</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See lobby sign sizes</Link>
               </div>
             </div>
 
@@ -201,15 +200,15 @@ export default function LobbySignsPage() {
         </div>
       </section>
 
-      {/* Size & price guide */}
+      {/* Size guide */}
       <section className="light sec">
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign width affects reading distance and price.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign width affects reading distance.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=interior">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=interior">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -218,7 +217,6 @@ export default function LobbySignsPage() {
                   <th scope="col">Overall logo width</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Stands out up to</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -228,14 +226,13 @@ export default function LobbySignsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Readable distance is tailored for interior hallway and lobby viewing distances. Prices include laser cutting, custom PMS paint matching, standoff mounting hardware, and professional Dallas–Fort Worth installation.</p>
+          <p className="note">Readable distance is tailored for interior hallway and lobby viewing distances.</p>
         </div>
       </section>
 
@@ -265,14 +262,14 @@ export default function LobbySignsPage() {
       </section>
 
       {/* Blue CTA Bar */}
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>See your logo on your reception wall.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Upload a photo of your wall for a free photorealistic 3D proof with your quote.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=interior">Get my free mockup</Link>
+            <Link className="btn btn-blue" href="/quote?type=interior">Get my free mockup</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

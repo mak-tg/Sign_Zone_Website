@@ -66,17 +66,17 @@ const PYLON_MOUNTS = [
 ]
 
 const PYLON_SIZES = [
-  { h: '25 ft', readable: '750 ft', stands: '250 ft', range: '$12,000 – $22,000', use: 'Commercial frontage, suburban arterial roadways (35–45 MPH)' },
-  { h: '35 ft', readable: '1,050 ft', stands: '350 ft', range: '$18,000 – $36,000', use: 'State highways (SH-121, SH-183, Hwy 67), mid-size retail strips' },
-  { h: '50 ft', readable: '1,500 ft', stands: '500 ft', range: '$32,000 – $65,000', use: 'Interstate thoroughfares (I-35, I-30, I-635), shopping malls' },
-  { h: '65+ ft', readable: '2,000+ ft', stands: '700+ ft', range: '$55,000 – $120,000+', use: 'Elevated highway flyovers, regional power centers' },
-  { h: 'Digital EMC Pylon', readable: '1,800+ ft', stands: '600+ ft', range: '$45,000 – $150,000+', use: 'Entertainment venues, auto mega-centers, sports arenas' },
+  { h: '25 ft', readable: '750 ft', stands: '250 ft', use: 'Commercial frontage, suburban arterial roadways (35–45 MPH)' },
+  { h: '35 ft', readable: '1,050 ft', stands: '350 ft', use: 'State highways (SH-121, SH-183, Hwy 67), mid-size retail strips' },
+  { h: '50 ft', readable: '1,500 ft', stands: '500 ft', use: 'Interstate thoroughfares (I-35, I-30, I-635), shopping malls' },
+  { h: '65+ ft', readable: '2,000+ ft', stands: '700+ ft', use: 'Elevated highway flyovers, regional power centers' },
+  { h: 'Digital EMC Pylon', readable: '1,800+ ft', stands: '600+ ft', use: 'Entertainment venues, auto mega-centers, sports arenas' },
 ]
 
 const PYLON_FAQ = [
   {
-    q: 'How much do highway pylon signs cost in Dallas–Fort Worth?',
-    a: 'Turnkey pylon signs typically range from $12,000 for standard 25-ft single-tenant signs up to $85,000+ for large 50+ ft multi-tenant towers. Soil conditions, footing depth, steel diameter, and digital message boards are key cost factors.',
+    q: 'How do I get a written quote for a pylon sign?',
+    a: 'Include your site address, photos of the frontage, and whether the sign will serve one or multiple tenants when you [request a written quote](/quote?type=pylon).',
   },
   {
     q: 'How high can a pylon sign be on my property?',
@@ -121,7 +121,6 @@ export default function PylonSignsPage() {
                 Tall roadside signs that reach highway traffic at 70 MPH. Engineered steel superstructures, multi-tenant cabinets, and digital LED displays built to Texas wind codes.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$12k – $85k+</dd></div>
                 <div><dt>Timeline</dt><dd>6 – 10 weeks</dd></div>
                 <div><dt>Elevation</dt><dd>20 – 65+ ft</dd></div>
                 <div><dt>Engineering</dt><dd>Sealed TX PE</dd></div>
@@ -202,15 +201,15 @@ export default function PylonSignsPage() {
         </div>
       </section>
 
-      {/* Size & price guide */}
+      {/* Size guide */}
       <section className="light sec">
         <div className="wrap">
           <div className="head-row">
             <div>
               <div className="eyebrow">Height &amp; visibility guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign height affects reading distance and price.</h2>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>See how sign height affects reading distance.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=pylon">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=pylon">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -219,7 +218,6 @@ export default function PylonSignsPage() {
                   <th scope="col">Overall tower height</th>
                   <th scope="col">Readable up to</th>
                   <th scope="col">Stands out up to</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -229,14 +227,13 @@ export default function PylonSignsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Calculations based on 65–70 MPH highway speeds (FHWA &amp; USSC formula). Prices reflect structural steel, multi-tenant cabinet fabrication, LED illumination, and heavy crane erection.</p>
+          <p className="note">Calculations based on 65–70 MPH highway speeds (FHWA &amp; USSC formula).</p>
         </div>
       </section>
 
@@ -266,14 +263,14 @@ export default function PylonSignsPage() {
       </section>
 
       {/* Blue CTA Bar */}
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>See your pylon sign along the corridor.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Free line-of-sight elevation analysis and preliminary quote within 24 hours.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=pylon">Get my free mockup</Link>
+            <Link className="btn btn-blue" href="/quote?type=pylon">Get my free mockup</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

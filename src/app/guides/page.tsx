@@ -2,16 +2,16 @@ import type { Metadata } from 'next'
 import GuidesSection from '@/components/home/GuidesSection'
 
 export const metadata: Metadata = {
-  title: "Sign Buyer's Guides & Cost Factors | Sign Zone Dallas–Fort Worth",
+  title: "Sign Buyer's Guides | Sign Zone Dallas–Fort Worth",
   description:
-    'Straight answers before you buy: commercial sign cost factors, landlord criteria secrets, city permitting timelines, and letter size visibility rules for North Texas businesses.',
+    'Learn how to choose a sign, understand landlord requirements, and navigate permits for your North Texas business.',
   alternates: {
     canonical: '/guides',
   },
   openGraph: {
     title: "Commercial Sign Buyer's Guides | Sign Zone DFW",
     description:
-      'Clear, honest breakdowns of commercial sign pricing, municipal permits, landlord packages, and visibility sizing.',
+      'Compare sign types and learn about municipal permits, landlord requirements, and visibility.',
     url: 'https://www.signzoneusa.com/guides',
   },
 }

@@ -44,16 +44,6 @@ export function trackSms(location: string = 'global') {
   })
 }
 
-export function trackQuoteSubmission(types: string[], businessName?: string) {
-  trackEvent('generate_lead', {
-    event_category: 'Quote',
-    event_label: types.join(', '),
-    sign_types: types,
-    business_name: businessName || 'Not specified',
-    value: 500, // Qualified commercial estimate proxy value
-  })
-}
-
 export function trackReviewClick(platform: string = 'google') {
   trackEvent('leave_review_click', {
     event_category: 'Reputation',

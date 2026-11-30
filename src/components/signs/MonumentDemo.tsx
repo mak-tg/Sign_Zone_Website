@@ -8,7 +8,6 @@ export interface MonumentStyle {
   subtitle: string
   desc: string
   best: string
-  cost: string
   bg: string
   baseType: 'stone' | 'masonry' | 'tenant' | 'digital'
 }
@@ -21,7 +20,6 @@ export const MONUMENT_STYLES: MonumentStyle[] = [
     subtitle: 'MEDICAL & COMMERCE PARK',
     desc: 'Acrylic letters route through a satin aluminum face, glowing crisp white at night while keeping the sign face dark and legible.',
     best: 'Corporate campuses, medical plazas',
-    cost: 'Baseline',
     bg: '#070C18',
     baseType: 'stone',
   },
@@ -32,7 +30,6 @@ export const MONUMENT_STYLES: MonumentStyle[] = [
     subtitle: 'SUITES 100 - 450',
     desc: 'Natural or cast limestone masonry base matched to building brick with individual dimensional bronze or black standoff letters.',
     best: 'HOAs, banks, high-end developments',
-    cost: '+20% vs. aluminum',
     bg: '#0A0F1D',
     baseType: 'masonry',
   },
@@ -43,7 +40,6 @@ export const MONUMENT_STYLES: MonumentStyle[] = [
     subtitle: '6 SLOTS · ILLUMINATED PANELS',
     desc: 'Internal steel armature supporting modular illuminated tenant directory panels with slide-in acrylic faces for effortless lease changes.',
     best: 'Shopping strip centers, retail hubs',
-    cost: '+30% vs. baseline',
     bg: '#080E1C',
     baseType: 'tenant',
   },
@@ -54,7 +50,6 @@ export const MONUMENT_STYLES: MonumentStyle[] = [
     subtitle: 'SUNDAY 10AM · WORSHIP SERVICE',
     desc: 'Combines an architectural tenant identification top header with a dynamic full-color programmable electronic message center for event schedules.',
     best: 'Churches, schools, municipal centers',
-    cost: '+80% – 120%',
     bg: '#05070D',
     baseType: 'digital',
   },
@@ -272,8 +267,6 @@ export default function MonumentDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

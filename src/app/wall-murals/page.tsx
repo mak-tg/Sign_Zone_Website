@@ -66,17 +66,17 @@ const MURAL_MOUNTS = [
 ]
 
 const MURAL_SIZES = [
-  { h: '8 ft x 10 ft Accent Wall', readable: 'Interior', stands: 'Room-wide', range: '$950 – $1,600', use: 'Small conference rooms, reception backdrops' },
-  { h: '10 ft x 20 ft Feature Wall', readable: 'Interior', stands: 'Floor-wide', range: '$1,800 – $3,200', use: 'Main office hallways, fitness studios, showrooms' },
-  { h: '12 ft x 30 ft+ Panorama', readable: 'Interior', stands: 'Multi-zone', range: '$2,900 – $5,500+', use: 'Corporate headquarters, school gyms, lobbies' },
-  { h: 'Textured Brick Upgrade', readable: 'Interior', stands: 'Masonry', range: '+30% – 40%', use: 'Exposed brick, cinderblock, painted stucco' },
-  { h: 'Frosted Glass Package', readable: 'Interior', stands: 'Glass fronts', range: '$12 – $22 / sq ft', use: 'Conference glass walls, clinic privacy bands' },
+  { h: '8 ft x 10 ft Accent Wall', readable: 'Interior', stands: 'Room-wide', use: 'Small conference rooms, reception backdrops' },
+  { h: '10 ft x 20 ft Feature Wall', readable: 'Interior', stands: 'Floor-wide', use: 'Main office hallways, fitness studios, showrooms' },
+  { h: '12 ft x 30 ft+ Panorama', readable: 'Interior', stands: 'Multi-zone', use: 'Corporate headquarters, school gyms, lobbies' },
+  { h: 'Textured Brick Upgrade', readable: 'Interior', stands: 'Masonry', use: 'Exposed brick, cinderblock, painted stucco' },
+  { h: 'Frosted Glass Package', readable: 'Interior', stands: 'Glass fronts', use: 'Conference glass walls, clinic privacy bands' },
 ]
 
 const MURAL_FAQ = [
   {
-    q: 'How much do custom office wall murals cost in Dallas–Fort Worth?',
-    a: 'Most commercial drywall murals run $10 to $16 per square foot installed, depending on wall height, surface texture, and artwork complexity. Textured brick murals run slightly higher due to cast film and heat-application labor.',
+    q: 'How do I get a written quote for a wall mural?',
+    a: 'Include your wall dimensions, surface type, and artwork or a photo of the wall when you [request a written quote](/quote?type=interior).',
   },
   {
     q: 'Are your wall mural inks safe for medical offices and schools?',
@@ -120,14 +120,13 @@ export default function WallMuralsPage() {
                 Large-format brand walls, frosted glass conference privacy film, and textured brick wraps. Printed odorless in-house and installed seamlessly by our DFW crew.
               </p>
               <dl className="facts">
-                <div><dt>Typical project</dt><dd>$950 – $5.5k+</dd></div>
                 <div><dt>Turnaround</dt><dd>5 – 8 days</dd></div>
                 <div><dt>Inks</dt><dd>Zero-VOC Latex</dd></div>
                 <div><dt>Finish</dt><dd>Matte UV Film</dd></div>
               </dl>
               <div className="btn-row" style={{ marginTop: 30, gap: 12 }}>
                 <Link className="btn btn-blue" href="/quote?type=interior">Quote my wall mural</Link>
-                <Link className="btn btn-ghost" href="#size-guide">See mural sizes and budgets</Link>
+                <Link className="btn btn-ghost" href="#size-guide">See mural sizes</Link>
               </div>
             </div>
 
@@ -195,10 +194,10 @@ export default function WallMuralsPage() {
         <div className="wrap">
           <div className="head-row">
             <div>
-              <div className="eyebrow">Size &amp; price guide</div>
-              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Typical wall mural sizes and budgets.</h2>
+              <div className="eyebrow">Size guide</div>
+              <h2 id="size-guide" className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)' }}>Wall mural sizes and applications.</h2>
             </div>
-            <Link className="btn btn-dark" href="/quote?type=interior">Get a project quote</Link>
+            <Link className="btn btn-blue" href="/quote?type=interior">Get a project quote</Link>
           </div>
           <div className="tbl-wrap" style={{ marginTop: 36 }}>
             <table style={{ minWidth: 680 }}>
@@ -207,7 +206,6 @@ export default function WallMuralsPage() {
                   <th scope="col">Wall dimensions</th>
                   <th scope="col">Setting</th>
                   <th scope="col">Coverage</th>
-                  <th scope="col">Typical price range</th>
                   <th scope="col">Common use</th>
                 </tr>
               </thead>
@@ -217,14 +215,12 @@ export default function WallMuralsPage() {
                     <th scope="row" style={{ fontWeight: 800, color: 'var(--blue)' }}>{h.h}</th>
                     <td>{h.readable}</td>
                     <td>{h.stands}</td>
-                    <td style={{ fontWeight: 700, color: 'var(--text)' }}>{h.range}</td>
                     <td>{h.use}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="note">Pricing includes 3M commercial vinyl, matte UV lamination, and professional installation across Dallas–Fort Worth.</p>
         </div>
       </section>
 
@@ -251,14 +247,14 @@ export default function WallMuralsPage() {
         </div>
       </section>
 
-      <section style={{ background: 'var(--blue)', color: '#fff' }}>
+      <section className="quote-banner">
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', paddingTop: 64, paddingBottom: 64 }}>
           <div>
             <div className="disp" style={{ fontSize: 'clamp(30px,5vw,40px)', lineHeight: 1 }}>Turn blank walls into brand spaces.</div>
             <div style={{ color: '#E6EEFF', marginTop: 8, fontSize: 17 }}>Free on-site wall measurement, print proof, and quote within 24 hours.</div>
           </div>
           <div className="btn-row" style={{ gap: 12 }}>
-            <Link className="btn btn-dark" href="/quote?type=interior">Get my free mockup</Link>
+            <Link className="btn btn-blue" href="/quote?type=interior">Get my free mockup</Link>
             <a className="btn btn-ghost" href="tel:4693607429">469-360-7429</a>
           </div>
         </div>

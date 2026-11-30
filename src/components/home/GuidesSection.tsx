@@ -14,7 +14,7 @@ export default function GuidesSection({ asH1 = false }: { asH1?: boolean }) {
           <h2 className="disp sec-h">Clear answers before you choose a sign.</h2>
         )}
         <p style={{ color: 'var(--muted)', fontSize: 17, maxWidth: 640, marginTop: 14, lineHeight: 1.55 }}>
-          No sales spin. Straight, engineered answers to commercial sign costs, municipal permits, landlord criteria, and visibility formulas in Dallas–Fort Worth.
+          Guides to choosing signs, navigating permits and landlord requirements, and improving visibility in Dallas–Fort Worth.
         </p>
 
         <div className="grid-auto guides-card-grid" id="guides" style={{ marginTop: 36, gap: 18 }}>

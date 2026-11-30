@@ -35,7 +35,7 @@ export default function FeaturedProjectsSection() {
                 </h3>
                 <p className="featured-project-detail">{detail}</p>
                 {index === 0 && (
-                  <span className="featured-project-action">
+                  <span className="btn btn-blue btn-sm featured-project-action">
                     View case study {projectArrow}
                   </span>
                 )}

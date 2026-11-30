@@ -9,7 +9,6 @@ export interface BannerStyle {
   sub: string
   desc: string
   best: string
-  cost: string
   bg: string
   kind: 'vinyl' | 'mesh' | 'post' | 'feather'
 }
@@ -23,7 +22,6 @@ export const BANNER_STYLES: BannerStyle[] = [
     sub: 'GRAND OPENING SPECIALS · WALK-INS WELCOME',
     desc: 'Heavy-duty reinforced vinyl with heat-welded hems and brass grommets every 24 inches, printed with UV-resistant full-color ink.',
     best: 'Grand openings while permits clear',
-    cost: 'Baseline ($120 – $350)',
     bg: '#070C18',
     kind: 'vinyl',
   },
@@ -35,7 +33,6 @@ export const BANNER_STYLES: BannerStyle[] = [
     sub: 'NEW RETAIL & DINING · FALL 2026',
     desc: 'Micro-perforated 8oz vinyl mesh allowing 30% airflow so large storefront or fence banners stay intact in strong Texas winds.',
     best: 'Construction fences, windy facades',
-    cost: '+20% vs. standard vinyl',
     bg: '#080E1C',
     kind: 'mesh',
   },
@@ -47,7 +44,6 @@ export const BANNER_STYLES: BannerStyle[] = [
     sub: '1,200 – 4,500 SQ FT · 469-360-7429',
     desc: 'Rigid aluminum composite (Dibond) mounted between 4x4 treated timber or aluminum posts for 1–3 year site visibility.',
     best: 'Commercial real estate, new developments',
-    cost: '$450 – $1,800',
     bg: '#0A101E',
     kind: 'post',
   },
@@ -59,7 +55,6 @@ export const BANNER_STYLES: BannerStyle[] = [
     sub: 'DRIVE-THRU & CURBSIDE',
     desc: 'Double-sided dye-sublimated wind flags and heavy-duty sidewalk A-frames that bring immediate curb appeal within days.',
     best: 'Weekend promos, car washes, leasing',
-    cost: '$150 – $400 / unit',
     bg: '#060A14',
     kind: 'feather',
   },
@@ -249,8 +244,6 @@ export default function BannerDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

@@ -11,7 +11,7 @@ export default function BottomCTA() {
             <span style={{ color: 'var(--elec)' }}>Get a quote in 24 hours.</span>
           </h2>
           <p style={{ fontSize: 19, lineHeight: 1.55, color: 'var(--dsub)', margin: '24px 0 0', maxWidth: 560 }}>
-            Send a photo of your building and your logo. We&apos;ll come back with a mockup, a price and a timeline.
+            Send a photo of your building and your logo. We&apos;ll come back with a mockup, a written quote, and a timeline.
           </p>
           <div className="btn-row" style={{ marginTop: 32 }}>
             <Link href="/quote" className="btn btn-blue" data-quote="">

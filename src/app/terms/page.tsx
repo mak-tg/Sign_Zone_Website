@@ -53,7 +53,7 @@ export default function TermsPage() {
               2. Quotes and design approval
             </h2>
             <ul style={{ paddingLeft: 24, marginBottom: 20 }}>
-              <li><strong>Estimate Validity:</strong> Written quotations remain valid for thirty (30) calendar days from issuance due to fluctuating raw material costs (aluminum, acrylic, and commercial LEDs).</li>
+              <li><strong>Quote Validity:</strong> Written quotations remain valid for thirty (30) calendar days from issuance due to fluctuating raw material costs (aluminum, acrylic, and commercial LEDs).</li>
               <li><strong>Shop Drawing Approval:</strong> Fabrication begins only upon receipt of Client&apos;s signed approval of final shop drawings, layout scale, color specifications (Pantone / 3M vinyl codes), and electrical schematics.</li>
               <li><strong>Change Orders:</strong> Any modifications to dimensions, illumination type, or mounting structure requested after drawing approval will be documented via written Change Order reflecting adjusted material costs and timelines.</li>
             </ul>
@@ -76,7 +76,7 @@ export default function TermsPage() {
             <ul style={{ paddingLeft: 24, marginBottom: 20 }}>
               <li><strong>Primary Power Supply:</strong> Client is responsible for providing dedicated primary 120V or 277V electrical feed to the designated sign location (direct disconnect or J-box) compliant with the National Electrical Code (NEC).</li>
               <li><strong>Site Accessibility:</strong> Client must ensure clear, unobstructed access to the building facade or pylon/monument foundation for crane trucks and service vehicles during scheduled installation hours.</li>
-              <li><strong>Subsurface Conditions:</strong> For freestanding pylon and monument foundations, estimates assume standard soil excavation. Buried debris, rock, or private undocumented utilities requiring specialized drilling will be quoted via Change Order.</li>
+              <li><strong>Subsurface Conditions:</strong> For freestanding pylon and monument foundations, quotes assume standard soil excavation. Buried debris, rock, or private undocumented utilities requiring specialized drilling will be quoted via Change Order.</li>
             </ul>
 
             <h2 style={{ fontSize: 24, fontWeight: 800, color: '#0f172a', marginTop: 36, marginBottom: 16 }}>

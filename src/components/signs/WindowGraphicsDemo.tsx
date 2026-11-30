@@ -9,7 +9,6 @@ export interface WindowStyle {
   sub: string
   desc: string
   best: string
-  cost: string
   bg: string
   kind: 'cut' | 'perf' | 'frost' | 'promo'
 }
@@ -23,7 +22,6 @@ export const WINDOW_STYLES: WindowStyle[] = [
     sub: 'SUITE 104 · 469-360-7429',
     desc: 'Precision-plotted 3M high-performance vinyl lettering for business hours, logos, suite numbers, and phone/website details.',
     best: 'Every storefront entrance door',
-    cost: 'Baseline ($200 – $450)',
     bg: '#070C18',
     kind: 'cut',
   },
@@ -35,7 +33,6 @@ export const WINDOW_STYLES: WindowStyle[] = [
     sub: 'PILATES · RECOVERY · SAUNA',
     desc: '50/50 micro-perforated window film showing bold full-color graphics outside while letting staff and daylight see clearly from inside.',
     best: 'Fitness studios, salons, clinics, retail',
-    cost: '+60% vs. cut vinyl',
     bg: '#080E1C',
     kind: 'perf',
   },
@@ -47,7 +44,6 @@ export const WINDOW_STYLES: WindowStyle[] = [
     sub: 'COSMETIC & IMPLANT CARE',
     desc: 'Translucent etched-glass vinyl that softens harsh sunlight, blocks street view into waiting areas, and showcases clean cutout logos.',
     best: 'Dental/medical offices, spas, banks',
-    cost: '+40% vs. cut vinyl',
     bg: '#0A101E',
     kind: 'frost',
   },
@@ -59,7 +55,6 @@ export const WINDOW_STYLES: WindowStyle[] = [
     sub: '20% OFF ALL PACKAGES',
     desc: 'Removable intermediate vinyl graphics designed for clean 3–12 month retail campaigns without leaving adhesive residue on glass.',
     best: 'Restaurants, retail chains, gyms',
-    cost: '$350 – $1,200+',
     bg: '#060A14',
     kind: 'promo',
   },
@@ -217,8 +212,6 @@ export default function WindowGraphicsDemo() {
           <div>
             <div style={{ fontSize: 13, color: 'var(--dmuted)' }}>Best for</div>
             <div style={{ fontWeight: 700, color: '#fff', maxWidth: 220 }}>{s.best}</div>
-            <div style={{ fontSize: 13, color: 'var(--dmuted)', marginTop: 8 }}>Cost benchmark</div>
-            <div style={{ fontWeight: 700, color: 'var(--elec)' }}>{s.cost}</div>
           </div>
         </div>
       </div>

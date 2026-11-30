@@ -70,8 +70,8 @@ export default function PrivacyPage() {
             <div style={{ background: '#f8fafc', borderLeft: '4px solid var(--blue)', padding: '16px 20px', borderRadius: '0 8px 8px 0', marginBottom: 24 }}>
               <p style={{ margin: 0, fontWeight: 500, color: '#1e293b' }}>
                 <strong>Text-a-Photo &amp; Mobile Updates:</strong> When you provide your mobile telephone number through our
-                quote forms, estimate requests, or directly text our shop at <strong>469-360-7429</strong>, you consent to receive
-                operational text messages (SMS/MMS) from Sign Zone regarding your project inquiries, quote estimates,
+                quote forms or directly text our shop at <strong>469-360-7429</strong>, you consent to receive
+                operational text messages (SMS/MMS) from Sign Zone regarding your project inquiries, written quotes,
                 artwork approvals, permit progress, and installation scheduling.
               </p>
             </div>
@@ -87,7 +87,7 @@ export default function PrivacyPage() {
             </h2>
             <p>We use information collected strictly for legitimate commercial signage operations:</p>
             <ul style={{ paddingLeft: 24, marginBottom: 20 }}>
-              <li>Calculating accurate signage material, electrical, and crane installation estimates.</li>
+              <li>Preparing written quotes for signage materials, electrical work, and crane installation.</li>
               <li>Preparing engineering wind-load calculation packets and architectural site submittals.</li>
               <li>Filing commercial sign permits with municipal building and zoning departments across North Texas.</li>
               <li>Coordinating utility line locates (Texas811) and bucket/crane truck installation logistics.</li>

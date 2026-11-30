@@ -25,7 +25,7 @@ const REPAIR_FAQS = [
   },
   {
     q: 'Should I repair my old neon sign or convert it to LEDs?',
-    a: 'In over 90% of cases, an LED retrofit is far more cost-effective. Commercial LEDs consume up to 75% less electricity, generate minimal heat, eliminate high-voltage glass hazards, and require significantly less ongoing maintenance.',
+    a: 'An LED retrofit can reduce energy use, eliminate the need for fragile neon tubing, and simplify maintenance. We check the condition of the existing sign before recommending a retrofit.',
   },
   {
     q: 'What types of signs do your technicians service?',
@@ -69,7 +69,7 @@ export default function SignRepairPage() {
           </dl>
           <div className="btn-row" style={{ marginTop: 32, gap: 14 }}>
             <a href="tel:4693607429" className="btn btn-blue">Call for dispatch: 469-360-7429</a>
-            <Link href="/quote?type=repair" className="btn btn-ghost">Request written estimate</Link>
+            <Link href="/quote?type=repair" className="btn btn-ghost">Get a repair quote</Link>
           </div>
         </div>
       </section>
@@ -87,7 +87,7 @@ export default function SignRepairPage() {
               <div style={{ width: 44, height: 44, borderRadius: 8, background: '#eff6ff', color: 'var(--blue)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 20, marginBottom: 18 }}>⚡</div>
               <h3 style={{ fontSize: 20, fontWeight: 700, color: '#0f172a', margin: '0 0 10px' }}>LED lights and power repairs</h3>
               <p style={{ fontSize: 15, lineHeight: 1.6, color: '#64748b', margin: 0 }}>
-                Replace noisy, energy-draining neon tubing or failing ballasts with modern 12V/24V commercial LEDs. Cut electrical costs up to 75% and enjoy crisp, uniform illumination.
+                Replace noisy, energy-draining neon tubing or failing ballasts with modern 12V/24V commercial LEDs. Modern LEDs provide crisp, uniform illumination.
               </p>
             </div>
 
