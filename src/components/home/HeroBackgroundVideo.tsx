@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from 'react'
 
-const MEDIA = '(min-width: 1024px) and (prefers-reduced-motion: no-preference)'
+const MEDIA = '(prefers-reduced-motion: no-preference)'
 // The final second of the MP4 repeats the first second of the eight-second cycle.
 const CYCLE_SECONDS = 8
 const FADE_MS = 240
