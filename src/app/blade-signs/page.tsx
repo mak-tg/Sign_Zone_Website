@@ -234,11 +234,11 @@ export default function BladeSignsPage() {
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 48 }}>
           <div style={{ flex: '1 1 320px', minWidth: 0 }}>
             <h2 className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)', margin: 0 }}>Questions about blade signs</h2>
-            <div style={{ marginTop: 28, display: 'flex', flexDirection: 'column', gap: 10 }}>
+            <div className="paired-links">
               <span className="kv">Often paired with</span>
-              <Link href="/storefront-signs" style={{ fontWeight: 700, color: 'var(--blue)' }}>Storefront &amp; cabinet signs →</Link>
-              <Link href="/window-graphics" style={{ fontWeight: 700, color: 'var(--blue)' }}>Window graphics →</Link>
-              <Link href="/channel-letters" style={{ fontWeight: 700, color: 'var(--blue)' }}>Channel letters →</Link>
+              <Link href="/storefront-signs" className="paired-link-card"><span>Storefront &amp; cabinet signs</span><span className="paired-link-arrow" aria-hidden="true">→</span></Link>
+              <Link href="/window-graphics" className="paired-link-card"><span>Window graphics</span><span className="paired-link-arrow" aria-hidden="true">→</span></Link>
+              <Link href="/channel-letters" className="paired-link-card"><span>Channel letters</span><span className="paired-link-arrow" aria-hidden="true">→</span></Link>
             </div>
           </div>
           <div className="faq" style={{ flex: '2 1 520px', minWidth: 0 }}>

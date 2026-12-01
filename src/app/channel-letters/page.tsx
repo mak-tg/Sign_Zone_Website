@@ -170,11 +170,11 @@ export default function ChannelLettersPage() {
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 48 }}>
           <div style={{ flex: '1 1 320px', minWidth: 0 }}>
             <h2 className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)', margin: 0 }}>Questions about channel letter signs</h2>
-            <div style={{ marginTop: 28, display: 'flex', flexDirection: 'column', gap: 10 }}>
+            <div className="paired-links">
               <span className="kv">Often paired with</span>
-              <Link href="/monument-signs" style={{ fontWeight: 700, color: 'var(--blue)' }}>Monument signs →</Link>
-              <Link href="/storefront-signs" style={{ fontWeight: 700, color: 'var(--blue)' }}>Storefront lightboxes &amp; blade signs →</Link>
-              <Link href="/lobby-signs" style={{ fontWeight: 700, color: 'var(--blue)' }}>Lobby &amp; reception signs →</Link>
+              <Link href="/monument-signs" className="paired-link-card"><span>Monument signs</span><span className="paired-link-arrow" aria-hidden="true">→</span></Link>
+              <Link href="/storefront-signs" className="paired-link-card"><span>Storefront lightboxes &amp; blade signs</span><span className="paired-link-arrow" aria-hidden="true">→</span></Link>
+              <Link href="/lobby-signs" className="paired-link-card"><span>Lobby &amp; reception signs</span><span className="paired-link-arrow" aria-hidden="true">→</span></Link>
             </div>
           </div>
           <div className="faq" id="clFaq" style={{ flex: '2 1 520px', minWidth: 0 }}>

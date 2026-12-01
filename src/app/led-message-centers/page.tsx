@@ -232,11 +232,11 @@ export default function LedMessageCentersPage() {
         <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 48 }}>
           <div style={{ flex: '1 1 320px', minWidth: 0 }}>
             <h2 className="disp sec-h" style={{ fontSize: 'clamp(34px,5vw,48px)', margin: 0 }}>Questions about LED message centers</h2>
-            <div style={{ marginTop: 28, display: 'flex', flexDirection: 'column', gap: 10 }}>
+            <div className="paired-links">
               <span className="kv">Often paired with</span>
-              <Link href="/monument-signs" style={{ fontWeight: 700, color: 'var(--blue)' }}>Monument signs →</Link>
-              <Link href="/pylon-signs" style={{ fontWeight: 700, color: 'var(--blue)' }}>Pylon &amp; pole signs →</Link>
-              <Link href="/digital-menu-boards" style={{ fontWeight: 700, color: 'var(--blue)' }}>Digital menu boards →</Link>
+              <Link href="/monument-signs" className="paired-link-card"><span>Monument signs</span><span className="paired-link-arrow" aria-hidden="true">→</span></Link>
+              <Link href="/pylon-signs" className="paired-link-card"><span>Pylon &amp; pole signs</span><span className="paired-link-arrow" aria-hidden="true">→</span></Link>
+              <Link href="/digital-menu-boards" className="paired-link-card"><span>Digital menu boards</span><span className="paired-link-arrow" aria-hidden="true">→</span></Link>
             </div>
           </div>
           <div className="faq" style={{ flex: '2 1 520px', minWidth: 0 }}>

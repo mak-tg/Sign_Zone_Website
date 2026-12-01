@@ -351,7 +351,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'malani-jewelers',
-    name: 'Malani Jewelers Monument Sign',
+    name: 'Malani Jewelers',
     image: '/images/project-malani.webp',
     meta: 'Dallas, TX · Luxury retail & outdoor',
     city: 'Dallas',

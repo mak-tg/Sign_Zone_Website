@@ -57,7 +57,11 @@ export default function SignTypesGrid({
   )
 
   return (
-    <section className="light sec" id="signs">
+    <section
+      className="light sec"
+      id="signs"
+      style={asH1 && !showQuoteLink ? { paddingTop: 64, paddingBottom: 64 } : undefined}
+    >
       <div className="wrap">
         <div className="eyebrow">Every kind of sign</div>
         {asH1 ? (

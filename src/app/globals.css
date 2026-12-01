@@ -133,12 +133,30 @@ button { font-family: inherit; }
   outline: 2px solid var(--btn-focus-color, var(--blue));
   outline-offset: 3px;
 }
-:where(html:not([data-theme="light"]) :is(.dark, .guide-cta), header.site, .mbar, .tool, .out, .keep-dark, .quote-banner) {
+html:not([data-theme="light"]) .dark,
+html:not([data-theme="light"]) .guide-cta,
+header.site,
+.mbar,
+.tool,
+.out,
+.keep-dark,
+.quote-banner {
   --btn-outline-color: #fff;
   --btn-focus-color: #fff;
 }
 .quote-banner { background: var(--blue); color: #fff; }
 .quote-banner .btn-blue { box-shadow: inset 0 0 0 2px #fff; }
+header.site .btn-ghost,
+html[data-theme="light"] header.site .btn-ghost {
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+}
+header.site .btn-ghost:hover,
+html[data-theme="light"] header.site .btn-ghost:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 0 0 2px #fff;
+}
 .btn[disabled] { opacity: .45; cursor: not-allowed; }
 .btn-sm { min-height: 46px; padding: 0 18px; font-size: 15px; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 14px; }
@@ -896,16 +914,22 @@ footer strong { color: #fff; }
   letter-spacing: .09em;
   text-transform: uppercase;
   color: var(--blue);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .case-body h3 {
   font-family: var(--font-archivo);
   font-weight: 800;
-  font-size: 23px;
-  line-height: 1.18;
+  font-size: 20px;
+  line-height: 1.2;
   letter-spacing: -0.015em;
   color: var(--navy);
   margin: 10px 0 8px;
   text-transform: none !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .case-type {
   font-family: var(--font-inter);
@@ -913,6 +937,9 @@ footer strong { color: #fff; }
   font-size: 14px;
   line-height: 1.5;
   margin: 0 0 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* Smooth Accordion Toggle Button */
@@ -1238,6 +1265,51 @@ footer strong { color: #fff; }
 .city-empty .btn { margin-top: 10px; }
 .city-cta .wrap { display: flex; align-items: center; justify-content: space-between; gap: 25px; flex-wrap: wrap; }
 .city-cta p { color: var(--muted); font-size: 16px; line-height: 1.55; margin: 18px 0 0; }
+
+.paired-links {
+  margin-top: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.paired-links .kv {
+  margin-bottom: 2px;
+}
+.paired-link-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--soft);
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(6, 38, 102, 0.04);
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.paired-link-card:hover,
+.paired-link-card:focus-visible {
+  border-color: var(--blue);
+  color: var(--blue);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 80, 240, 0.1);
+}
+.paired-link-arrow {
+  color: var(--blue);
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+.paired-link-card:hover .paired-link-arrow,
+.paired-link-card:focus-visible .paired-link-arrow {
+  transform: translateX(3px);
+}
 
 /* Toast */
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px); opacity: 0; visibility: hidden; transition: opacity .25s, transform .25s, visibility .25s; background: var(--ink); color: #fff; padding: 14px 20px; border-radius: 12px; font-weight: 600; z-index: 80; box-shadow: 0 10px 30px rgba(0,0,0,.3); }
@@ -3194,7 +3266,29 @@ html[data-theme="light"] .dark [style*="color:rgba(255,255,255"]:not(.btn):not(.
 html[data-theme="light"] .dark [style*="background:rgba(255,255,255"]:not(.keep-dark *):not(.tool *):not(.out *) { background: #fff !important; box-shadow: 0 1px 3px rgba(6,38,102,.08); }
 html[data-theme="light"] .dark [style*="1px solid rgba(255,255,255"]:not(.keep-dark *):not(.tool *):not(.out *) { border-color: var(--soft) !important; }
 /* inline light-grey text written for dark surfaces */
-html[data-theme="light"] .dark :is([style*="color:#D5DCEA" i], [style*="color: #D5DCEA" i], [style*="color:#E9EEF7" i], [style*="color:#B8C3D6" i], [style*="color:#C9D8F4" i], [style*="color:#BFD3FF" i]):not(.btn):not(.btn *):not(.keep-dark *):not(.tool *):not(.out *):not(.loc-anchor *) { color: var(--muted) !important; }
+html[data-theme="light"] .dark :is([style*="color:#D5DCEA" i], [style*="color: #D5DCEA" i], [style*="color:#E9EEF7" i], [style*="color:#B8C3D6" i], [style*="color:#C9D8F4" i], [style*="color:#BFD3FF" i], [style*="color:#E6EEFF" i], [style*="color: #E6EEFF" i]):not(.btn):not(.btn *):not(.keep-dark *):not(.tool *):not(.out *):not(.loc-anchor *) { color: var(--muted) !important; }
+
+/* Dedicated sign & industry CTA banners in light mode */
+html[data-theme="light"] .quote-banner {
+  background: #fff;
+  color: var(--navy);
+  border-top: 1px solid var(--soft);
+  --btn-outline-color: var(--navy);
+  --btn-focus-color: var(--blue);
+}
+html[data-theme="light"] .quote-banner .disp {
+  color: var(--navy);
+}
+html[data-theme="light"] .quote-banner .btn-blue {
+  box-shadow: none;
+}
+html[data-theme="light"] .quote-banner [style*="color:#E6EEFF" i],
+html[data-theme="light"] .quote-banner [style*="color: #E6EEFF" i],
+html[data-theme="light"] .quote-banner [style*="230, 238, 255"],
+html[data-theme="light"] .quote-banner .quote-banner-sub,
+html[data-theme="light"] .quote-banner .wrap > div:first-child > div:nth-child(2) {
+  color: var(--muted) !important;
+}
 
 /* Narrow phones: logo + theme switch + burger fit; the sticky bottom bar already carries "Free quote" */
 @media (max-width: 480px) {
