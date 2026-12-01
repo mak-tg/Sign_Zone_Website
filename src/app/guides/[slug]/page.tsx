@@ -268,7 +268,7 @@ export default async function GuideDetailPage({ params }: { params: Promise<Para
                       <thead>
                         <tr style={{ background: 'var(--navy)', color: '#fff' }}>
                           {sec.table.headers.map((h, hIdx) => (
-                            <th key={hIdx} style={{ padding: '14px 18px', fontWeight: 700, fontFamily: 'Archivo, sans-serif', letterSpacing: '.02em' }}>
+                            <th key={hIdx} style={{ padding: '14px 18px', fontWeight: 700, letterSpacing: '.02em' }}>
                               {h}
                             </th>
                           ))}

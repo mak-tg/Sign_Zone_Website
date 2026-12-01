@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import Hero from '@/components/home/Hero'
 import TrustBar from '@/components/home/TrustBar'
 import ClientStrip from '@/components/home/ClientStrip'
@@ -16,7 +16,6 @@ import ReviewCarousel from '@/components/home/ReviewCarousel'
 import GuidesSection from '@/components/home/GuidesSection'
 import HomeFAQ from '@/components/home/HomeFAQ'
 import BottomCTA from '@/components/home/BottomCTA'
-import FontSwitcher, { FontChoice } from '@/components/common/FontSwitcher'
 import { FEATURED_PROJECTS, PROJECTS } from '@/data/projectsData'
 import { observeGridReveals } from '@/lib/observeGridReveals'
 
@@ -24,8 +23,6 @@ const featuredProjectIds = new Set(FEATURED_PROJECTS.map(({ id }) => id))
 const galleryProjects = PROJECTS.filter(({ id }) => !featuredProjectIds.has(id))
 
 export default function HomeClient() {
-  const [font, setFont] = useState<FontChoice>('jakarta')
-
   useEffect(() => {
     const root = document.querySelector('.home-motion')
     if (!root) return
@@ -62,7 +59,7 @@ export default function HomeClient() {
   }, [])
 
   return (
-    <div className={`font-variant-${font} home-motion`}>
+    <div className="home-motion">
       <Hero />
       <TrustBar />
       <ClientStrip />
@@ -78,7 +75,6 @@ export default function HomeClient() {
       <GuidesSection />
       <HomeFAQ />
       <BottomCTA />
-      <FontSwitcher initialFont={font} onFontChange={setFont} />
     </div>
   )
 }

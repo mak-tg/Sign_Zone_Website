@@ -146,7 +146,6 @@ export default function ResourcesPage() {
 
                 <h2
                   style={{
-                    fontFamily: 'var(--font-archivo, Archivo, sans-serif)',
                     margin: 0,
                     fontSize: 22,
                     fontWeight: 800,

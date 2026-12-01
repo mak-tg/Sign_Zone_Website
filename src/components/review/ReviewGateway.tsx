@@ -41,7 +41,6 @@ export default function ReviewGateway() {
 
           <h2
             style={{
-              fontFamily: 'var(--font-archivo, Archivo, sans-serif)',
               fontSize: 'clamp(24px, 3.2vw, 32px)',
               fontWeight: 800,
               lineHeight: 1.15,
@@ -208,7 +207,6 @@ export default function ReviewGateway() {
         >
           <h3
             style={{
-              fontFamily: 'var(--font-archivo, Archivo, sans-serif)',
               fontSize: 20,
               fontWeight: 800,
               color: 'var(--navy)',

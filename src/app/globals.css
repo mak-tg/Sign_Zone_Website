@@ -28,9 +28,6 @@
   --dmuted: #A3AEC2;
   --dtext: #E9EEF7;
   --dsub: #B8C3D6;
-  --font-archivo: 'Archivo', sans-serif;
-  --font-jakarta: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --font-barlow: 'Barlow', system-ui, -apple-system, sans-serif;
   --font-outfit: 'Outfit', system-ui, -apple-system, sans-serif;
   --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
 }
@@ -38,64 +35,19 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 96px; }
 body { margin: 0; font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--ink); color: var(--dtext); -webkit-font-smoothing: antialiased; }
-.disp { font-family: 'Archivo', sans-serif; }
+:is(h1, h2, h3, h4, h5, h6, [role="heading"], .disp, thead th) { font-family: var(--font-outfit); }
 img { max-width: 100%; display: block; }
 a { color: var(--elec); }
 a:hover { color: #8DB6FF; }
 button { font-family: inherit; }
-
-/* Font Comparison Variants */
-/* Option 1: Plus Jakarta Sans (Modern Commercial Authority) */
-.font-variant-jakarta .disp,
-.font-variant-jakarta h1,
-.font-variant-jakarta h2,
-.font-variant-jakarta h3,
-.font-variant-jakarta .sec-h,
-.font-variant-jakarta .hero h1,
-.font-variant-jakarta [class*="disp"] {
-  font-family: var(--font-jakarta) !important;
-  font-stretch: normal !important;
-  letter-spacing: -0.025em !important;
-  font-weight: 800 !important;
-  text-transform: uppercase !important;
-}
-
-/* Option 2: Barlow (Industrial Signmaker Craft) */
-.font-variant-barlow .disp,
-.font-variant-barlow h1,
-.font-variant-barlow h2,
-.font-variant-barlow h3,
-.font-variant-barlow .sec-h,
-.font-variant-barlow .hero h1,
-.font-variant-barlow [class*="disp"] {
-  font-family: var(--font-barlow) !important;
-  font-stretch: normal !important;
-  letter-spacing: 0.01em !important;
-  font-weight: 800 !important;
-  text-transform: uppercase !important;
-}
-
-/* Option 3: Outfit (Architectural & High-End Retail) */
-.font-variant-outfit .disp,
-.font-variant-outfit h1,
-.font-variant-outfit h2,
-.font-variant-outfit h3,
-.font-variant-outfit .sec-h,
-.font-variant-outfit .hero h1,
-.font-variant-outfit [class*="disp"] {
-  font-family: var(--font-outfit) !important;
-  font-stretch: normal !important;
-  letter-spacing: -0.015em !important;
-  font-weight: 800 !important;
-  text-transform: uppercase !important;
-}
 
 /* Layout */
 .wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
 .sec { padding: 104px 0; }
 
 /* Typography */
-.disp { font-weight: 900; font-stretch: 112%; letter-spacing: -.01em; text-transform: uppercase; }
+.disp { font-weight: 900; letter-spacing: -.01em; text-transform: uppercase; }
+.home-motion .disp { font-weight: 800; letter-spacing: -.015em; }
 .eyebrow { font-weight: 700; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); }
 .dark .eyebrow { color: var(--elec); }
 .sec-h { font-size: 52px; line-height: 1; margin: 12px 0 0; color: var(--navy); max-width: 820px; }
@@ -407,7 +359,7 @@ td { color: var(--muted); }
 .out.b { background: var(--blue); border-color: transparent; }
 .outl { font-size: 12.5px; font-weight: 700; color: #9DBBFF; text-transform: uppercase; letter-spacing: .06em; }
 .out.b .outl { color: #DCE7FF; }
-.outv { font-family: 'Archivo', sans-serif; font-weight: 900; font-stretch: 112%; font-size: 34px; margin-top: 4px; text-transform: uppercase; color: #fff; }
+.outv { font-family: var(--font-outfit); font-weight: 900; font-size: 34px; margin-top: 4px; text-transform: uppercase; color: #fff; }
 .outv.s { font-size: 26px; }
 .two { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
 .checklist { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-direction: column; gap: 10px; }
@@ -612,6 +564,8 @@ footer strong { color: #fff; }
   min-width: 0;
 }
 .hero .hero-showcase-card .hero-showcase-title {
+  font-family: var(--font-outfit);
+  letter-spacing: -.015em;
   margin: 0;
   font-size: clamp(20px, 2vw, 25px);
   line-height: 1.08;
@@ -619,9 +573,6 @@ footer strong { color: #fff; }
   color: #FFFFFF;
   text-transform: none !important;
 }
-.font-variant-jakarta .hero-showcase-title { font-family: var(--font-jakarta); letter-spacing: -0.025em; }
-.font-variant-barlow .hero-showcase-title { font-family: var(--font-barlow); letter-spacing: 0.01em; }
-.font-variant-outfit .hero-showcase-title { font-family: var(--font-outfit); letter-spacing: -0.015em; }
 .hero-showcase-sub {
   margin: 6px 0 0;
   font-size: 13.5px;
@@ -931,7 +882,6 @@ footer strong { color: #fff; }
   text-overflow: ellipsis;
 }
 .case-body h3 {
-  font-family: var(--font-archivo);
   font-weight: 800;
   font-size: 20px;
   line-height: 1.2;
@@ -1136,7 +1086,6 @@ footer strong { color: #fff; }
 }
 
 .loc-anchor-title {
-  font-family: 'Inter', sans-serif;
   font-size: 25px;
   font-weight: 800;
   color: #ffffff;
@@ -1146,12 +1095,6 @@ footer strong { color: #fff; }
 
 .stage-box-title,
 .loc-anchor-title { text-transform: none !important; }
-.font-variant-jakarta .stage-box-title,
-.font-variant-barlow .stage-box-title,
-.font-variant-outfit .stage-box-title,
-.font-variant-jakarta .loc-anchor-title,
-.font-variant-barlow .loc-anchor-title,
-.font-variant-outfit .loc-anchor-title { text-transform: none !important; }
 
 .loc-anchor-body {
   font-size: 15px;
@@ -1262,7 +1205,7 @@ footer strong { color: #fff; }
 .city-hero-image { border-radius: 18px; overflow: hidden; border: 1px solid var(--line); }
 .city-hero-image img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; }
 .city-hero-panel { min-height: 300px; padding: 38px; border: 1px solid var(--line); background: linear-gradient(135deg, #142c58, #0c1324); border-radius: 18px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
-.city-hero-panel strong { font-family: Archivo, sans-serif; font-size: 36px; line-height: 1.1; color: #fff; }
+.city-hero-panel strong { font-family: var(--font-outfit); font-size: 36px; line-height: 1.1; color: #fff; }
 .city-crumb { color: #a9b8d2; font-size: 13px; margin-bottom: 35px; }
 .city-crumb a { color: #c9d8f4; text-decoration: none; }
 .city-intro { color: var(--muted); font-size: 17px; line-height: 1.6; margin: 18px 0 0; }
@@ -1270,7 +1213,7 @@ footer strong { color: #fff; }
 .city-project { border: 1px solid var(--soft); border-radius: 16px; background: #fff; overflow: hidden; }
 .city-project img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; }
 .city-project-body { padding: 24px; }
-.city-project h3, .city-empty h3 { color: var(--navy); font-family: Archivo, sans-serif; font-size: 27px; margin: 10px 0; }
+.city-project h3, .city-empty h3 { color: var(--navy); font-size: 27px; margin: 10px 0; }
 .city-project p, .city-empty p { color: var(--muted); font-size: 15px; line-height: 1.6; }
 .city-project a { color: var(--blue); font-size: 14px; font-weight: 800; text-decoration: none; }
 .city-empty { margin-top: 32px; padding: 30px; border: 1px solid var(--soft); border-radius: 16px; background: #fff; }
@@ -1464,7 +1407,7 @@ footer strong { color: #fff; }
   display: inline-block;
 }
 .location-menu-intro strong {
-  font-family: Archivo, sans-serif;
+  font-family: var(--font-outfit);
   color: #fff;
   font-size: 21px;
   line-height: 1.15;
