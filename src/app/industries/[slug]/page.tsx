@@ -48,7 +48,7 @@ export default async function IndustryDetailPage({ params }: { params: Promise<P
       {ind.faqs && <FaqJsonLd items={ind.faqs} />}
 
       {/* Hero Header (Dark Theme) */}
-      <section className="dark industry-hero" style={{ paddingTop: 56, paddingBottom: 76 }}>
+      <section className="dark industry-hero" style={{ paddingTop: 48, paddingBottom: 44, borderBottom: '1px solid var(--line)' }}>
         <div className="wrap">
           <nav aria-label="Breadcrumb" className="industry-breadcrumb" style={{ fontSize: 14, color: 'var(--dmuted)', marginBottom: 20 }}>
             <Link href="/" style={{ color: 'var(--dmuted)', textDecoration: 'none' }}>Home</Link>
@@ -66,18 +66,18 @@ export default async function IndustryDetailPage({ params }: { params: Promise<P
           <h1 className="disp sec-h" style={{ fontSize: 'clamp(34px, 4.8vw, 54px)', lineHeight: 1.05, margin: 0, maxWidth: 860 }}>
             {ind.headline}
           </h1>
-          <p className="industry-hero-summary" style={{ fontSize: 19, lineHeight: 1.6, color: 'var(--dsub)', margin: '22px 0 0', maxWidth: 740 }}>
+          <p className="industry-hero-summary" style={{ fontSize: 19, lineHeight: 1.6, color: 'var(--dsub)', margin: '20px 0 0', maxWidth: 740 }}>
             {ind.summary}
           </p>
 
-          <dl className="facts" style={{ marginTop: 38 }}>
+          <dl className="facts" style={{ marginTop: 28 }}>
             <div><dt>Typical Turnaround</dt><dd>{ind.turnaround}</dd></div>
             <div><dt>Portfolio Proof</dt><dd>{matchingProjects.length} Verified Installs</dd></div>
             <div><dt>Permit Coverage</dt><dd>16+ DFW Municipalities</dd></div>
             <div><dt>Installation</dt><dd>Licensed TDLR Crews</dd></div>
           </dl>
 
-          <div className="btn-row" style={{ marginTop: 32, gap: 14 }}>
+          <div className="btn-row" style={{ marginTop: 24, gap: 14 }}>
             <Link href={`/quote?industry=${ind.slug}`} className="btn btn-blue">
               Quote My {ind.name} Sign
             </Link>
@@ -89,7 +89,7 @@ export default async function IndustryDetailPage({ params }: { params: Promise<P
       </section>
 
       {/* Regulatory & Landlord Criteria (Paper Theme) */}
-      <section className="paper sec" style={{ padding: '64px 0', borderBottom: '1px solid var(--soft)' }}>
+      <section className="paper sec" style={{ padding: '48px 0 64px', borderBottom: '1px solid var(--soft)' }}>
         <div className="wrap">
           <div className="industry-sec-head">
             <div className="eyebrow">Permitting &amp; Compliance</div>

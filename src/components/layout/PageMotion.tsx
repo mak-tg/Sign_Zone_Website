@@ -89,8 +89,6 @@ export default function PageMotion() {
       'main article.view section.light .wrap > section > h2',
       'main article.view section.light .wrap > section > p',
       'main article.view section.light .wrap > section > div',
-      'footer nav a',
-      'footer .col > *',
     ].join(', ')
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(({ target, isIntersecting }) => {
@@ -98,13 +96,13 @@ export default function PageMotion() {
         target.classList.add('page-motion-visible')
         observer.unobserve(target)
       })
-    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' })
+    }, { threshold: 0.01, rootMargin: '0px' })
 
     const observed = new WeakSet<HTMLElement>()
     const attachReveals = () => {
       if (main.querySelector('.home-motion')) return
       document.querySelectorAll<HTMLElement>(selector).forEach((item) => {
-        if (observed.has(item) || item.closest('header, .hero, #signGrid')) return
+        if (observed.has(item) || item.closest('header, footer, .hero, #signGrid')) return
         if (item.matches('#v-privacy .privacy-policy-content')) return
         if (item.matches('#v-terms .terms-content')) return
         if (item.matches('#v-accessibility .accessibility-content')) return
@@ -114,7 +112,12 @@ export default function PageMotion() {
         const siblings = item.parentElement?.children
         item.style.setProperty('--page-motion-order', String(siblings ? Array.prototype.indexOf.call(siblings, item) % 4 : 0))
         item.classList.add('page-motion-item')
-        if (!item.classList.contains('page-motion-visible')) observer.observe(item)
+        const rect = item.getBoundingClientRect()
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+          item.classList.add('page-motion-visible')
+        } else if (!item.classList.contains('page-motion-visible')) {
+          observer.observe(item)
+        }
       })
     }
     const mutationObserver = new MutationObserver(attachReveals)
